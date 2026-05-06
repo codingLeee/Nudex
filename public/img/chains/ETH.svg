@@ -1,0 +1,27 @@
+<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_15343_12050)">
+<mask id="mask0_15343_12050" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="88" height="88">
+<path d="M44 88C68.3005 88 88 68.3005 88 44C88 19.6995 68.3005 0 44 0C19.6995 0 0 19.6995 0 44C0 68.3005 19.6995 88 44 88Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_15343_12050)">
+<mask id="mask1_15343_12050" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="88" height="88">
+<path d="M88 44C88 19.6995 68.3005 0 44 0C19.6995 0 0 19.6995 0 44C0 68.3005 19.6995 88 44 88C68.3005 88 88 68.3005 88 44Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_15343_12050)">
+<path d="M88 44C88 19.6995 68.3005 0 44 0C19.6995 0 0 19.6995 0 44C0 68.3005 19.6995 88 44 88C68.3005 88 88 68.3005 88 44Z" fill="white"/>
+<path d="M44 88C68.3006 88 88 68.3006 88 44C88 19.6995 68.3006 0 44 0C19.6995 0 0 19.6995 0 44C0 68.3006 19.6995 88 44 88Z" fill="#3A5CDE"/>
+<path d="M44.4243 10.7716V34.6567L64.6122 43.6776L44.4243 10.7716Z" fill="white" fill-opacity="0.602"/>
+<path d="M44.425 10.7716L24.2344 43.6776L44.425 34.6567V10.7716Z" fill="white"/>
+<path d="M44.4236 59.1559V75.3854L64.625 47.4368L44.4236 59.1559Z" fill="white" fill-opacity="0.602"/>
+<path d="M44.425 75.3854V59.1532L24.2344 47.4368L44.425 75.3854Z" fill="white"/>
+<path d="M44.4236 55.3995L64.6115 43.6778L44.4236 34.6623V55.3995Z" fill="white" fill-opacity="0.2"/>
+<path d="M24.2344 43.6778L44.425 55.3995V34.6623L24.2344 43.6778Z" fill="white" fill-opacity="0.602"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_15343_12050">
+<rect width="88" height="88" fill="white"/>
+</clipPath>
+</defs>
+</svg>

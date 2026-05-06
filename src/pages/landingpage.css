@@ -1,0 +1,72 @@
+@keyframes tradeLoading {
+  from {
+    transform: rotate3d(0, 0, 1, 0);
+  }
+  to {
+    transform: rotate3d(0, 0, 1, 360deg);
+  }
+}
+
+.tradeLoading {
+  fill: var(--trade-color-operate);
+  animation: tradeLoading 600ms linear infinite;
+  width: 20px;
+  height: 20px;
+}
+
+.circle::before,
+.circle::after {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #b613e7;
+  position: absolute;
+  z-index: 1000;
+  content: '';
+}
+
+@keyframes larger1 {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.circle::before {
+  animation: larger1 2s infinite;
+}
+
+@keyframes larger2 {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+.circle::after {
+  animation: larger2 2s infinite;
+}
+
+.landingpage .slick-arrow {
+  display: none !important;
+}
+
+.landingpage .slick-dots li button:before {
+  color: #ddd;
+}
+
+.landingpage .slick-dots li.slick-active button:before {
+  color: #fff;
+}
+
+.landingpage .slick-dots {
+  bottom: -50px;
+}

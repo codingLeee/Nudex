@@ -1,0 +1,50 @@
+{
+  "title": "Grifo de Tokens de Testnet",
+  "description": "Reclama tokens de testnet aquí para comenzar a operar en nuestro entorno de prueba DEX. Estos tokens son esenciales para explorar la plataforma, probar características y proporcionar retroalimentación sin usar activos reales.",
+  "guide": "Guía del Grifo",
+  "claimTip": "Todos los tokens de prueba se pueden reclamar una vez cada 24 horas.",
+  "activityClaimTip": "Cada token de prueba solo se puede reclamar una vez durante este período: ",
+  "token": "Token",
+  "canClaim": "Se puede reclamar",
+  "claimed": "Reclamado",
+  "action": "Acción",
+  "state": "Estado",
+  "oneClickClaim": "Reclamo con un clic",
+  "claimInProgress": "Reclamo en progreso",
+  "continueClaim": "Continuar reclamando",
+  "tips": {
+    "loading": "Depositando en su cuenta de trading de NuDEX, por favor espere unos minutos o vaya a la página de depósito para verificar el saldo de su billetera.",
+    "success": "Los tokens de prueba se han depositado exitosamente en su cuenta de trading de NuDEX. Puede haber un pequeño retraso, por favor espere aproximadamente un minuto antes de operar o verificar el saldo de su billetera en la página de depósito.",
+    "failed": "Algunos de sus tokens de prueba no se han reclamado exitosamente. Por favor, reclame de nuevo."
+  },
+  "status": {
+    "notClaimed": "No reclamado",
+    "confirming": "Confirmando",
+    "success": "Éxito",
+    "failed": "Fallido"
+  },
+  "claim": "Reclamar",
+  "claimSuccess": "Reclamo exitoso",
+  "addToWallet": "Agregar a la billetera",
+  "step1": {
+    "title": "Reclamar Tarifa de Gas",
+    "description": "Usamos Test Metis como tarifa de gas para propósitos de prueba, reclame Metis para cubrir las tarifas de gas al depositar activos de prueba en su billetera NuDEX para operar.",
+    "tip": "Debe poseer METIS para reclamar otros tokens de prueba.",
+    "guide": "Reclame METIS de prueba para cubrir las tarifas de gas al hacer un depósito."
+  },
+  "step2": {
+    "title": "Reclamar USDT",
+    "description": "Reclame USDT de prueba para cubrir tarifas de trading o para comprar tokens de prueba disponibles en NuDEX.",
+    "guide": "Reclame USDT de prueba para cubrir tarifas de trading o para comprar tokens de prueba disponibles en el entorno de prueba de NuDEX sin usar activos reales."
+  },
+  "step3": {
+    "title": "Reclamar Tokens de Prueba",
+    "description": "Reclame tokens de prueba para probar las características de trading en NuDEX, incluyendo compra y venta.",
+    "guide": "Reclame tokens de prueba para probar las características de trading en NuDEX, incluyendo compra y venta."
+  },
+  "step4": {
+    "title": "Depósito",
+    "description": "Después de reclamar y agregar tokens de prueba a su billetera, deposite la cantidad deseada en la dirección de su billetera NuDEX y disfrute de un trading seguro y sin problemas.\nEste paso imita la experiencia de un intercambio centralizado, dándole control total de sus activos en nuestro entorno de trading de testnet.",
+    "guide": "Después de reclamar y agregar tokens de prueba a su billetera, deposite la cantidad deseada en la dirección de su billetera NuDEX. Habilite la cantidad que le gustaría usar para operar."
+  }
+}

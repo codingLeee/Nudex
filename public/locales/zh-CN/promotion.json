@@ -1,0 +1,29 @@
+{
+  "closeBetaButton": "主网：封闭测试",
+  "closedBeta": "封闭测试",
+  "closedBetaList": [
+    {
+      "title": "首次存款奖励（无限制）：",
+      "descriptions": [
+        "在活动期间在NuDEX上首次存入≥100 USDT并获得3 USDT。"
+      ]
+    },
+    {
+      "title": "每日存款奖励（有限）：",
+      "descriptions": [
+        "每天，前100名存入≥100 USDT的用户将获得额外3 USDT奖励，整个封闭测试期间每位用户最多7天。"
+      ]
+    }
+  ],
+  "tradingCompetitionButton": "交易竞赛",
+  "tradingCompetition": "银河交易竞赛",
+  "tradingCompetitionList": [
+    {
+      "title": "立即加入并开始赚取！",
+      "descriptions": [
+        "$40,000首笔交易奖励：完成交易量超过$100的首笔交易并获得$10。",
+        "交易赢奖：参加交易竞赛分享$10,000奖金池，最高获奖者将获得$3,000。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+.dialog-positions-ctr {
+  &.dialog-tpOSl-ctr {
+    .dialog-order-input {
+      margin: 8px 0;
+    }
+  }
+
+  .x-dialog-content {
+    max-height: 520px;
+    padding: 16px 24px 0;
+    font-size: 12px;
+    color: var(--trade-font-grey);
+  }
+
+  .dialog-operate-line {
+    position: sticky;
+    bottom: 0;
+    margin-top: 16px;
+    background: var(--trade-dialog-bg);
+    box-shadow: -1px -2px 2px var(--trade-module-bg);
+  }
+
+  .flex-single-label-line {
+    margin-bottom: 16px;
+  }
+
+  .flex-label-line {
+    margin: 8px 0;
+
+    &:first-of-type {
+      margin-top: 0;
+    }
+  }
+
+  .flex-label {
+    font-weight: 500;
+  }
+
+  .flex-value {
+    color: var(--trade-font-light);
+  }
+
+  .dialog-sub-title {
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  .flex-dialog-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .x-number-ratio-ctr {
+    margin-bottom: 20px;
+  }
+
+  .dialog-operate-btn {
+    width: 160px;
+    height: 44px;
+    padding: 0 6px;
+    border-radius: 40px;
+    font-weight: 700;
+
+    &:nth-of-type(2) {
+      margin-left: 16px;
+    }
+
+    &.single-btn {
+      height: 32px;
+    }
+  }
+
+  //tpOSl start
+
+  .tpOSl-ratio-line {
+    margin-bottom: 12px;
+  }
+
+  .trigger-price-line-ctr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+  }
+
+  .trigger-price-line,
+  .trigger-price-line-type {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    border-radius: 6px;
+    background: var(--trade-body-bg);
+  }
+
+  .trigger-price-line {
+    width: 238px;
+    justify-content: space-between;
+    padding-right: 8px;
+
+    .x-dropdown {
+      margin-left: 6px;
+    }
+  }
+
+  .trigger-price-line-type {
+    width: 92px;
+    justify-content: center;
+  }
+
+  .dialog-order-input {
+    margin: 12px 0;
+
+    &.tpOSl-input-price {
+      flex: 1;
+      max-width: 240px;
+    }
+
+    &.tpOSl-input-profit {
+      width: 116px;
+    }
+  }
+
+  .tpOSl-input-tips {
+    overflow: hidden;
+    padding: 8px;
+    line-height: 16px;
+    border-radius: 6px;
+    background-color: var(--trade-btn-bg);
+    color: var(--trade-font-grey);
+    &.need-ani {
+      height: 0;
+      animation: showInputTips 100ms linear forwards;
+    }
+  }
+
+  .tpOSl-ratio-btn {
+    width: 78px;
+    height: 28px;
+    text-align: center;
+    line-height: 28px;
+    padding: 0 14px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: var(--trade-body-bg);
+    color: var(--trade-font-grey);
+    transition: color 200ms;
+    cursor: pointer;
+
+    &:hover,
+    &.active {
+      color: var(--trade-color-operate);
+      border: 1px solid var(--trade-color-operate);
+    }
+  }
+
+  // tpOSl end
+
+  .tpOSl-volume {
+    margin: 0 2px;
+    color: var(--trade-color-operate);
+  }
+
+  .tpOSl-list-operate-line {
+    padding-right: 16px;
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    min-width: 280px;
+    margin-left: auto;
+
+    &.line-with-single-btn {
+      width: 100%;
+      padding-right: 0;
+      justify-content: center;
+
+      .dialog-operate-btn {
+        width: 160px;
+      }
+    }
+  }
+
+  &.dialog-table-list {
+    .x-dialog-ctr {
+      width: 720px;
+    }
+
+    .tpOSl-list-area {
+      position: relative;
+      max-height: 390px;
+      overflow: auto;
+    }
+
+    .x-table-com {
+      position: static;
+
+      th,
+      td {
+        font-size: 14px;
+      }
+
+      th:nth-of-type(1),
+      td:nth-of-type(1) {
+        padding-left: 0;
+      }
+
+      thead {
+        background: var(--trade-dialog-bg);
+      }
+    }
+  }
+
+  .max-label-btn {
+    color: var(--trade-font-grey);
+    cursor: pointer;
+
+    &:hover {
+      color: var(--trade-color-operate);
+    }
+  }
+
+  .cancel-all-tips {
+    padding: 24px 0 40px;
+    font-size: 14px;
+  }
+}
+
+.title-tips-icon-ctr {
+  max-width: 800px;
+
+  .x-popover-content-ctr {
+    width: 314px;
+  }
+
+  .x-popover-content {
+    font-size: 14px;
+    font-weight: 400;
+  }
+}
+
+.title-tips-icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--trade-font-grey);
+  cursor: help;
+
+  &:hover {
+    fill: var(--trade-font-light);
+  }
+}
+
+.action-btn {
+  border-radius: 4px;
+
+  &.tp-list-btn {
+    padding: 2px 6px;
+  }
+}
+
+.dialog-table-list-empty {
+  padding: 10px 0 0;
+  background: var(--trade-dialog-bg);
+}
+
+@keyframes showInputTips {
+  from {
+    height: 0;
+  }
+  to {
+    height: auto;
+  }
+}

@@ -1,0 +1,38 @@
+.d-loading {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  -webkit-tap-highlight-color: transparent;
+  animation: opacityShowNotice 150ms linear forwards;
+  .d-loading-icon {
+    fill: var(--trade-color-operate);
+    margin-left: 260px;
+    width: 20px;
+    height: 20px;
+    animation: donut-spin 0.6s linear infinite;
+  }
+}
+@keyframes opacityShowNotice {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes donut-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

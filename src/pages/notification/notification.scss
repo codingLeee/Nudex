@@ -1,0 +1,131 @@
+#page-notification {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  margin-bottom: 16px;
+  .left-column {
+    padding: 16px 28px;
+
+    .title {
+      padding: 16px 20px;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 20px;
+      font-weight: bold;
+      line-height: normal;
+    }
+
+    .doc-list {
+      .doc {
+        margin-top: 20px;
+        cursor: pointer;
+        border-radius: 12px;
+        padding: 16px 20px;
+      }
+      .doc.active {
+        background: #1f1f1f;
+        color: #b613e7;
+      }
+    }
+  }
+
+  .right-column {
+    padding: 16px 40px 0 0;
+
+    .title {
+      color: #fff;
+      font-size: 28px;
+      font-weight: bold;
+      line-height: normal;
+      margin-bottom: 16px;
+    }
+
+    .one {
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 24px;
+      flex-wrap: wrap;
+      word-break: break-word;
+
+      color: #909090;
+      font-size: 14px;
+      font-weight: 500;
+      .left {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        max-width: 976px;
+        .t1 {
+          color: #fff;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+      .right {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+
+        span {
+          min-width: 84px;
+        }
+        svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      &:hover {
+        background-color: #262626;
+      }
+    }
+
+    .one.read {
+      .t1 {
+        color: #909090;
+      }
+    }
+  }
+  .MuiPagination-root {
+    margin-top: 24px;
+    margin-bottom: 120px;
+    display: flex;
+    justify-content: center;
+    .MuiPaginationItem-root {
+      color: #fff;
+      font-size: 14px;
+      &.Mui-selected {
+        background: #b613e7;
+        color: #0f0f0f;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+#page-notification.mobile {
+  grid-template-columns: 1fr;
+  .left-column {
+    display: none;
+  }
+  .right-column {
+    padding: 0 16px;
+    gap: 24px;
+    display: flex;
+    flex-direction: column;
+    .title {
+      margin-bottom: 0;
+    }
+
+    .one {
+      gap: 8px;
+      padding: 0;
+      .right {
+        svg {
+          display: none;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,210 @@
+.dialog-share {
+  .x-dialog-ctr {
+    padding: 20px;
+    min-width: 920px;
+    .share-content {
+      display: flex;
+      justify-content: space-between;
+      .title {
+        color: rgba(255, 255, 255, 0.6);
+      }
+      .share-left {
+        position: relative;
+        background-color: #141414;
+        background-size: contain;
+        padding: 20px;
+        width: 430px;
+        height: 536px;
+        flex-shrink: 0;
+        border-radius: 8px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .join-title {
+          z-index: 1;
+          padding: 24px 0;
+          width: 382px;
+          height: 183px;
+          background: url('/img/loyalty/share-loyalty.png') center 50%/100% no-repeat;
+          .title {
+            color: #fff;
+            text-align: center;
+            text-shadow: 0px 4px 0px #7d007d;
+            -webkit-text-stroke-width: 2;
+            -webkit-text-stroke-color: #000;
+            line-height: 32px;
+            font-size: 32px;
+            font-weight: 700;
+          }
+          .subtitle {
+            padding: 12px;
+            font-size: 12px;
+          }
+        }
+        img {
+          width: 100%;
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          z-index: 0;
+        }
+        .odyssey-t1 {
+          margin-top: 24px;
+          font-size: 32px;
+          font-weight: 700;
+        }
+        .odyssey-t2 {
+          color: #b613e7;
+          font-size: 48px;
+          font-weight: 700;
+        }
+
+        .left-title {
+          color: #fff;
+          font-size: 48px;
+          font-weight: 800;
+        }
+        .sub {
+          color: var(--trade-color-operate);
+          font-weight: 600;
+          font-size: 32px;
+        }
+        .subtitle {
+          line-height: 24px;
+          color: #fff;
+          font-size: 16px;
+        }
+        .gift {
+          margin-top: 20px;
+        }
+      }
+      .share-right {
+        width: 370px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        .link-content {
+          word-break: break-all;
+          text-align: right;
+          cursor: pointer;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 16px;
+          border-radius: 8px;
+          border: 1px solid #1f1f1f;
+          background: #0d0d0d;
+          &:hover {
+            color: var(--trade-color-operate);
+            svg {
+              color: var(--trade-color-operate);
+            }
+          }
+        }
+        .input-box {
+          width: 370px;
+          height: 200px;
+          gap: 78px;
+          border-radius: 8px;
+          border: 1px solid #1f1f1f;
+          background: #0d0d0d;
+          position: relative;
+        }
+        textarea {
+          width: 370px;
+          height: 200px;
+          padding: 16px;
+          border-radius: 8px;
+          border: 1px solid #1f1f1f;
+          background: #0d0d0d;
+          resize: none;
+          outline: none;
+        }
+        .char-count {
+          position: absolute;
+          right: 10px;
+          bottom: 10px;
+          font-size: 12px;
+          color: #aaa;
+          span {
+            color: #fff;
+          }
+        }
+
+        .media-box {
+          display: flex;
+          gap: 12px;
+          margin-top: 24px;
+          svg {
+            cursor: pointer;
+            width: 42px;
+            height: 42px;
+            fill: #fff;
+            color: #000;
+            &:hover {
+              fill: #ffce4b !important;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.mobile-dialog-share.x-dialog-view {
+  .mobile-share-banner {
+    margin: 0 auto;
+    width: 100%;
+    left: 0;
+    position: fixed;
+    // height: 300px;
+    top: -430px;
+    padding: 20px;
+    .share-content {
+      // background: red;
+      // background-color: #141414;
+      background: url('/img/mobile/loyalty/bg.png') center 50%/100% no-repeat;
+      padding: 8px;
+      width: 100%;
+      min-height: 380px;
+      flex-shrink: 0;
+      border-radius: 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  .container-mobile {
+    width: 100%;
+    border-radius: 8px;
+    // padding: 0 20px;
+
+    .banner-title-mobile {
+      width: 100%;
+      min-height: 188px;
+      padding: 10px 20px;
+      background: url('/img/mobile/loyalty/top-bg.png') center 50%/100% no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      .title {
+        color: #fff;
+        text-align: center;
+        text-shadow: 0px 4px 0px #7d007d;
+        -webkit-text-stroke-width: 2;
+        -webkit-text-stroke-color: #000;
+        font-size: 24px;
+        font-weight: 700;
+      }
+      .subtitle {
+        color: #fff;
+        text-align: center;
+        font-size: 12px;
+        font-weight: 500;
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+.gradient-common {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  background-clip: padding-box, border-box;
+  background-origin: padding-box, border-box;
+  cursor: pointer;
+  background-image: linear-gradient(to right, #2c2232, #2c2232),
+    linear-gradient(to right, #564e5b, #564e5b);
+}
+
+.gradient-deep-border {
+  &.active {
+    background-image: linear-gradient(to right, #2c2232, #2c2232),
+      linear-gradient(128.14deg, #5770ff 22.41%, #6edaff 63.82%);
+  }
+  &:hover {
+    background-image: linear-gradient(to right, #2c2232, #2c2232),
+      linear-gradient(128.14deg, #5770ff 22.41%, #6edaff 63.82%);
+  }
+}
+
+.gradient-online-border {
+  &.active {
+    background-image: linear-gradient(to right, #2c2232, #2c2232),
+      linear-gradient(156.98deg, #ff74f6 19.73%, #ff0edf 49.63%, #a51dff 80.14%);
+  }
+  &:hover {
+    background-image: linear-gradient(to right, #2c2232, #2c2232),
+      linear-gradient(156.98deg, #ff74f6 19.73%, #ff0edf 49.63%, #a51dff 80.14%);
+  }
+}

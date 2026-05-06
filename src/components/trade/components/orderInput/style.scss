@@ -1,0 +1,99 @@
+.x-order-input-ctr {
+  display: flex;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 6px;
+  background: var(--trade-body-bg);
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: var(--trade-font-grey);
+
+  &.x-order-input-ctr-focus {
+    outline: 1px solid #ffffff;
+  }
+}
+
+.x-order-input {
+  width: 100%;
+  flex: 1;
+  padding-right: 16px;
+  line-height: 16px;
+  background: transparent;
+  outline: none;
+  border: none;
+  color: var(--trade-font-light);
+}
+
+.x-order-input-quick-ctr {
+  display: flex;
+  align-items: center;
+}
+
+.x-input-quick-btn {
+  line-height: 30px;
+  font-size: 16px;
+  color: var(--trade-font-light);
+  cursor: pointer;
+  user-select: none;
+
+  &.minus {
+    padding: 12px 16px 12px 0;
+  }
+
+  &.add {
+    padding: 12px 0 12px 16px;
+  }
+
+  &.quick-btn-disabled {
+    cursor: not-allowed;
+    color: var(--trade-font-grey);
+  }
+
+  &:not(.quick-btn-disabled):hover {
+    color: var(--trade-color-operate);
+  }
+
+  &:not(.quick-btn-disabled):active {
+    opacity: 0.8;
+  }
+}
+
+.x-quick-btn-gap {
+  margin-top: 2px;
+  width: 1px;
+  height: 10px;
+  background: var(--trade-font-grey);
+}
+
+.x-order-input-clear {
+  fill: var(--trade-color-operate);
+  margin-right: 6px;
+  width: 12px;
+  height: 12px;
+  cursor: pointer;
+  animation: showClear 140ms linear;
+
+  &:hover {
+    fill: var(--trade-color-operate-hover);
+  }
+}
+
+.x-order-label-btn {
+  cursor: pointer;
+  transition: all 120ms linear;
+
+  &:hover {
+    color: var(--trade-font-light);
+  }
+}
+
+@keyframes showClear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

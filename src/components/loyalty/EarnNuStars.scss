@@ -1,0 +1,210 @@
+.container-earn {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 58px;
+  padding: 20px 32px;
+  > header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    .left-card,
+    .right-card {
+      width: 540px;
+      height: 310px;
+      flex-shrink: 0;
+      border-radius: 20px;
+    }
+    .left-card {
+      padding: 40px 40px 31px 20px;
+      display: flex;
+      justify-content: space-between;
+      background: url('/img/loyalty/left-card-bg.png') center 50% /100% no-repeat;
+      .left-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        h1 {
+          font-size: 48px;
+          font-weight: 700;
+          line-height: 1.2;
+        }
+        h2 {
+          font-size: 16px;
+          font-weight: 700;
+          margin: 8px 0 41px 0;
+        }
+      }
+      .small-left-content.left-content {
+        h1 {
+          font-size: 40px;
+        }
+      }
+      .nft {
+        position: relative;
+        width: 180px;
+        height: 241px;
+        padding: 10px;
+        font-size: 26px;
+        font-weight: 700;
+        text-align: center;
+        background: url('/img/loyalty/nft-bg.png') center 50% /100% no-repeat;
+        img {
+          width: 159px;
+          height: 180px;
+          margin-bottom: 10px;
+        }
+        .mark {
+          position: absolute;
+          top: 70px;
+          font-size: 62px;
+          left: calc(50% - 15px);
+        }
+      }
+    }
+    .coming-btn {
+      width: 266px;
+      height: 44px;
+      display: flex;
+      flex-shrink: 0;
+      justify-content: center;
+      align-items: center;
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 14px;
+      font-weight: 500;
+      background: url('/img/loyalty/coming-btn.svg') center 50% /100% no-repeat;
+    }
+    .right-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 40px 0 40px 20px;
+      background: url('/img/loyalty/right-card-bg.png') center 50% /100% no-repeat;
+      h1 {
+        color: #f0f;
+        font-size: 64px;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+      h2 {
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 32px;
+        margin: 4px 0 37px 0;
+      }
+    }
+  }
+  > footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+.mobile-subtitle {
+  width: 100%;
+  text-align: center;
+}
+.container-earn.container-earn-mobile {
+  padding: 20px 0px;
+  > header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    .left-card,
+    .right-card {
+      width: 311px;
+      height: 180px;
+      flex-shrink: 0;
+      border-radius: 10px;
+    }
+    .left-card {
+      padding: 20px 20px 15px 10px;
+      display: flex;
+      justify-content: space-between;
+      background: url('/img/loyalty/left-card-bg.png') center 50% /100% no-repeat;
+      .left-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        h1 {
+          font-size: 24px;
+          font-weight: 700;
+          line-height: 1.2;
+        }
+        h2 {
+          font-size: 12px;
+          font-weight: 700;
+          margin: 8px 0 41px 0;
+        }
+      }
+      .nft {
+        position: relative;
+        width: 108px;
+        height: 144px;
+        padding: 10px;
+        font-size: 14px;
+        border-radius: 5px;
+        background: url('/img/loyalty/nft-bg.png') center 50% /100% no-repeat;
+        img {
+          width: 88.226px;
+          height: 107.807px;
+          flex-shrink: 0;
+          margin-bottom: 5px;
+        }
+        .mark {
+          // background: red;
+          width: 108px;
+          height: 144px;
+          position: absolute;
+          top: 0;
+          left: 0;
+          font-size: 30px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          span {
+            transform: translateX(6px);
+          }
+        }
+      }
+    }
+    .coming-btn {
+      width: 148px;
+      height: 28px;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .right-card {
+      padding: 20px 0 20px 10px;
+      background: url('/img/loyalty/right-card-bg.png') center 50% /100% no-repeat;
+      h1 {
+        font-size: 32px;
+      }
+      h2 {
+        font-size: 12px;
+        line-height: 14px;
+        margin: 4px 0 37px 0;
+      }
+    }
+  }
+  > footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    h1 {
+      font-size: 16px;
+    }
+    img {
+      width: 100%;
+      margin-bottom: 8px;
+    }
+    .board-button.board-button-mobile {
+      margin: 0;
+    }
+  }
+}

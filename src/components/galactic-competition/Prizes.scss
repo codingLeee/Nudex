@@ -1,0 +1,240 @@
+#galactic-competition-Prizes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .h1 {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .h2 {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  img.line {
+    margin: 16px auto 0;
+    height: 18px;
+  }
+
+  .big-box {
+    overflow: hidden;
+    margin-top: 40px;
+    width: 1200px;
+    height: 1222px;
+    padding: 0 40px;
+    background-size: 1200px 1222px;
+    background-position: top center;
+    background-image: url('/img/galactic-competition/bg.svg');
+    .top-box {
+      margin-top: 80px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      .left-box,
+      .right-box {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        width: 548px;
+        height: 222px;
+        padding-bottom: 32px;
+        .t1 {
+          font-size: 36px;
+          font-weight: 700;
+        }
+        .t2 {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          font-size: 14px;
+          font-weight: 500;
+        }
+      }
+      .left-box {
+        background-image: url('/img/trading-competition/prize-pool-top-left.svg');
+      }
+      .right-box {
+        background-image: url('/img/trading-competition/prize-pool-top-right.svg');
+      }
+    }
+    .ranking-table-container {
+      width: 100%;
+      margin-top: 80px;
+
+      .ranking-header {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding: 16px 0;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.6);
+      }
+
+      .ranking-body {
+        .ranking-row {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+          align-items: center;
+          padding: 24px 0;
+
+          &.top-rank {
+            font-size: 20px;
+            padding: 24px 16px;
+            border-radius: 8px;
+            margin-bottom: 14px;
+            font-weight: bold;
+
+            .rank-column {
+              display: flex;
+              align-items: center;
+
+              .rank-badge {
+                width: 48px;
+                height: 48px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-right: 12px;
+
+                .rank-icon {
+                  font-size: 24px;
+                }
+              }
+
+              .rank-number {
+                font-size: 20px;
+              }
+            }
+          }
+
+          &.rank-1 {
+            border-radius: 8px;
+            border: 1px solid #ffce4b;
+            background: rgba(255, 206, 75, 0.06);
+            color: #ffce4b;
+            .rank-badge {
+            }
+          }
+
+          &.rank-2 {
+            color: #b613e7;
+            border-radius: 8px;
+            border: 1px solid #b613e7;
+            background: rgba(0, 188, 252, 0.06);
+            .rank-badge {
+            }
+          }
+
+          &.rank-3 {
+            color: #df6a43;
+            border-radius: 8px;
+            border: 1px solid #df6a43;
+            background: rgba(223, 106, 67, 0.06);
+            margin-bottom: 24px;
+            .rank-badge {
+            }
+          }
+
+          &.other-rank {
+            margin-bottom: 24px;
+          }
+        }
+      }
+    }
+  }
+}
+
+#galactic-competition-Prizes.mobile {
+  padding: 0 20px;
+  .h1 {
+    font-size: 24px;
+    margin-top: 60px;
+  }
+  .h2 {
+    font-size: 12px;
+  }
+  img.line {
+    margin-top: 8px;
+    height: 14px;
+  }
+
+  .big-box {
+    margin-top: 24px;
+    background: none;
+    width: 343px;
+    // aspect-ratio: 343 / 1082;
+    height: 1082px;
+    padding: 0 20px;
+    background-size: 343px 1082px;
+    background-image: url('/img/galactic-competition/big-box-mobile.svg');
+    .top-box {
+      flex-direction: column;
+      margin-top: 40px;
+      .left-box {
+        width: 100%;
+        padding-bottom: 16px;
+        height: 125px;
+        background-image: url('/img/galactic-competition/top-card.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+      .right-box {
+        width: 100%;
+        height: 125px;
+        background-image: url('/img/galactic-competition/bottom-card.svg');
+        background-size: contain;
+        padding-bottom: 16px;
+        background-repeat: no-repeat;
+      }
+      .t1 {
+        font-size: 20px;
+      }
+      .t2 {
+        font-size: 12px;
+        gap: 0px;
+      }
+    }
+    .ranking-table-container {
+      margin-top: 62px;
+      .ranking-header {
+        font-size: 12px;
+      }
+
+      .ranking-body {
+        .ranking-row {
+          font-size: 12px;
+          &.top-rank {
+            .rank-column {
+              font-size: 12px;
+              display: flex;
+              align-items: center;
+
+              .rank-badge {
+                width: 36px;
+                height: 36px;
+              }
+
+              .rank-number {
+                font-size: 12px;
+              }
+            }
+            &.rank-3 {
+              margin-bottom: 0px;
+            }
+          }
+
+          &.other-rank {
+            margin-bottom: 0px;
+          }
+        }
+      }
+    }
+  }
+}

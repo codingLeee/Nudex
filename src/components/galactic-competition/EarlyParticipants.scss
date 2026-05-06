@@ -1,0 +1,160 @@
+#galactic-competition-EarlyParticipants {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .h1 {
+    margin-top: 100px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .h2 {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+
+  .rect-box {
+    position: relative;
+    margin-top: 40px;
+    width: 1200px;
+    height: 526px;
+    background: url('/img/galactic-competition/trade-bg.svg') center 50% / 100% no-repeat;
+    > main {
+      padding: 102px 0 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      > .left,
+      > .right {
+        width: 532px;
+        height: 366px;
+
+        > main {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
+          height: 100%;
+          border-radius: 4px;
+          color: #0f0f0f;
+          font-size: 14px;
+          font-weight: 500;
+          img {
+            margin-top: 60px;
+            width: 80px;
+            height: 80px;
+          }
+          .t1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 20px;
+          }
+          .t2 {
+            text-align: center;
+            width: 344px;
+            margin-top: 22px;
+            font-size: 16px;
+            font-weight: 500;
+          }
+        }
+      }
+      > .left {
+        background-image: url('/img/trading-competition/right-flag.svg');
+      }
+      > .right {
+        .t1 {
+          font-size: 36px;
+          font-weight: 700;
+          background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+          background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+        }
+        .t2 {
+          font-size: 36px;
+          font-weight: 700;
+          margin-bottom: 24px;
+        }
+        .t3 {
+          font-size: 16px;
+          font-weight: 500;
+          margin-bottom: 16px;
+        }
+      }
+    }
+  }
+}
+#galactic-competition-EarlyParticipants.EarlyParticipants-mobile {
+  width: 100%;
+  padding: 20px;
+  .h1 {
+    margin-top: 100px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .h2 {
+    margin-top: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+  .rect-box {
+    width: 343px;
+    height: 547px;
+    margin-top: 24px;
+    background: url('/img/galactic-competition/mobile-early-bg.svg') center 50% / 100% no-repeat;
+    > main {
+      height: 100%;
+      display: flex;
+      padding: 0 20px;
+      flex-direction: column;
+
+      > .left {
+        width: 100%;
+        height: 277px;
+        order: 2;
+        background: url('/img/galactic-competition/flag.svg') center 50% / 100% no-repeat;
+        img {
+          width: 60px;
+          height: 60px;
+        }
+        .t1 {
+          font-size: 16px;
+        }
+        .t2 {
+          font-size: 12px;
+        }
+      }
+      .right {
+        order: 1;
+        width: 100%;
+        height: 166px;
+        .t1,
+        .t2 {
+          font-size: 20px;
+          text-align: center;
+        }
+        .t3 {
+          font-size: 14px;
+        }
+        > main {
+        }
+      }
+    }
+  }
+}

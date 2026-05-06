@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "歡迎來到 NuDEX AI",
+  "welcomeContent": "使用多種來源和工具來引用回答問題",
+  "taskTitle": "任務自動化",
+  "taskContent": "自動執行排程和提醒等任務。",
+  "multiTitle": "多語言支援",
+  "multiContent": "能流利地使用多種語言進行溝通。",
+  "imageGenerationTitle": "影像產生",
+  "imageGenerationContent": "根據使用者提示建立自訂影像。",
+  "codeTitle": "程式碼片段",
+  "codeContent": "根據需要提供快速、實用的程式碼範例。",
+  "regenerate": "再生",
+  "askme": "問我任何問題...",
+  "send": "發送",
+  "exceeded": "超出每日使用配額",
+  "limit": "您每天免費使用次數限制",
+  "deepThinking": "深度思考...",
+  "deepSeconds": "深度思考用時{{time}}秒",
+  "power": "數據支持",
+  "question1": "哪些幣種漲幅最高？",
+  "question2": "哪些幣種波動性最大？",
+  "question3": "哪些幣種交易最活躍？"
+}

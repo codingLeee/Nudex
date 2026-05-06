@@ -1,0 +1,50 @@
+{
+  "title": "Testnet Token Musluğu",
+  "description": "DEX test ortamımızda ticarete başlamak için burada testnet token'ları talep edin. Bu token'lar, platformu keşfetmek, özellikleri test etmek ve gerçek varlıklar kullanmadan geri bildirim sağlamak için gereklidir.",
+  "guide": "Musluk Rehberi",
+  "claimTip": "Tüm test token'ları her 24 saatte bir talep edilebilir.",
+  "activityClaimTip": "Her test token'ı bu süre zarfında yalnızca bir kez talep edilebilir: ",
+  "token": "Token",
+  "canClaim": "Talep edilebilir",
+  "claimed": "Talep edildi",
+  "action": "Eylem",
+  "state": "Durum",
+  "oneClickClaim": "Tek Tıkla Talep",
+  "claimInProgress": "Talep devam ediyor",
+  "continueClaim": "Talep etmeye devam et",
+  "tips": {
+    "loading": "NuDEX ticaret hesabınıza yatırılıyor, lütfen birkaç dakika bekleyin veya cüzdan bakiyenizi kontrol etmek için para yatırma sayfasına gidin.",
+    "success": "Test token'ları başarıyla NuDEX ticaret hesabınıza yatırıldı. Küçük bir gecikme olabilir, ticaret yapmadan veya para yatırma sayfasında cüzdan bakiyenizi kontrol etmeden önce yaklaşık bir dakika bekleyin.",
+    "failed": "Bazı test token'larınız başarıyla talep edilmedi. Lütfen tekrar talep edin."
+  },
+  "status": {
+    "notClaimed": "Talep Edilmedi",
+    "confirming": "Onaylanıyor",
+    "success": "Başarılı",
+    "failed": "Başarısız"
+  },
+  "claim": "Talep Et",
+  "claimSuccess": "Talep Başarılı",
+  "addToWallet": "Cüzdana Ekle",
+  "step1": {
+    "title": "Gas Ücretini Talep Et",
+    "description": "Test amaçlı gas ücreti olarak Test Metis kullanıyoruz, ticaret için NuDEX cüzdanınıza test varlıkları yatırırken gas ücretlerini karşılamak için Metis talep edin.",
+    "tip": "Diğer test token'larını talep etmek için METIS'e sahip olmalısınız.",
+    "guide": "Para yatırırken gas ücretlerini karşılamak için test METIS talep edin."
+  },
+  "step2": {
+    "title": "USDT Talep Et",
+    "description": "NuDEX'te ticaret ücretlerini karşılamak veya mevcut test token'larını satın almak için test USDT talep edin.",
+    "guide": "Gerçek varlıklar kullanmadan NuDEX test ortamında ticaret ücretlerini karşılamak veya mevcut test token'larını satın almak için test USDT talep edin."
+  },
+  "step3": {
+    "title": "Test Token'larını Talep Et",
+    "description": "NuDEX'teki ticaret özelliklerini, alım ve satım dahil, denemek için test token'larını talep edin.",
+    "guide": "NuDEX'teki ticaret özelliklerini, alım ve satım dahil, denemek için test token'larını talep edin."
+  },
+  "step4": {
+    "title": "Para Yatırma",
+    "description": "Test token'larını talep edip cüzdanınıza ekledikten sonra, istediğiniz miktarı NuDEX cüzdan adresinize yatırın ve güvenli ve sorunsuz ticaretin keyfini çıkarın.\nBu adım, merkezi bir borsa deneyimini taklit eder, testnet ticaret ortamımızda varlıklarınız üzerinde tam kontrol sağlar.",
+    "guide": "Test token'larını talep edip cüzdanınıza ekledikten sonra, istediğiniz miktarı NuDEX cüzdan adresinize yatırın. Ticaret için kullanmak istediğiniz miktarı etkinleştirin."
+  }
+}

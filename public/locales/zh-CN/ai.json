@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "欢迎来到 NuDEX AI",
+  "welcomeContent": "使用多种来源和工具回答问题并引用",
+  "taskTitle": "任务自动化",
+  "taskContent": "自动执行计划和提醒等任务。",
+  "multiTitle": "多语言支持",
+  "multiContent": "能够流利地使用各种语言进行交流。",
+  "imageGenerationTitle": "图像生成",
+  "imageGenerationContent": "根据用户提示创建自定义图像。",
+  "codeTitle": "代码片段",
+  "codeContent": "按需提供快速、实用的代码示例。",
+  "regenerate": "重新生成",
+  "askme": "问我任何问题...",
+  "send": "发送",
+  "exceeded": "超出每日使用配额",
+  "limit": "您每天的免费使用次数限制",
+  "deepThinking": "深度思考中...",
+  "deepSeconds": "深度思考用时{{time}}秒",
+  "power": "数据支持",
+  "question1": "哪些币种涨幅最高？",
+  "question2": "哪些币种波动性最大？",
+  "question3": "哪些币种交易最活跃？"
+}

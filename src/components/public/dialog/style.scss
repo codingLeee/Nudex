@@ -1,0 +1,90 @@
+.x-dialog-view {
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &.has-mask {
+    animation: showMask 100ms linear forwards;
+  }
+
+  &.mask-blur {
+    animation: showMask 100ms linear forwards;
+    backdrop-filter: blur(6px);
+  }
+}
+
+.x-dialog-ctr {
+  padding-top: 12px;
+  padding-bottom: 24px;
+  border-radius: 8px;
+  background-color: var(--trade-dialog-bg);
+}
+
+.x-dialog-title-ctr {
+  display: flex;
+  height: 50px;
+  padding: 0 24px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px 8px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--trade-font-light);
+  // cursor: move;
+  user-select: none;
+}
+
+.x-dialog-title {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.x-dialog-close {
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  fill: #fff;
+  opacity: 0.8;
+  padding: 3px;
+
+  cursor: pointer;
+  user-select: none;
+
+  &:hover {
+    opacity: 1;
+    background-color: var(--trade-color-normal);
+    border-radius: 8px;
+  }
+}
+
+.x-dialog-content {
+  padding: 0 24px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+@keyframes showMask {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: var(--trade-dialog-mask);
+  }
+}
+
+@keyframes showContents {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 1;
+  }
+}

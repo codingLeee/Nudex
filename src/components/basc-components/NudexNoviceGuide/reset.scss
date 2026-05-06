@@ -1,0 +1,12 @@
+.react-joyride__tooltip button:focus {
+  outline: none;
+}
+.react-joyride {
+  height: 0;
+}
+
+@media (max-width: 500px) {
+  .react-joyride__overlay {
+    display: none;
+  }
+}

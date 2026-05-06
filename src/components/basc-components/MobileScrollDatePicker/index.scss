@@ -1,0 +1,22 @@
+.rmc-picker-mask {
+  background: none;
+}
+
+.rmc-picker-item {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.rmc-picker-item-selected {
+  color: #fff;
+}
+
+.rmc-picker-item {
+  height: 44px;
+}
+
+.rmc-picker-indicator {
+  top: 86px !important;
+  height: 44px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}

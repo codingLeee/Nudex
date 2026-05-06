@@ -1,0 +1,1370 @@
+[
+  {
+    "cn": "阿富汗",
+    "en": "Afghanistan",
+    "phone_code": "+93",
+    "country_code": "af"
+  },
+  {
+    "cn": "阿尔巴尼亚",
+    "en": "Albania",
+    "phone_code": "+355",
+    "country_code": "al"
+  },
+  {
+    "cn": "阿尔及利亚",
+    "en": "Algeria",
+    "phone_code": "+213",
+    "country_code": "dz"
+  },
+  {
+    "cn": "美属萨摩亚",
+    "en": "American Samoa",
+    "phone_code": "+684",
+    "country_code": "as"
+  },
+  {
+    "cn": "安道尔",
+    "en": "Andorra",
+    "phone_code": "+376",
+    "country_code": "ad"
+  },
+  {
+    "cn": "安哥拉",
+    "en": "Angola",
+    "phone_code": "+244",
+    "country_code": "ao"
+  },
+  {
+    "cn": "安圭拉",
+    "en": "Anguilla",
+    "phone_code": "+1264",
+    "country_code": "ai"
+  },
+  {
+    "cn": "南极洲",
+    "en": "Antarctica",
+    "phone_code": "+672",
+    "country_code": "aq"
+  },
+  {
+    "cn": "安提瓜和巴布达",
+    "en": "Antigua and Barbuda",
+    "phone_code": "+1268",
+    "country_code": "ag"
+  },
+  {
+    "cn": "阿根廷",
+    "en": "Argentina",
+    "phone_code": "+54",
+    "country_code": "ar"
+  },
+  {
+    "cn": "亚美尼亚",
+    "en": "Armenia",
+    "phone_code": "+374",
+    "country_code": "am"
+  },
+  {
+    "cn": "阿鲁巴",
+    "en": "Aruba",
+    "phone_code": "+297",
+    "country_code": "aw"
+  },
+  {
+    "cn": "澳大利亚",
+    "en": "Australia",
+    "phone_code": "+61",
+    "country_code": "au"
+  },
+  {
+    "cn": "奥地利",
+    "en": "Austria",
+    "phone_code": "+43",
+    "country_code": "at"
+  },
+  {
+    "cn": "阿塞拜疆",
+    "en": "Azerbaijan",
+    "phone_code": "+994",
+    "country_code": "az"
+  },
+  {
+    "cn": "巴林",
+    "en": "Bahrain",
+    "phone_code": "+973",
+    "country_code": "bh"
+  },
+  {
+    "cn": "孟加拉国",
+    "en": "Bangladesh",
+    "phone_code": "+880",
+    "country_code": "bd"
+  },
+  {
+    "cn": "巴巴多斯",
+    "en": "Barbados",
+    "phone_code": "+1246",
+    "country_code": "bb"
+  },
+  {
+    "cn": "白俄罗斯",
+    "en": "Belarus",
+    "phone_code": "+375",
+    "country_code": "by"
+  },
+  {
+    "cn": "比利时",
+    "en": "Belgium",
+    "phone_code": "+32",
+    "country_code": "be"
+  },
+  {
+    "cn": "伯利兹",
+    "en": "Belize",
+    "phone_code": "+501",
+    "country_code": "bz"
+  },
+  {
+    "cn": "贝宁",
+    "en": "Benin",
+    "phone_code": "+229",
+    "country_code": "bj"
+  },
+  {
+    "cn": "百慕大",
+    "en": "Bermuda",
+    "phone_code": "+1441",
+    "country_code": "bm"
+  },
+  {
+    "cn": "不丹",
+    "en": "Bhutan",
+    "phone_code": "+975",
+    "country_code": "bt"
+  },
+  {
+    "cn": "玻利维亚",
+    "en": "Bolivia",
+    "phone_code": "+591",
+    "country_code": "bo"
+  },
+  {
+    "cn": "波黑",
+    "en": "Bosnia and Herzegovina",
+    "phone_code": "+387",
+    "country_code": "ba"
+  },
+  {
+    "cn": "博茨瓦纳",
+    "en": "Botswana",
+    "phone_code": "+267",
+    "country_code": "bw"
+  },
+  {
+    "cn": "巴西",
+    "en": "Brazil",
+    "phone_code": "+55",
+    "country_code": "br"
+  },
+  {
+    "cn": "英属维尔京群岛",
+    "en": "British Virgin Islands",
+    "phone_code": "+1284",
+    "country_code": "vg"
+  },
+  {
+    "cn": "文莱",
+    "en": "Brunei Darussalam",
+    "phone_code": "+673",
+    "country_code": "bn"
+  },
+  {
+    "cn": "保加利亚",
+    "en": "Bulgaria",
+    "phone_code": "+359",
+    "country_code": "bg"
+  },
+  {
+    "cn": "布基纳法索",
+    "en": "Burkina Faso",
+    "phone_code": "+226",
+    "country_code": "bf"
+  },
+  {
+    "cn": "缅甸",
+    "en": "Burma",
+    "phone_code": "+95",
+    "country_code": "mm"
+  },
+  {
+    "cn": "布隆迪",
+    "en": "Burundi",
+    "phone_code": "+257",
+    "country_code": "bi"
+  },
+  {
+    "cn": "柬埔寨",
+    "en": "Cambodia",
+    "phone_code": "+855",
+    "country_code": "kh"
+  },
+  {
+    "cn": "喀麦隆",
+    "en": "Cameroon",
+    "phone_code": "+237",
+    "country_code": "cm"
+  },
+  {
+    "cn": "加拿大",
+    "en": "Canada",
+    "phone_code": "+1",
+    "country_code": "ca"
+  },
+  {
+    "cn": "佛得角",
+    "en": "Cape Verde",
+    "phone_code": "+238",
+    "country_code": "cv"
+  },
+  {
+    "cn": "开曼群岛",
+    "en": "Cayman Islands",
+    "phone_code": "+1345",
+    "country_code": "ky"
+  },
+  {
+    "cn": "中非",
+    "en": "Central African Republic",
+    "phone_code": "+236",
+    "country_code": "cf"
+  },
+  {
+    "cn": "乍得",
+    "en": "Chad",
+    "phone_code": "+235",
+    "country_code": "td"
+  },
+  {
+    "cn": "智利",
+    "en": "Chile",
+    "phone_code": "+56",
+    "country_code": "cl"
+  },
+  {
+    "cn": "中国",
+    "en": "China",
+    "phone_code": "+86",
+    "country_code": "cn"
+  },
+  {
+    "cn": "圣诞岛",
+    "en": "Christmas Island",
+    "phone_code": "+61",
+    "country_code": "cx"
+  },
+  {
+    "cn": "科科斯（基林）群岛",
+    "en": "Cocos (Keeling) Islands",
+    "phone_code": "+61",
+    "country_code": "cc"
+  },
+  {
+    "cn": "哥伦比亚",
+    "en": "Colombia",
+    "phone_code": "+57",
+    "country_code": "co"
+  },
+  {
+    "cn": "科摩罗",
+    "en": "Comoros",
+    "phone_code": "+269",
+    "country_code": "km"
+  },
+  {
+    "cn": "刚果（金）",
+    "en": "Democratic Republic of the Congo",
+    "phone_code": "+243",
+    "country_code": "cd"
+  },
+  {
+    "cn": "刚果（布）",
+    "en": "Republic of the Congo",
+    "phone_code": "+242",
+    "country_code": "cg"
+  },
+  {
+    "cn": "库克群岛",
+    "en": "Cook Islands",
+    "phone_code": "+682",
+    "country_code": "ck"
+  },
+  {
+    "cn": "哥斯达黎加",
+    "en": "Costa Rica",
+    "phone_code": "+506",
+    "country_code": "cr"
+  },
+  {
+    "cn": "科特迪瓦",
+    "en": "Cote d'Ivoire",
+    "phone_code": "+225",
+    "country_code": "ci"
+  },
+  {
+    "cn": "克罗地亚",
+    "en": "Croatia",
+    "phone_code": "+385",
+    "country_code": "hr"
+  },
+  {
+    "cn": "古巴",
+    "en": "Cuba",
+    "phone_code": "+53",
+    "country_code": "cu"
+  },
+  {
+    "cn": "塞浦路斯",
+    "en": "Cyprus",
+    "phone_code": "+357",
+    "country_code": "cy"
+  },
+  {
+    "cn": "捷克",
+    "en": "Czech Republic",
+    "phone_code": "+420",
+    "country_code": "cz"
+  },
+  {
+    "cn": "丹麦",
+    "en": "Denmark",
+    "phone_code": "+45",
+    "country_code": "dk"
+  },
+  {
+    "cn": "吉布提",
+    "en": "Djibouti",
+    "phone_code": "+253",
+    "country_code": "dj"
+  },
+  {
+    "cn": "多米尼克",
+    "en": "Dominica",
+    "phone_code": "+1767",
+    "country_code": "dm"
+  },
+  {
+    "cn": "多米尼加",
+    "en": "Dominican Republic",
+    "phone_code": "+1809",
+    "country_code": "do"
+  },
+  {
+    "cn": "厄瓜多尔",
+    "en": "Ecuador",
+    "phone_code": "+593",
+    "country_code": "ec"
+  },
+  {
+    "cn": "埃及",
+    "en": "Egypt",
+    "phone_code": "+20",
+    "country_code": "eg"
+  },
+  {
+    "cn": "萨尔瓦多",
+    "en": "El Salvador",
+    "phone_code": "+503",
+    "country_code": "sv"
+  },
+  {
+    "cn": "赤道几内亚",
+    "en": "Equatorial Guinea",
+    "phone_code": "+240",
+    "country_code": "gq"
+  },
+  {
+    "cn": "厄立特里亚",
+    "en": "Eritrea",
+    "phone_code": "+291",
+    "country_code": "er"
+  },
+  {
+    "cn": "爱沙尼亚",
+    "en": "Estonia",
+    "phone_code": "+372",
+    "country_code": "ee"
+  },
+  {
+    "cn": "埃塞俄比亚",
+    "en": "Ethiopia",
+    "phone_code": "+251",
+    "country_code": "et"
+  },
+  {
+    "cn": "福克兰群岛（马尔维纳斯）",
+    "en": "Falkland Islands (Islas Malvinas)",
+    "phone_code": "+500",
+    "country_code": "fk"
+  },
+  {
+    "cn": "法罗群岛",
+    "en": "Faroe Islands",
+    "phone_code": "+298",
+    "country_code": "fo"
+  },
+  {
+    "cn": "斐济",
+    "en": "Fiji",
+    "phone_code": "+679",
+    "country_code": "fj"
+  },
+  {
+    "cn": "芬兰",
+    "en": "Finland",
+    "phone_code": "+358",
+    "country_code": "fi"
+  },
+  {
+    "cn": "法国",
+    "en": "France",
+    "phone_code": "+33",
+    "country_code": "fr"
+  },
+  {
+    "cn": "法属圭亚那",
+    "en": "French Guiana",
+    "phone_code": "+594",
+    "country_code": "gf"
+  },
+  {
+    "cn": "法属波利尼西亚",
+    "en": "French Polynesia",
+    "phone_code": "+689",
+    "country_code": "pf"
+  },
+  {
+    "cn": "加蓬",
+    "en": "Gabon",
+    "phone_code": "+241",
+    "country_code": "ga"
+  },
+  {
+    "cn": "格鲁吉亚",
+    "en": "Georgia",
+    "phone_code": "+995",
+    "country_code": "ge"
+  },
+  {
+    "cn": "德国",
+    "en": "Germany",
+    "phone_code": "+49",
+    "country_code": "de"
+  },
+  {
+    "cn": "加纳",
+    "en": "Ghana",
+    "phone_code": "+233",
+    "country_code": "gh"
+  },
+  {
+    "cn": "直布罗陀",
+    "en": "Gibraltar",
+    "phone_code": "+350",
+    "country_code": "gi"
+  },
+  {
+    "cn": "希腊",
+    "en": "Greece",
+    "phone_code": "+30",
+    "country_code": "gr"
+  },
+  {
+    "cn": "格陵兰",
+    "en": "Greenland",
+    "phone_code": "+299",
+    "country_code": "gl"
+  },
+  {
+    "cn": "格林纳达",
+    "en": "Grenada",
+    "phone_code": "+1473",
+    "country_code": "gd"
+  },
+  {
+    "cn": "瓜德罗普",
+    "en": "Guadeloupe",
+    "phone_code": "+590",
+    "country_code": "gp"
+  },
+  {
+    "cn": "关岛",
+    "en": "Guam",
+    "phone_code": "+1671",
+    "country_code": "gu"
+  },
+  {
+    "cn": "危地马拉",
+    "en": "Guatemala",
+    "phone_code": "+502",
+    "country_code": "gt"
+  },
+  {
+    "cn": "根西岛",
+    "en": "Guernsey",
+    "phone_code": "+1481",
+    "country_code": "gg"
+  },
+  {
+    "cn": "几内亚",
+    "en": "Guinea",
+    "phone_code": "+224",
+    "country_code": "gn"
+  },
+  {
+    "cn": "几内亚比绍",
+    "en": "Guinea-Bissau",
+    "phone_code": "+245",
+    "country_code": "gw"
+  },
+  {
+    "cn": "圭亚那",
+    "en": "Guyana",
+    "phone_code": "+592",
+    "country_code": "gy"
+  },
+  {
+    "cn": "海地",
+    "en": "Haiti",
+    "phone_code": "+509",
+    "country_code": "ht"
+  },
+  {
+    "cn": "梵蒂冈",
+    "en": "Holy See (Vatican City)",
+    "phone_code": "+379",
+    "country_code": "va"
+  },
+  {
+    "cn": "洪都拉斯",
+    "en": "Honduras",
+    "phone_code": "+504",
+    "country_code": "hn"
+  },
+  {
+    "cn": "香港",
+    "en": "Hong Kong (SAR)",
+    "phone_code": "+852",
+    "country_code": "hk"
+  },
+  {
+    "cn": "匈牙利",
+    "en": "Hungary",
+    "phone_code": "+36",
+    "country_code": "hu"
+  },
+  {
+    "cn": "冰岛",
+    "en": "Iceland",
+    "phone_code": "+354",
+    "country_code": "is"
+  },
+  {
+    "cn": "印度",
+    "en": "India",
+    "phone_code": "+91",
+    "country_code": "in"
+  },
+  {
+    "cn": "印度尼西亚",
+    "en": "Indonesia",
+    "phone_code": "+62",
+    "country_code": "id"
+  },
+  {
+    "cn": "伊朗",
+    "en": "Iran",
+    "phone_code": "+98",
+    "country_code": "ir"
+  },
+  {
+    "cn": "伊拉克",
+    "en": "Iraq",
+    "phone_code": "+964",
+    "country_code": "iq"
+  },
+  {
+    "cn": "爱尔兰",
+    "en": "Ireland",
+    "phone_code": "+353",
+    "country_code": "ie"
+  },
+  {
+    "cn": "以色列",
+    "en": "Israel",
+    "phone_code": "+972",
+    "country_code": "il"
+  },
+  {
+    "cn": "意大利",
+    "en": "Italy",
+    "phone_code": "+39",
+    "country_code": "it"
+  },
+  {
+    "cn": "牙买加",
+    "en": "Jamaica",
+    "phone_code": "+1876",
+    "country_code": "jm"
+  },
+  {
+    "cn": "日本",
+    "en": "Japan",
+    "phone_code": "+81",
+    "country_code": "jp"
+  },
+  {
+    "cn": "约旦",
+    "en": "Jordan",
+    "phone_code": "+962",
+    "country_code": "jo"
+  },
+  {
+    "cn": "哈萨克斯坦",
+    "en": "Kazakhstan",
+    "phone_code": "+73",
+    "country_code": "kz"
+  },
+  {
+    "cn": "肯尼亚",
+    "en": "Kenya",
+    "phone_code": "+254",
+    "country_code": "ke"
+  },
+  {
+    "cn": "基里巴斯",
+    "en": "Kiribati",
+    "phone_code": "+686",
+    "country_code": "ki"
+  },
+  {
+    "cn": "朝鲜",
+    "en": "North Korea",
+    "phone_code": "+850",
+    "country_code": "kp"
+  },
+  {
+    "cn": "韩国",
+    "en": "South Korea",
+    "phone_code": "+82",
+    "country_code": "kr"
+  },
+  {
+    "cn": "科威特",
+    "en": "Kuwait",
+    "phone_code": "+965",
+    "country_code": "kw"
+  },
+  {
+    "cn": "吉尔吉斯斯坦",
+    "en": "Kyrgyzstan",
+    "phone_code": "+996",
+    "country_code": "kg"
+  },
+  {
+    "cn": "老挝",
+    "en": "Laos",
+    "phone_code": "+856",
+    "country_code": "la"
+  },
+  {
+    "cn": "拉脱维亚",
+    "en": "Latvia",
+    "phone_code": "+371",
+    "country_code": "lv"
+  },
+  {
+    "cn": "黎巴嫩",
+    "en": "Lebanon",
+    "phone_code": "+961",
+    "country_code": "lb"
+  },
+  {
+    "cn": "莱索托",
+    "en": "Lesotho",
+    "phone_code": "+266",
+    "country_code": "ls"
+  },
+  {
+    "cn": "利比里亚",
+    "en": "Liberia",
+    "phone_code": "+231",
+    "country_code": "lr"
+  },
+  {
+    "cn": "利比亚",
+    "en": "Libya",
+    "phone_code": "+218",
+    "country_code": "ly"
+  },
+  {
+    "cn": "列支敦士登",
+    "en": "Liechtenstein",
+    "phone_code": "+423",
+    "country_code": "li"
+  },
+  {
+    "cn": "立陶宛",
+    "en": "Lithuania",
+    "phone_code": "+370",
+    "country_code": "lt"
+  },
+  {
+    "cn": "卢森堡",
+    "en": "Luxembourg",
+    "phone_code": "+352",
+    "country_code": "lu"
+  },
+  {
+    "cn": "澳门",
+    "en": "Macao",
+    "phone_code": "+853",
+    "country_code": "mo"
+  },
+  {
+    "cn": "前南马其顿",
+    "en": "The Former Yugoslav Republic of Macedonia",
+    "phone_code": "+389",
+    "country_code": "mk"
+  },
+  {
+    "cn": "马达加斯加",
+    "en": "Madagascar",
+    "phone_code": "+261",
+    "country_code": "mg"
+  },
+  {
+    "cn": "马拉维",
+    "en": "Malawi",
+    "phone_code": "+265",
+    "country_code": "mw"
+  },
+  {
+    "cn": "马来西亚",
+    "en": "Malaysia",
+    "phone_code": "+60",
+    "country_code": "my"
+  },
+  {
+    "cn": "马尔代夫",
+    "en": "Maldives",
+    "phone_code": "+960",
+    "country_code": "mv"
+  },
+  {
+    "cn": "马里",
+    "en": "Mali",
+    "phone_code": "+223",
+    "country_code": "ml"
+  },
+  {
+    "cn": "马耳他",
+    "en": "Malta",
+    "phone_code": "+356",
+    "country_code": "mt"
+  },
+  {
+    "cn": "马绍尔群岛",
+    "en": "Marshall Islands",
+    "phone_code": "+692",
+    "country_code": "mh"
+  },
+  {
+    "cn": "马提尼克",
+    "en": "Martinique",
+    "phone_code": "+596",
+    "country_code": "mq"
+  },
+  {
+    "cn": "毛里塔尼亚",
+    "en": "Mauritania",
+    "phone_code": "+222",
+    "country_code": "mr"
+  },
+  {
+    "cn": "毛里求斯",
+    "en": "Mauritius",
+    "phone_code": "+230",
+    "country_code": "mu"
+  },
+  {
+    "cn": "马约特",
+    "en": "Mayotte",
+    "phone_code": "+269",
+    "country_code": "yt"
+  },
+  {
+    "cn": "墨西哥",
+    "en": "Mexico",
+    "phone_code": "+52",
+    "country_code": "mx"
+  },
+  {
+    "cn": "密克罗尼西亚",
+    "en": "Federated States of Micronesia",
+    "phone_code": "+691",
+    "country_code": "fm"
+  },
+  {
+    "cn": "摩尔多瓦",
+    "en": "Moldova",
+    "phone_code": "+373",
+    "country_code": "md"
+  },
+  {
+    "cn": "摩纳哥",
+    "en": "Monaco",
+    "phone_code": "+377",
+    "country_code": "mc"
+  },
+  {
+    "cn": "蒙古",
+    "en": "Mongolia",
+    "phone_code": "+976",
+    "country_code": "mn"
+  },
+  {
+    "cn": "蒙特塞拉特",
+    "en": "Montserrat",
+    "phone_code": "+1664",
+    "country_code": "ms"
+  },
+  {
+    "cn": "摩洛哥",
+    "en": "Morocco",
+    "phone_code": "+212",
+    "country_code": "ma"
+  },
+  {
+    "cn": "莫桑比克",
+    "en": "Mozambique",
+    "phone_code": "+258",
+    "country_code": "mz"
+  },
+  {
+    "cn": "纳米尼亚",
+    "en": "Namibia",
+    "phone_code": "+264",
+    "country_code": "na"
+  },
+  {
+    "cn": "瑙鲁",
+    "en": "Nauru",
+    "phone_code": "+674",
+    "country_code": "nr"
+  },
+  {
+    "cn": "尼泊尔",
+    "en": "Nepal",
+    "phone_code": "+977",
+    "country_code": "np"
+  },
+  {
+    "cn": "荷兰",
+    "en": "Netherlands",
+    "phone_code": "+31",
+    "country_code": "nl"
+  },
+  {
+    "cn": "新喀里多尼亚",
+    "en": "New Caledonia",
+    "phone_code": "+687",
+    "country_code": "nc"
+  },
+  {
+    "cn": "新西兰",
+    "en": "New Zealand",
+    "phone_code": "+64",
+    "country_code": "nz"
+  },
+  {
+    "cn": "尼加拉瓜",
+    "en": "Nicaragua",
+    "phone_code": "+505",
+    "country_code": "ni"
+  },
+  {
+    "cn": "尼日尔",
+    "en": "Niger",
+    "phone_code": "+227",
+    "country_code": "ne"
+  },
+  {
+    "cn": "尼日利亚",
+    "en": "Nigeria",
+    "phone_code": "+234",
+    "country_code": "ng"
+  },
+  {
+    "cn": "纽埃",
+    "en": "Niue",
+    "phone_code": "+683",
+    "country_code": "nu"
+  },
+  {
+    "cn": "诺福克岛",
+    "en": "Norfolk Island",
+    "phone_code": "+6723",
+    "country_code": "nf"
+  },
+  {
+    "cn": "北马里亚纳",
+    "en": "Northern Mariana Islands",
+    "phone_code": "+1",
+    "country_code": "mp"
+  },
+  {
+    "cn": "挪威",
+    "en": "Norway",
+    "phone_code": "+47",
+    "country_code": "no"
+  },
+  {
+    "cn": "阿曼",
+    "en": "Oman",
+    "phone_code": "+968",
+    "country_code": "om"
+  },
+  {
+    "cn": "巴基斯坦",
+    "en": "Pakistan",
+    "phone_code": "+92",
+    "country_code": "pk"
+  },
+  {
+    "cn": "帕劳",
+    "en": "Palau",
+    "phone_code": "+680",
+    "country_code": "pw"
+  },
+  {
+    "cn": "巴拿马",
+    "en": "Panama",
+    "phone_code": "+507",
+    "country_code": "pa"
+  },
+  {
+    "cn": "巴布亚新几内亚",
+    "en": "Papua New Guinea",
+    "phone_code": "+675",
+    "country_code": "pg"
+  },
+  {
+    "cn": "巴拉圭",
+    "en": "Paraguay",
+    "phone_code": "+595",
+    "country_code": "py"
+  },
+  {
+    "cn": "秘鲁",
+    "en": "Peru",
+    "phone_code": "+51",
+    "country_code": "pe"
+  },
+  {
+    "cn": "菲律宾",
+    "en": "Philippines",
+    "phone_code": "+63",
+    "country_code": "ph"
+  },
+  {
+    "cn": "波兰",
+    "en": "Poland",
+    "phone_code": "+48",
+    "country_code": "pl"
+  },
+  {
+    "cn": "葡萄牙",
+    "en": "Portugal",
+    "phone_code": "+351",
+    "country_code": "pt"
+  },
+  {
+    "cn": "波多黎各",
+    "en": "Puerto Rico",
+    "phone_code": "+1809",
+    "country_code": "pr"
+  },
+  {
+    "cn": "卡塔尔",
+    "en": "Qatar",
+    "phone_code": "+974",
+    "country_code": "qa"
+  },
+  {
+    "cn": "留尼汪",
+    "en": "Reunion",
+    "phone_code": "+262",
+    "country_code": "re"
+  },
+  {
+    "cn": "罗马尼亚",
+    "en": "Romania",
+    "phone_code": "+40",
+    "country_code": "ro"
+  },
+  {
+    "cn": "俄罗斯",
+    "en": "Russia",
+    "phone_code": "+7",
+    "country_code": "ru"
+  },
+  {
+    "cn": "卢旺达",
+    "en": "Rwanda",
+    "phone_code": "+250",
+    "country_code": "rw"
+  },
+  {
+    "cn": "圣赫勒拿",
+    "en": "Saint Helena",
+    "phone_code": "+290",
+    "country_code": "sh"
+  },
+  {
+    "cn": "圣基茨和尼维斯",
+    "en": "Saint Kitts and Nevis",
+    "phone_code": "+1869",
+    "country_code": "kn"
+  },
+  {
+    "cn": "圣卢西亚",
+    "en": "Saint Lucia",
+    "phone_code": "+1758",
+    "country_code": "lc"
+  },
+  {
+    "cn": "圣皮埃尔和密克隆",
+    "en": "Saint Pierre and Miquelon",
+    "phone_code": "+508",
+    "country_code": "pm"
+  },
+  {
+    "cn": "圣文森特和格林纳丁斯",
+    "en": "Saint Vincent and the Grenadines",
+    "phone_code": "+1784",
+    "country_code": "vc"
+  },
+  {
+    "cn": "萨摩亚",
+    "en": "Samoa",
+    "phone_code": "+685",
+    "country_code": "ws"
+  },
+  {
+    "cn": "圣马力诺",
+    "en": "San Marino",
+    "phone_code": "+378",
+    "country_code": "sm"
+  },
+  {
+    "cn": "圣多美和普林西比",
+    "en": "Sao Tome and Principe",
+    "phone_code": "+239",
+    "country_code": "st"
+  },
+  {
+    "cn": "沙特阿拉伯",
+    "en": "Saudi Arabia",
+    "phone_code": "+966",
+    "country_code": "sa"
+  },
+  {
+    "cn": "塞内加尔",
+    "en": "Senegal",
+    "phone_code": "+221",
+    "country_code": "sn"
+  },
+  {
+    "cn": "塞舌尔",
+    "en": "Seychelles",
+    "phone_code": "+248",
+    "country_code": "sc"
+  },
+  {
+    "cn": "塞拉利",
+    "en": "Sierra Leone",
+    "phone_code": "+232",
+    "country_code": "sl"
+  },
+  {
+    "cn": "新加坡",
+    "en": "Singapore",
+    "phone_code": "+65",
+    "country_code": "sg"
+  },
+  {
+    "cn": "斯洛伐克",
+    "en": "Slovakia",
+    "phone_code": "+421",
+    "country_code": "sk"
+  },
+  {
+    "cn": "斯洛文尼亚",
+    "en": "Slovenia",
+    "phone_code": "+386",
+    "country_code": "si"
+  },
+  {
+    "cn": "所罗门群岛",
+    "en": "Solomon Islands",
+    "phone_code": "+677",
+    "country_code": "sb"
+  },
+  {
+    "cn": "索马里",
+    "en": "Somalia",
+    "phone_code": "+252",
+    "country_code": "so"
+  },
+  {
+    "cn": "南非",
+    "en": "South Africa",
+    "phone_code": "+27",
+    "country_code": "za"
+  },
+  {
+    "cn": "西班牙",
+    "en": "Spain",
+    "phone_code": "+34",
+    "country_code": "es"
+  },
+  {
+    "cn": "斯里兰卡",
+    "en": "Sri Lanka",
+    "phone_code": "+94",
+    "country_code": "lk"
+  },
+  {
+    "cn": "苏丹",
+    "en": "Sudan",
+    "phone_code": "+249",
+    "country_code": "sd"
+  },
+  {
+    "cn": "苏里南",
+    "en": "Suriname",
+    "phone_code": "+597",
+    "country_code": "sr"
+  },
+  {
+    "cn": "斯瓦尔巴岛和扬马延岛",
+    "en": "Svalbard",
+    "phone_code": "+47",
+    "country_code": "sj"
+  },
+  {
+    "cn": "斯威士兰",
+    "en": "Swaziland",
+    "phone_code": "+268",
+    "country_code": "sz"
+  },
+  {
+    "cn": "瑞典",
+    "en": "Sweden",
+    "phone_code": "+46",
+    "country_code": "se"
+  },
+  {
+    "cn": "瑞士",
+    "en": "Switzerland",
+    "phone_code": "+41",
+    "country_code": "ch"
+  },
+  {
+    "cn": "叙利亚",
+    "en": "Syria",
+    "phone_code": "+963",
+    "country_code": "sy"
+  },
+  {
+    "cn": "台湾",
+    "en": "Taiwan",
+    "phone_code": "+886",
+    "country_code": "tw"
+  },
+  {
+    "cn": "塔吉克斯坦",
+    "en": "Tajikistan",
+    "phone_code": "+992",
+    "country_code": "tj"
+  },
+  {
+    "cn": "坦桑尼亚",
+    "en": "Tanzania",
+    "phone_code": "+255",
+    "country_code": "tz"
+  },
+  {
+    "cn": "泰国",
+    "en": "Thailand",
+    "phone_code": "+66",
+    "country_code": "th"
+  },
+  {
+    "cn": "巴哈马",
+    "en": "The Bahamas",
+    "phone_code": "+1242",
+    "country_code": "bs"
+  },
+  {
+    "cn": "冈比亚",
+    "en": "The Gambia",
+    "phone_code": "+220",
+    "country_code": "gm"
+  },
+  {
+    "cn": "多哥",
+    "en": "Togo",
+    "phone_code": "+228",
+    "country_code": "tg"
+  },
+  {
+    "cn": "托克劳",
+    "en": "Tokelau",
+    "phone_code": "+690",
+    "country_code": "tk"
+  },
+  {
+    "cn": "汤加",
+    "en": "Tonga",
+    "phone_code": "+676",
+    "country_code": "to"
+  },
+  {
+    "cn": "特立尼达和多巴哥",
+    "en": "Trinidad and Tobago",
+    "phone_code": "+1868",
+    "country_code": "tt"
+  },
+  {
+    "cn": "突尼斯",
+    "en": "Tunisia",
+    "phone_code": "+216",
+    "country_code": "tn"
+  },
+  {
+    "cn": "土耳其",
+    "en": "Turkey",
+    "phone_code": "+90",
+    "country_code": "tr"
+  },
+  {
+    "cn": "土库曼斯坦",
+    "en": "Turkmenistan",
+    "phone_code": "+993",
+    "country_code": "tm"
+  },
+  {
+    "cn": "特克斯和凯科斯群岛",
+    "en": "Turks and Caicos Islands",
+    "phone_code": "+1649",
+    "country_code": "tc"
+  },
+  {
+    "cn": "图瓦卢",
+    "en": "Tuvalu",
+    "phone_code": "+688",
+    "country_code": "tv"
+  },
+  {
+    "cn": "乌干达",
+    "en": "Uganda",
+    "phone_code": "+256",
+    "country_code": "ug"
+  },
+  {
+    "cn": "乌克兰",
+    "en": "Ukraine",
+    "phone_code": "+380",
+    "country_code": "ua"
+  },
+  {
+    "cn": "阿拉伯联合酋长国",
+    "en": "United Arab Emirates",
+    "phone_code": "+971",
+    "country_code": "ae"
+  },
+  {
+    "cn": "英国",
+    "en": "United Kingdom",
+    "phone_code": "+44",
+    "country_code": "gb"
+  },
+  {
+    "cn": "美国",
+    "en": "United States",
+    "phone_code": "+1",
+    "country_code": "us"
+  },
+  {
+    "cn": "乌拉圭",
+    "en": "Uruguay",
+    "phone_code": "+598",
+    "country_code": "uy"
+  },
+  {
+    "cn": "乌兹别克斯坦",
+    "en": "Uzbekistan",
+    "phone_code": "+998",
+    "country_code": "uz"
+  },
+  {
+    "cn": "瓦努阿图",
+    "en": "Vanuatu",
+    "phone_code": "+678",
+    "country_code": "vu"
+  },
+  {
+    "cn": "委内瑞拉",
+    "en": "Venezuela",
+    "phone_code": "+58",
+    "country_code": "ve"
+  },
+  {
+    "cn": "越南",
+    "en": "Vietnam",
+    "phone_code": "+84",
+    "country_code": "vn"
+  },
+  {
+    "cn": "美属维尔京群岛",
+    "en": "Virgin Islands",
+    "phone_code": "+1340",
+    "country_code": "vi"
+  },
+  {
+    "cn": "瓦利斯和富图纳",
+    "en": "Wallis and Futuna",
+    "phone_code": "+681",
+    "country_code": "wf"
+  },
+  {
+    "cn": "也门",
+    "en": "Yemen",
+    "phone_code": "+967",
+    "country_code": "ye"
+  },
+  {
+    "cn": "赞比亚",
+    "en": "Zambia",
+    "phone_code": "+260",
+    "country_code": "zm"
+  },
+  {
+    "cn": "津巴布韦",
+    "en": "Zimbabwe",
+    "phone_code": "+263",
+    "country_code": "zw"
+  }
+]

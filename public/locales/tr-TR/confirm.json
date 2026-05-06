@@ -1,0 +1,13 @@
+{
+  "title": "Onay",
+  "content": "Lütfen \"Nudex\" (https://nudex.io) ile cüzdanınızı bağlamayı yetkilendirmeyi kabul ettiğinizi onaylayın.",
+  "tip-header": "Paylaşmayı kabul ettiniz",
+  "tip-footer": "İzni iptal etmek isterseniz, hesabınızdan yapabilirsiniz.",
+  "confirms": [
+    "Kullanıcı bilgileri",
+    "Cüzdan adresi",
+    "Proje, işlemleri başlatırken onayınızı gerektirecektir"
+  ],
+  "decline": "Reddet",
+  "accept": "Kabul et"
+}

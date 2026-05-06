@@ -1,0 +1,13 @@
+{
+  "title": "Confirmation",
+  "content": "Please confirm that you agree to authorize \"Nudex\" (https://nudex.io) to connect with your wallet.",
+  "tip-header": "You have consented to share",
+  "tip-footer": "If you wish to revoke permission, you may do so in your account.",
+  "confirms": [
+    "User information",
+    "Wallet address",
+    "Project will need your confirmation when initiating transactions"
+  ],
+  "decline": "Decline",
+  "accept": "Accept"
+}

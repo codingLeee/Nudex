@@ -1,0 +1,130 @@
+.referral-ranking-table {
+  width: 100%;
+  margin: 80px auto;
+  max-width: 1200px;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  .title {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+    margin: 20px auto;
+    border-collapse: collapse;
+
+    thead {
+      th {
+        padding: 16px;
+        color: rgba(255, 255, 255, 0.6);
+        text-align: start;
+        font-size: 14px;
+      }
+    }
+
+    tbody {
+      tr {
+        td {
+          padding: 24px 16px;
+        }
+        .address-box {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          svg {
+            cursor: pointer;
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+            color: #000;
+            &:hover {
+              fill: #b613e7;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .pagination-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    // border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .current-user-rank {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 1196px;
+    height: 100%;
+    padding: 1px;
+    color: #b613e7;
+    background: url('/img/trading-competition/rank-me.png') center / 100% 100%;
+  }
+}
+.referral-ranking-table.mobile-ranking-table {
+  width: auto;
+  .title {
+    font-size: 24px;
+  }
+  table {
+    width: 100%;
+    margin: 20px auto;
+    table-layout: auto;
+    thead {
+      th {
+        font-size: 12px;
+      }
+    }
+
+    tbody {
+      tr {
+        td {
+          font-size: 12px;
+        }
+        .rank {
+        }
+        .address-box {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 8px;
+          svg {
+            width: 24px;
+            height: 24px;
+          }
+        }
+      }
+    }
+  }
+
+  .pagination-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    // border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .current-user-rank {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 1196px;
+    height: 100%;
+  }
+}

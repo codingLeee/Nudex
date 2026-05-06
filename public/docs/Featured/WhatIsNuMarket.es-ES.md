@@ -1,0 +1,1 @@
+[NuMarket](https://nuscriptions.com/numarket) es un mercado especializado, similar a una plataforma NFT, donde los usuarios pueden listar sus inscripciones para la venta. Explore las listas para descubrir inscripciones que resuenen con usted y complete su compra para transferir la propiedad a su billetera sin problemas.

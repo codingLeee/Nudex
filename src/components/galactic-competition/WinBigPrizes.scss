@@ -1,0 +1,174 @@
+#galactic-competition-WinBigPrizes {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 7 / 3;
+  min-height: 660px;
+  // background: url('/img/galactic-competition/bg.png') center 100%/100% no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .cup {
+    position: absolute;
+    right: -60px;
+    width: 781px;
+    height: 660px;
+  }
+
+  main {
+    width: 1200px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    .h1,
+    .h2 {
+      font-size: 54px;
+      font-weight: 700;
+      z-index: 2;
+    }
+    .h2 {
+      margin-top: 10px;
+      background: linear-gradient(90deg, #b613e7 0%, #f0f 44.71%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .status {
+      .h3 {
+        margin-top: 40px;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .time-box {
+        margin-top: 16px;
+        display: flex;
+        align-items: center;
+        z-index: 2;
+        div {
+          display: flex;
+          width: 60px;
+          height: 60px;
+          padding: 8px;
+          justify-content: center;
+          align-items: center;
+          border-radius: 4px;
+          background: #fff;
+          color: #141414;
+          font-size: 24px;
+          font-weight: 700;
+        }
+        span {
+          margin: 16px;
+          color: #fff;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+      .h4 {
+        margin-top: 16px;
+        color: #909090;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .btn-box {
+        margin-top: 24px;
+        display: flex;
+        gap: 24px;
+        .MuiButton-outlined {
+          z-index: 2;
+          color: #fff;
+          &:hover {
+            background: rgba(255, 255, 255, 0.08);
+          }
+        }
+      }
+    }
+    .status.end {
+      .h3 {
+        font-size: 36px;
+        font-weight: 500;
+        color: #909090;
+      }
+    }
+  }
+}
+
+#galactic-competition-WinBigPrizes.mobile {
+  background: none;
+  min-height: 500px;
+  margin-top: 90px;
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    .mobile-cup {
+      max-width: 100%;
+      margin-bottom: 16px;
+    }
+    .h3 {
+      margin-top: 16px;
+    }
+    .h1,
+    .h2 {
+      text-align: center;
+      font-size: 24px;
+    }
+    .h2 {
+      text-align: center;
+      margin-top: 0;
+      font-size: 32px;
+    }
+    .h4 {
+      margin-top: 8px;
+      font-size: 12px;
+    }
+    .time-box {
+      justify-content: center;
+      div {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+      }
+      span {
+        margin: 8px;
+      }
+    }
+    .btn-box {
+      gap: 16px;
+      justify-content: center;
+      .MuiButton-contained {
+        font-size: 14px;
+      }
+      .MuiButton-outlined {
+        font-size: 14px;
+      }
+    }
+
+    .status {
+      width: 100%;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .status.InProgress {
+      .btn-box {
+        width: 100%;
+        display: flex;
+        gap: 16px;
+        > Button:first-child,
+        > Button:nth-child(2) {
+          width: 40%;
+        }
+      }
+    }
+    .status.end {
+      .h3 {
+        margin-top: 16px;
+        font-size: 20px;
+      }
+    }
+  }
+}

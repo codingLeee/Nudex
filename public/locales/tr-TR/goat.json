@@ -1,0 +1,74 @@
+{
+  "slogan": "GOAT One Piece'in sonsuz olanaklarını keşfedin",
+  "slogan2": "Katılın ve sınırsız Goat Puanları paylaşın!",
+  "section1": {
+    "title": "GOAT One Piece - BTC L2'nin Geleceğine Açılan Kapı",
+    "text1": "Çeşitli macera görevlerine katılarak merkeziyetsiz evreni keşfedin ve sınırsız ödüller kazanın.",
+    "text2": "Zaman ve mekanı aşarak, bu proje sizi fırsatlar evrenini keşfetmeye davet ediyor. Bu sadece yenilikle ilgili değil, aynı zamanda uzun vadeli değer ve aktif katılımla bir ekosistem inşa etmekle ilgilidir.",
+    "text3": "Bugün göreve katılın ve Tüm Zamanların En İyisi ile bağlantı kurun!",
+    "button": "Keşfetmeye Başla",
+    "list": [
+      {
+        "title": "Ekosistemi Büyütün",
+        "text": "Ekosistem gelişimine katkıda bulunmak için merkeziyetsiz uygulamalara (DApp'ler) ve görevlere katılın."
+      },
+      {
+        "title": "Ödüller Kazanın",
+        "text": "Katılımınız için BTC, GOAT Puanları ve GEC toplayın."
+      },
+      {
+        "title": "Faydaları Açın",
+        "text": "Özel ayrıcalıklara erişmek için GOAT Kapsül NFT'leri basın veya varlıkları kilitleyin."
+      }
+    ]
+  },
+  "section2": {
+    "title": "NuDEX ile GOAT'ın Sonsuzluğunu Keşfedin",
+    "list": [
+      {
+        "title": "Kazanmak İçin Ticaret Yapın",
+        "text": "Yenilikçi araçlarla sorunsuz ticaret deneyimi yaşayın ve her hareketinizde ödülleri açın."
+      },
+      {
+        "title": "NuStars Payınızı Kapın!",
+        "text": "1,000,000 NuStars paylaşımına katılın ve özel ayrıcalıklara yolculuğunuzu hızlandırın!"
+      }
+    ]
+  },
+  "section3": {
+    "title": "Kuralların Şartları",
+    "table": {
+      "header": ["Sadakat Seviyesi", "Amplifikasyon", "NuStar"],
+      "levels": [
+        "Yıldız Tozu",
+        "Meteor",
+        "Nebula",
+        "Süpernova",
+        "Galaksi Kaşifi",
+        "Kozmik Yolcu",
+        "Güneş Öncüsü",
+        "Yıldız Yolu Bulucu",
+        "Astral Kılavuz",
+        "Evrensel Efsaneler"
+      ]
+    },
+    "list": [
+      {
+        "title": "NuStar Kazanma Kuralları",
+        "description": "Kazanılan NuStar miktarı Sadakat seviyenize bağlıdır. Sadakat seviyesi ne kadar yüksekse, o kadar çok NuStar kazanabilirsiniz."
+      },
+      {
+        "title": "NuStar Kazanma Sınırı",
+        "description": "Etkinlik sırasında kazanabileceğiniz NuStar'lar için bir sınır yoktur. Ne kadar çok ticaret yaparsanız, o kadar çok kazanırsınız."
+      },
+      {
+        "title": "Paylaşılan Ticaret Çiftleri",
+        "description": "GOAT One Piece ve NuStar üzerindeki paylaşılan ticaret çiftlerinde ticaret yaparak NuStar kazanabilirsiniz."
+      },
+      {
+        "title": "Son Yorum Hakkı",
+        "description": "NuDEX, etkinliğin son yorum hakkını saklı tutar."
+      }
+    ]
+  }
+}

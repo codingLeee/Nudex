@@ -1,0 +1,14 @@
+.d-overview {
+  background: var(--trade-module-bg);
+  border-radius: 8px;
+  // margin-bottom: 16px;
+  .o-title {
+    height: 48px;
+    line-height: 48px;
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--trade-font-light);
+    border-bottom: 1px solid var(--trade-color-normal);
+    padding: 0 16px;
+  }
+}

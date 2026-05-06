@@ -1,0 +1,50 @@
+{
+  "title": "Testnet 代币水龙头",
+  "description": "在这里领取测试代币，开始在NuDEX测试环境交易。这些代币是探索平台、测试功能和提供反馈所必需的，而无需使用真实资产。",
+  "guide": "水龙头指南",
+  "claimTip": "所有测试代币每24小时可以领取一次。",
+  "activityClaimTip": "每个测试代币只能在以下时间段内领取一次：",
+  "token": "代币",
+  "canClaim": "可领取",
+  "claimed": "已领取",
+  "action": "操作",
+  "state": "状态",
+  "oneClickClaim": "一键领取",
+  "claimInProgress": "领取中",
+  "continueClaim": "继续领取",
+  "tips": {
+    "loading": "正在将测试代币存入您的NuDEX交易账户，请稍等几分钟或前往存款页面检查您的钱包余额。",
+    "success": "测试代币已存入您的NuDEX交易账户。可能会有一定延迟，建议一分钟后，您可以在存款页面进行交易或检查您的钱包余额。",
+    "failed": "您的部分测试代币未能成功领取。请重新领取。"
+  },
+  "status": {
+    "notClaimed": "未领取",
+    "confirming": "确认中",
+    "success": "成功",
+    "failed": "失败"
+  },
+  "claim": "领取",
+  "claimSuccess": "领取成功",
+  "addToWallet": "添加到钱包",
+  "step1": {
+    "title": "领取 Gas 费用",
+    "description": "我们使用测试METIS作为Gas费用，领取METIS以覆盖存款测试资产到NuDEX钱包时的Gas费用。",
+    "tip": "您必须拥有METIS才能领取其他测试代币。",
+    "guide": "领取测试METIS以覆盖存款时Gas费用。"
+  },
+  "step2": {
+    "title": "领取 USDT",
+    "description": "领取测试USDT以覆盖交易费用或购买NuDEX上的可用测试代币。",
+    "guide": "领取测试USDT以覆盖交易费用或购买NuDEX测试环境上的可用测试代币，而无需使用真实资产。"
+  },
+  "step3": {
+    "title": "领取测试代币",
+    "description": "领取测试代币，尝试在NuDEX上交易，包括买卖。",
+    "guide": "领取测试代币，尝试在NuDEX上交易，包括买卖。"
+  },
+  "step4": {
+    "title": "充值",
+    "description": "领取并添加测试代币到钱包后，将所需金额存入NuDEX钱包地址，享受安全和无缝交易。\n这一步模拟了中心化交易所的交易体验，让您完全掌控在测试网交易环境中的资产。",
+    "guide": "领取并添加测试代币到钱包后，将所需金额存入NuDEX钱包地址。启用您想要用于交易的金额。"
+  }
+}

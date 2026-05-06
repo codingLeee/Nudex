@@ -1,0 +1,74 @@
+{
+  "slogan": "Unlock the infinite possibilities of\nGOAT one piece",
+  "slogan2": "Join and share unlimited Goat Points!",
+  "section1": {
+    "title": "GOAT One Piece - The Gateway to the Future of the BTC L2",
+    "text1": "Explore the decentralized universe and earn limitless rewards by participating in diverse adventure missions.",
+    "text2": "Transcending time and space, this project invites you to explore a universe of opportunities. This isn't just about innovation—it's about building an ecosystem with long-term value and active engagement.",
+    "text3": "Join the mission today and connect with the Greatest Of All Time!",
+    "button": "Start Exploring",
+    "list": [
+      {
+        "title": "Grow the Ecosystem",
+        "text": "Engage in decentralized applications (DApps) and missions to contribute to ecosystem development."
+      },
+      {
+        "title": "Earn Rewards",
+        "text": "Collect BTC, GOAT Points, and GEC for your participation."
+      },
+      {
+        "title": "Unlock Benefits",
+        "text": "Mint GOAT Capsule NFTs or lock assets to access exclusive perks."
+      }
+    ]
+  },
+  "section2": {
+    "title": "Explore the Infinity of GOAT with NuDEX",
+    "list": [
+      {
+        "title": "Trade to Earn",
+        "text": "Experience seamless trading with innovative tools and unlock rewards with every move you make."
+      },
+      {
+        "title": "Grab Your Share of Nustars!",
+        "text": "Participate now to share 1,000,000 NuStars and accelerate your journey to exclusive benefits!"
+      }
+    ]
+  },
+  "section3": {
+    "title": "Terms of Rules",
+    "table": {
+      "header": ["Loyalty Level", "Amplification", "NuStar"],
+      "levels": [
+        "Stardust",
+        "Meteor",
+        "Nubula",
+        "Supernova",
+        "Galaxy Explorer",
+        "Cosmic Voyager",
+        "Solar Pioneer",
+        "Stellar Pathfinder",
+        "Astral Navigator",
+        "Universal Legends"
+      ]
+    },
+    "list": [
+      {
+        "title": "NuStar Earning Rules",
+        "description": "The amount of NuStars earned is based on your Loyalty level. The higher the Loyalty level, the more NuStars you can earn."
+      },
+      {
+        "title": "NuStar Earning Limited",
+        "description": "There is no limit to the NuStars you can earn during the event. The more you trade, the more you earn."
+      },
+      {
+        "title": "Shared Trading Pairs",
+        "description": "You can earn NuStars by trading on both GOAT One Piece and the shared trading pairs on NuStar."
+      },
+      {
+        "title": "Final Interpretation",
+        "description": "NuDEX reserves the right for the final interpretation of the event."
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+<svg width="375" height="24" viewBox="0 0 375 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_14402_27275" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="375" height="24">
+<rect width="375" height="24" fill="#00BCFC"/>
+</mask>
+<g mask="url(#mask0_14402_27275)">
+<g filter="url(#filter0_f_14402_27275)">
+<ellipse cx="187.5" cy="-18" rx="187.5" ry="42" fill="url(#paint0_linear_14402_27275)" fill-opacity="0.8"/>
+</g>
+</g>
+<line x1="4.37114e-08" y1="0.5" x2="375" y2="0.500033" stroke="url(#paint1_linear_14402_27275)"/>
+<defs>
+<filter id="filter0_f_14402_27275" x="-10" y="-70" width="395" height="104" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_14402_27275"/>
+</filter>
+<linearGradient id="paint0_linear_14402_27275" x1="187.5" y1="-60" x2="187.5" y2="24" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00BCFC"/>
+<stop offset="1" stop-color="#00BCFC" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_14402_27275" x1="-4.37114e-08" y1="1.5" x2="375" y2="1.50003" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00BCFC" stop-opacity="0"/>
+<stop offset="0.5" stop-color="#00BCFC"/>
+<stop offset="1" stop-color="#00BCFC" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

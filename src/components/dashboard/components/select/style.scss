@@ -1,0 +1,120 @@
+.c-select {
+  min-width: 150px;
+  background: var(--trade-body-bg);
+  border-radius: 8px;
+  line-height: 36px;
+  position: relative;
+  margin-right: 20px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  height: 36px;
+  box-sizing: content-box;
+
+  .click-button {
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    line-height: 36px;
+    border: 1px solid transparent;
+    height: 36px;
+    &:hover {
+      // border: 1px solid #ffc412;
+      opacity: 0.9;
+    }
+    .txt-content {
+      width: 95%;
+      display: flex;
+      > div {
+        font-size: 14px;
+      }
+      .txt-label {
+        text-align: left;
+        color: rgba(255, 255, 255, 0.6);
+      }
+
+      .img-label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        > img,
+        > div {
+          margin-left: 6px;
+          width: 26px;
+          height: 26px;
+          border-radius: 100%;
+          object-fit: cover;
+        }
+      }
+      .img-label.inscription-logo {
+        img {
+          border-radius: 0;
+        }
+      }
+      .txt-value {
+        text-align: center;
+        color: #ffffff;
+        padding: 0 10px;
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 80%;
+      }
+      .auto-txt-value {
+        max-width: fit-content;
+      }
+    }
+    .txt-icon {
+      display: flex;
+      .color-icon {
+        width: 18px;
+        align-items: center;
+        fill: rgba(255, 255, 255, 0.6);
+      }
+    }
+  }
+  .select-active {
+    // border: 1px solid var(--trade-color-operate);
+  }
+  .select-options {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    width: 100%;
+    max-height: 350px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 12px 0;
+    background: #141414;
+    box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.4);
+    border-radius: 4px;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    .options {
+      width: 100%;
+      height: 40px;
+      line-height: 40px;
+      padding: 0 16px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.65);
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--trade-font-light);
+      }
+      .inscription-logo {
+        border-radius: 0;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+    }
+  }
+}

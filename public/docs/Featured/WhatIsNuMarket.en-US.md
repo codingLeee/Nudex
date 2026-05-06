@@ -1,0 +1,2 @@
+
+[NuMarket](https://nuscriptions.com/numarket) is a specialized marketplace, similar to an NFT platform, where users can list their inscriptions for sale. Explore the listings to discover inscriptions that resonate with you, and complete your purchase to seamlessly transfer ownership to your wallet.

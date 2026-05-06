@@ -1,0 +1,77 @@
+.dialog-authType-confirm {
+  .x-dialog-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+    width: 460px;
+    .logo {
+      margin-top: 24px;
+      width: 40px;
+      height: 40px;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    .token {
+      margin-top: 8px;
+      color: #fff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .amount {
+      display: flex;
+      justify-content: space-between;
+      flex-direction: column;
+      background-color: #303030;
+      border-radius: 8px;
+      padding: 20px;
+      gap: 14px;
+      font-size: 14px;
+      width: 100%;
+      margin-top: 12px;
+
+      > div {
+        display: flex;
+        justify-content: space-between;
+
+        .des {
+          color: rgba(255, 255, 255, 0.6);
+          width: 120px;
+        }
+        .quanity {
+          max-width: calc(100% - 140px);
+          overflow-wrap: break-word;
+          white-space: normal;
+        }
+
+        .arrow {
+          margin: 0 10px;
+          color: #b613e7;
+        }
+      }
+    }
+
+    .btn-box {
+      margin-top: 40px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      > button {
+        flex: 1;
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .dialog-authType-confirm {
+    .x-dialog-content {
+      width: auto;
+    }
+  }
+}

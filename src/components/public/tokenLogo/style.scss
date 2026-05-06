@@ -1,0 +1,28 @@
+.official-logo {
+  border: 2px solid #ffce4b;
+  &::after {
+    background-image: url('https://nuscriptions.com/img/official.svg');
+  }
+}
+
+.partner-logo {
+  border: 2px solid #14c78b;
+  &::after {
+    background-image: url('https://nuscriptions.com/img/partner.svg');
+  }
+}
+
+.official-logo,
+.partner-logo {
+  overflow: visible !important;
+  &::after {
+    position: absolute;
+    content: '';
+    background-size: contain;
+    bottom: -6px;
+    height: 12px;
+    left: calc(50% - 6px);
+    right: 0;
+    width: 12px;
+  }
+}

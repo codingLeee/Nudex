@@ -1,0 +1,189 @@
+/* Main table container */
+.level-boxes {
+  padding: 0 32px;
+  display: flex;
+  justify-content: space-between;
+  .left-table {
+    width: 600px;
+    height: 701px;
+    background: url('/img/loyalty/table-bg.svg');
+    .table-container {
+      padding: 20px 2px;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 600px;
+      height: 100%;
+      margin: 0 auto;
+    }
+
+    /* Table styles */
+    .custom-table {
+      width: 100%;
+      border-collapse: collapse; /* Remove gaps between cells */
+      text-align: left;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .custom-table th {
+      background: #141826;
+      color: #909090;
+      padding: 20px;
+      font-weight: 500;
+    }
+
+    .custom-table td {
+      padding: 19px;
+    }
+    .highlight-row {
+      background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+      transition: background 0.3s ease;
+    }
+    .custom-table tr:last-child td {
+      border-bottom: none;
+    }
+  }
+  .right-board {
+    width: 481px;
+    .my-level {
+      width: 100%;
+      height: 295px;
+      padding: 38px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: url('/img/loyalty/my-level-bg.svg');
+      .title {
+        font-size: 20px;
+        font-weight: 700;
+        .level {
+          background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+          background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+        }
+        .connect {
+          cursor: pointer;
+          color: #b613e7;
+        }
+      }
+      .title .unLogin {
+        font-size: 16px;
+      }
+
+      .upgrade-box {
+        margin-top: 38px;
+        width: 100%;
+        height: 152px;
+        padding: 40px 20px;
+        background: url('/img/loyalty/upgrade-bg.svg');
+        .info {
+          font-size: 14px;
+          font-weight: 500;
+        }
+        .upgrade-bar {
+          width: 401px;
+          height: 16px;
+          flex-shrink: 0;
+          border-radius: 100px;
+          background: #283353;
+          margin: 16px 0 8px 0;
+          .bar {
+            height: 100%;
+            border-radius: 100px;
+            background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+          }
+        }
+        .sign {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          color: #909090;
+        }
+      }
+    }
+    .cosmonaut video {
+      width: 480px;
+      height: 420px;
+      flex-shrink: 0;
+    }
+  }
+}
+.level-boxes.level-boxes-mobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  .subtitle {
+    width: 100%;
+    text-align: center;
+  }
+  .left-table {
+    order: 2;
+    width: 311px;
+    height: 730px;
+    background: url('/img/mobile/loyalty/level-bg.png') center 50%/100% no-repeat;
+  }
+  .small-left-table.left-table {
+    height: 610px;
+    background: url('/img/mobile/loyalty/table-bg.png') center 50%/100% no-repeat;
+    .custom-table td {
+      padding: 18px;
+    }
+  }
+  .custom-table {
+    font-size: 12px;
+  }
+  .custom-table th {
+    padding: 16px;
+  }
+
+  .custom-table td {
+    padding: 18px;
+  }
+  .right-board {
+    width: 100%;
+    display: contents;
+
+    .my-level {
+      order: 1;
+      width: 311px;
+      padding: 30px 20px;
+      height: 193px;
+      background: url('/img/loyalty/my-level-bg.svg') center 50%/100% no-repeat;
+      .title {
+        font-size: 16px;
+      }
+    }
+    .upgrade-box {
+      margin-top: 10px;
+      padding: 16px;
+      width: 279px;
+      height: 102px;
+      background: url('/img/loyalty/upgrade-bg.svg') center 100%/100% no-repeat;
+      .info {
+        font-size: 12px;
+      }
+      .upgrade-bar {
+        width: 100%;
+        height: 16px;
+        flex-shrink: 0;
+        border-radius: 100px;
+        background: #283353;
+        margin: 16px 0 8px 0;
+        .bar {
+          height: 100%;
+          border-radius: 100px;
+          background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+        }
+      }
+    }
+  }
+  video.cosmonaut {
+    order: 3;
+    width: 311px !important;
+    height: 270px !important;
+    flex-shrink: 0;
+  }
+}

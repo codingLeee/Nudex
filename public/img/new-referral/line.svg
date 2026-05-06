@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="39" viewBox="0 0 390 39" fill="none">
+    <path style="mix-blend-mode:screen"
+        d="M195 39C302.696 39 390 30.2696 390 19.5C390 8.73045 302.696 0 195 0C87.3045 0 0 8.73045 0 19.5C0 30.2696 87.3045 39 195 39Z"
+        fill="url(#paint0_radial_371_11734)" />
+    <defs>
+        <radialGradient id="paint0_radial_371_11734" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+            gradientTransform="translate(194.648 20.239) scale(192.689 1.25741)">
+            <stop stop-color="#02FCF0" />
+            <stop offset="0.28" stop-color="#01A8A0" />
+            <stop offset="0.54" stop-color="#00605B" />
+            <stop offset="0.75" stop-color="#002C29" />
+            <stop offset="0.91" stop-color="#000C0B" />
+            <stop offset="1" />
+        </radialGradient>
+    </defs>
+</svg>

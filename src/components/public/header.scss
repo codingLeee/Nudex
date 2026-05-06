@@ -1,0 +1,23 @@
+.nav-odyssey-box {
+  // width: 179px;
+  // height: 44px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .nav-trading-odyssey {
+    img {
+      // width: 159px;
+    }
+  }
+  .bg1 {
+    position: absolute;
+    width: 179px;
+    top: -10px;
+  }
+  .bg2 {
+    position: absolute;
+    width: 179px;
+    bottom: -10px;
+  }
+}

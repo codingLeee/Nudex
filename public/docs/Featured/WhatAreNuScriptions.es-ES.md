@@ -1,0 +1,1 @@
+[NuScriptions](https://nuscriptions.com/) es una plataforma creada para simplificar el despliegue y la acuñación de inscripciones para proyectos impulsados por la comunidad. Cada inscripción acuñada en la plataforma representa un activo único o membresía dentro de la comunidad, incorporando valores de tokens específicos para mejorar su importancia y utilidad.

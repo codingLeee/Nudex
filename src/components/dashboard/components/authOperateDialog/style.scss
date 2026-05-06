@@ -1,0 +1,38 @@
+.dialog-authorize {
+  .x-dialog-ctr {
+    min-width: 0;
+  }
+  .x-dialog-content {
+    padding: 0;
+    .logo {
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+}
+
+.dialog-authState {
+  .x-dialog-ctr {
+    min-width: 0;
+  }
+  .loadingImg {
+    animation: xLoading 600ms linear infinite;
+  }
+}
+
+@keyframes xLoading {
+  from {
+    transform: rotate3d(0, 0, 1, 0);
+  }
+  to {
+    transform: rotate3d(0, 0, 1, 360deg);
+  }
+}
+
+.dialog-authorize-confirm {
+  .x-dialog-ctr {
+    min-width: 0;
+  }
+}

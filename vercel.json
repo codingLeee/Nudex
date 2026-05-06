@@ -1,0 +1,151 @@
+{
+  "rewrites": [
+    {
+      "source": "/blog/:slug",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/blog"
+    },
+    {
+      "source": "/learn",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=learn"
+    },
+    {
+      "source": "/market",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=market"
+    },
+    {
+      "source": "/ai",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=ai"
+    },
+    {
+      "source": "/referral",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=referral"
+    },
+    {
+      "source": "/affiliate",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=affiliate"
+    },
+    {
+      "source": "/loyalty",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=loyalty"
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=blog"
+    },
+    {
+      "source": "/terms-of-service",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=terms-of-service"
+    },
+    {
+      "source": "/privacy-policy",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=privacy-policy"
+    },
+    {
+      "source": "/about/litepaper",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=about/litepaper"
+    },
+    {
+      "source": "/about/nuvox",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=about/nuvox"
+    },
+    {
+      "source": "/trade/BTCUSDT",
+      "has": [
+        {
+          "type": "header",
+          "key": "User-Agent",
+          "value": ".*(bot|telegram|facebook|twitter|linkedin|whatsapp).*"
+        }
+      ],
+      "destination": "/api/page?path=trade/BTCUSDT"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

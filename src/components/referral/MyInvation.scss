@@ -1,0 +1,115 @@
+.invitation-board {
+  position: relative;
+  width: 100%;
+  margin: 80px auto;
+  max-width: 1200px;
+  min-height: 102px;
+  overflow: hidden;
+  > header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .title {
+      color: #fff;
+      font-size: 40px;
+      font-weight: 700;
+    }
+  }
+  > main {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 0;
+    .board {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      .row {
+        color: #fff;
+        font-size: 24px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        svg {
+          cursor: pointer;
+          width: 32px;
+          height: 32px;
+          fill: #fff;
+          color: #000;
+          &:hover {
+            fill: var(--trade-color-operate);
+          }
+        }
+      }
+      .text {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+      }
+      .tips {
+        margin-left: 4px;
+      }
+    }
+  }
+}
+.MuiTooltip-tooltip {
+  white-space: pre-line;
+}
+.invitation-board.mobile {
+  margin: 40px 20px;
+  width: auto;
+  > header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .title {
+      font-size: 24px;
+    }
+  }
+  > main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 0;
+    .board {
+      padding: 16px 0;
+      border-radius: 8px;
+      border: 1px solid #404040;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      .row {
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        svg {
+          cursor: pointer;
+          width: 20px;
+          height: 20px;
+          fill: #fff;
+          color: #000;
+          &:hover {
+            fill: var(--trade-color-operate);
+          }
+        }
+      }
+      .text {
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+      }
+      .tips {
+        margin-left: 4px;
+      }
+    }
+  }
+}

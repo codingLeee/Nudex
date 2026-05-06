@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "Welcome to NuDEX AI",
+  "welcomeContent": "Use multiple source and tools to answer questions with citasions",
+  "taskTitle": "Task automation",
+  "taskContent": "Automates tasks like scheduling and reminders.",
+  "multiTitle": "Multi-Language Support",
+  "multiContent": "Communicates fluently in various languages.",
+  "imageGenerationTitle": "Image Generation",
+  "imageGenerationContent": "Creates custom images based on user prompts.",
+  "codeTitle": "Code snippets",
+  "codeContent": "Provide quick, functional code examples on demand.",
+  "regenerate": "Regenerate",
+  "askme": "Ask me any questions...",
+  "send": "Send",
+  "exceeded": "Daily usage quota exceeded",
+  "limit": "Your limited of free using times per day",
+  "deepThinking": "Deep Thinking...",
+  "deepSeconds": "Deep Thought for {{time}} seconds",
+  "power": "Data powered by",
+  "question1": "Which coins have the highest price gains?",
+  "question2": "Which coins are the most volatile?",
+  "question3": "Which coins are the most active?"
+}

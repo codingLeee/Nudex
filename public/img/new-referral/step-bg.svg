@@ -1,0 +1,27 @@
+<svg width="382" height="402" viewBox="0 0 382 402" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-29.5" y="-33.5" width="441" height="461"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(25px);clip-path:url(#bgblur_0_371_11662_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_d_371_11662)" data-figma-bg-blur-radius="50">
+<rect x="21" y="17" width="340" height="360" rx="24" fill="url(#paint0_linear_371_11662)" fill-opacity="0.4" style="" style="mix-blend-mode:multiply" shape-rendering="crispEdges"/>
+<rect x="21" y="17" width="340" height="360" rx="24" stroke="url(#paint1_linear_371_11662)" style="" shape-rendering="crispEdges"/>
+</g>
+<defs>
+<filter id="filter0_d_371_11662" x="-29.5" y="-33.5" width="441" height="461" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.675234 0 0 0 0 0.391064 0 0 0 0 1 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_371_11662"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_371_11662" result="shape"/>
+</filter>
+<clipPath id="bgblur_0_371_11662_clip_path" transform="translate(29.5 33.5)"><rect x="21" y="17" width="340" height="360" rx="24"/>
+</clipPath><linearGradient id="paint0_linear_371_11662" x1="334.478" y1="42.1441" x2="435.349" y2="239.811" gradientUnits="userSpaceOnUse">
+<stop stop-color="#191219" style="stop-color:#191219;stop-color:color(display-p3 0.0985 0.0702 0.0985);stop-opacity:1;"/>
+<stop offset="1" stop-color="#504F5C" style="stop-color:#504F5C;stop-color:color(display-p3 0.3157 0.3095 0.3625);stop-opacity:1;"/>
+</linearGradient>
+<linearGradient id="paint1_linear_371_11662" x1="27.7105" y1="32.1807" x2="403.721" y2="99.8513" gradientUnits="userSpaceOnUse">
+<stop stop-color="#33353C" style="stop-color:#33353C;stop-color:color(display-p3 0.2000 0.2078 0.2353);stop-opacity:1;"/>
+<stop offset="1" stop-color="#1B1D24" stop-opacity="0" style="stop-color:none;stop-opacity:0;"/>
+</linearGradient>
+</defs>
+</svg>

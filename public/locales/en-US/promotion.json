@@ -1,0 +1,29 @@
+{
+  "closeBetaButton": "Mainnet: Close Beta",
+  "closedBeta": "Closed Beta",
+  "closedBetaList": [
+    {
+      "title": "First-Time Deposit Reward (Unlimited):",
+      "descriptions": [
+        "Make your first-ever deposit ≥ 100 USDT on NuDEX during the campaign and receive 3 USDT."
+      ]
+    },
+    {
+      "title": "Daily Deposit Bonus (Capped):",
+      "descriptions": [
+        "Each day, the first 100 users who deposit ≥ 100 USDT receive additional 3 USDT bonus, up to 7 days max per user during the entire closed beta."
+      ]
+    }
+  ],
+  "tradingCompetitionButton": "Trading Competition",
+  "tradingCompetition": "Galactic Trading Competition",
+  "tradingCompetitionList": [
+    {
+      "title": "Join now and start earning!",
+      "descriptions": [
+        "$40,000 First Trade Bonus: Complete your first trade with avolume of over $100 and receive $10.",
+        "Trade & Win: Join the trading competition to share $10,000 with the top winner receiving $3,000."
+      ]
+    }
+  ]
+}

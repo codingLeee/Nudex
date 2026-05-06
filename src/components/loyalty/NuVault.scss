@@ -1,0 +1,86 @@
+.redeem-rewards {
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 41px;
+  .redeem-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 346px;
+    height: 346px;
+    padding: 20px;
+    background: url('/img/loyalty/redeem-rewards/card-bg.svg');
+    .img-box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 306px;
+      height: 187px;
+      img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+    }
+    .name {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 700;
+      margin: 16px 0;
+    }
+    .small-name {
+      font-size: 18px;
+    }
+    .coming-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 306px;
+      height: 44px;
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 14px;
+      font-weight: 500;
+      background: url('/img/loyalty/redeem-rewards/btn-coming.svg');
+    }
+  }
+  .redeem-5 {
+    background: url('/img/loyalty/redeem-rewards/card-good.svg');
+  }
+  .redeem-6 img {
+    width: 120px;
+    height: 120px;
+  }
+  .redeem-8 img {
+    width: 129px;
+    height: 129px;
+  }
+  .redeem-9 img {
+    width: 208px;
+    height: 137px;
+  }
+}
+.redeem-rewards.redeem-rewards-mobile {
+  gap: 20px;
+  .redeem-box {
+    width: 300px;
+    height: 300px;
+    padding: 20px 10px;
+    background: url('/img/loyalty/redeem-rewards/card-bg.svg') center 50%/100% no-repeat;
+    .coming-btn {
+      flex-shrink: 0;
+      width: 250px;
+      height: 34px;
+      font-size: 12px;
+      background: url('/img/loyalty/redeem-rewards/btn-coming.svg') center 50%/100% no-repeat;
+    }
+    .img-box {
+      width: 256px;
+      height: 167px;
+    }
+  }
+}

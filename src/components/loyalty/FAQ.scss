@@ -1,0 +1,37 @@
+.faq-container {
+  padding: 10px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-question {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.faq-answer {
+  white-space: pre-line;
+  font-size: 16px;
+  color: #909090;
+  margin-left: 20px;
+  font-weight: 500;
+}
+.faq-container-mobile {
+  padding: 10px 15px;
+  font-size: 12px;
+  .faq-question,
+  .faq-answer {
+    font-size: 12px;
+  }
+}

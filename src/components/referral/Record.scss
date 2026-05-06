@@ -1,0 +1,132 @@
+.referral-record {
+  position: relative;
+  width: 100%;
+  margin: 80px auto;
+  max-width: 1200px;
+  min-height: 102px;
+  overflow: hidden;
+  > header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .title {
+      color: #fff;
+      font-size: 40px;
+      font-weight: 700;
+    }
+  }
+
+  .btn-box {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    .btn {
+      padding: 8px 24px;
+      border-radius: 100px;
+      background: #262626;
+      color: #9f9f9f;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .btn.active {
+      background: #fff;
+      color: #141414;
+    }
+  }
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+    margin: 24px auto;
+    thead {
+      th {
+        padding: 16px 0;
+        color: rgba(255, 255, 255, 0.6);
+        text-align: start;
+        font-size: 14px;
+      }
+    }
+    tbody {
+      tr {
+        td {
+          padding: 24px 4px;
+        }
+        .address-box {
+          display: inline-flex;
+          align-items: center;
+          gap: 12px;
+          svg {
+            cursor: pointer;
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+            color: #000;
+          }
+        }
+      }
+    }
+  }
+}
+.referral-record.mobile {
+  margin: 40px 20px;
+  width: auto;
+  > header {
+    .title {
+      font-size: 24px;
+    }
+  }
+
+  .btn-box {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    .mobile-btn {
+      display: flex;
+      align-items: center;
+      padding: 0 16px;
+      font-size: 12px;
+      border-radius: 100px;
+      height: 30px;
+      font-weight: 500;
+      background: #262626;
+      color: #9f9f9f;
+    }
+    .mobile-btn.active {
+      background: #fff;
+      color: #141414;
+    }
+  }
+  .record-list,
+  .score-list {
+    margin: 16px 0;
+    .record-item,
+    .score-item {
+      padding: 8px 0;
+      border-bottom: 1px solid #909090;
+      .record-row,
+      .score-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .label {
+          color: #909090;
+        }
+        .address-box {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          svg {
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+            color: #000;
+          }
+        }
+      }
+    }
+  }
+}

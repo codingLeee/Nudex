@@ -1,0 +1,17 @@
+.dialog-authorize-confirm {
+  .content {
+    margin: 20px 0 30px 0;
+    font-size: 14px;
+  }
+  .btn-box {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    > button {
+      flex: 1;
+    }
+  }
+}

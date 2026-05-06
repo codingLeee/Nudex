@@ -1,0 +1,74 @@
+{
+  "slogan": "Desbloquea las infinitas posibilidades de\nGOAT one piece",
+  "slogan2": "¡Únete y comparte puntos Goat ilimitados!",
+  "section1": {
+    "title": "GOAT One Piece - La Puerta al Futuro del BTC L2",
+    "text1": "Explora el universo descentralizado y gana recompensas ilimitadas participando en diversas misiones de aventura.",
+    "text2": "Trascendiendo el tiempo y el espacio, este proyecto te invita a explorar un universo de oportunidades. No se trata solo de innovación, sino de construir un ecosistema con valor a largo plazo y participación activa.",
+    "text3": "¡Únete a la misión hoy y conéctate con el Mejor de Todos los Tiempos!",
+    "button": "Comienza a Explorar",
+    "list": [
+      {
+        "title": "Desarrollar el Ecosistema",
+        "text": "Participa en aplicaciones descentralizadas (DApps) y misiones para contribuir al desarrollo del ecosistema."
+      },
+      {
+        "title": "Ganar Recompensas",
+        "text": "Recoge BTC, Puntos GOAT y GEC por tu participación."
+      },
+      {
+        "title": "Desbloquear Beneficios",
+        "text": "Acuña NFTs de Cápsula GOAT o bloquea activos para acceder a beneficios exclusivos."
+      }
+    ]
+  },
+  "section2": {
+    "title": "Explora el Infinito de GOAT con NuDEX",
+    "list": [
+      {
+        "title": "Comercia para Ganar",
+        "text": "Experimenta un comercio sin fisuras con herramientas innovadoras y desbloquea recompensas con cada movimiento que hagas."
+      },
+      {
+        "title": "¡Agarra tu Parte de NuStars!",
+        "text": "Participa ahora para compartir 1,000,000 de NuStars y acelera tu viaje hacia beneficios exclusivos."
+      }
+    ]
+  },
+  "section3": {
+    "title": "Términos de las Reglas",
+    "table": {
+      "header": ["Nivel de Lealtad", "Amplificación", "NuStar"],
+      "levels": [
+        "Polvo de Estrellas",
+        "Meteorito",
+        "Nubula",
+        "Supernova",
+        "Explorador de Galaxias",
+        "Viajero Cósmico",
+        "Pionero Solar",
+        "Guía Estelar",
+        "Navegante Astral",
+        "Leyendas Universales"
+      ]
+    },
+    "list": [
+      {
+        "title": "Reglas para Ganar NuStars",
+        "description": "La cantidad de NuStars ganados se basa en tu nivel de lealtad. Cuanto mayor sea el nivel de lealtad, más NuStars podrás ganar."
+      },
+      {
+        "title": "Límite de Ganancias de NuStars",
+        "description": "No hay límite para los NuStars que puedes ganar durante el evento. Cuanto más comercies, más ganas."
+      },
+      {
+        "title": "Pares de Comercio Compartidos",
+        "description": "Puedes ganar NuStars comerciando tanto en GOAT One Piece como en los pares de comercio compartidos en NuStar."
+      },
+      {
+        "title": "Interpretación Final",
+        "description": "NuDEX se reserva el derecho a la interpretación final del evento."
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+.NuStars-box {
+  max-width: 1201px;
+  margin: 0 auto;
+  > header {
+    position: relative;
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    .title {
+      position: absolute;
+      top: 38px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .small-title.title {
+      font-size: 24px;
+    }
+    .subtitle {
+      position: absolute;
+      bottom: 30px;
+      left: calc(50% - 290px);
+      width: 100%;
+      max-width: 580px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+    }
+  }
+  > main {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 10px;
+    background: url('/img/loyalty/bg-center.svg');
+  }
+}
+.NuStars-box-mobile {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  > header {
+    width: 100%;
+    position: relative;
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    img {
+      width: calc(100% - 20px);
+    }
+    .title {
+      position: absolute;
+      top: 20px;
+      left: calc(50% - 92px);
+      width: 184px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .subtitle {
+      position: absolute;
+      bottom: 30px;
+      left: calc(50% - 290px);
+      width: 100%;
+      max-width: 580px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+      display: none;
+    }
+  }
+  .top-bottom {
+    width: 100%;
+    margin: 0 auto;
+  }
+  > main {
+    // width: calc(100% - 20px);
+    width: 100%;
+    // max-width: 345px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    border-left: 1px solid rgb(45, 63, 138);
+    border-right: 1px solid rgb(45, 63, 138);
+    // background: url('/img/mobile/loyalty/bg-center.svg');
+    // background-size: contain;
+    // background: red;
+    // background-position: center;
+    // background-repeat: no-repeat;
+    .content-border {
+      width: 100%;
+      padding: 0 10px;
+      border-left: 4px solid rgb(9, 25, 91);
+      border-right: 4px solid rgb(9, 25, 91);
+    }
+  }
+}

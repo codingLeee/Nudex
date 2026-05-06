@@ -1,0 +1,42 @@
+.content {
+  font-size: 16px;
+  p,
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin-bottom: 20px;
+    span {
+      font-weight: 700;
+    }
+  }
+  img {
+    margin: 20px 0;
+    width: 100%;
+    // max-width: 640px;
+  }
+  .text-a {
+    span {
+      font-weight: 400;
+    }
+  }
+  p {
+    color: #d9d9d999;
+  }
+  a {
+    color: #9e0ce9;
+    display: inline-block;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    color: #d9d9d999;
+  }
+  th,
+  td {
+    padding: 8px;
+    text-align: left;
+  }
+}

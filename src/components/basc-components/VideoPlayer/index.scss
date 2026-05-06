@@ -1,0 +1,94 @@
+.video-js .vjs-big-play-button {
+  display: none;
+}
+
+.video-js {
+  .vjs-custom-play-pause {
+    border: none;
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 20px;
+    line-height: 40px;
+    text-align: center;
+    position: absolute;
+    z-index: 9;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+  }
+  .vjs-volume-panel,
+  .vjs-play-control,
+  .vjs-picture-in-picture-control {
+    display: none;
+  }
+}
+
+.video-js .vjs-play-progress {
+  background-color: #b613e7;
+  &:before {
+    width: 9px;
+    height: 9px;
+    background-color: #b613e7;
+    top: -3px;
+    border-radius: 50%;
+  }
+}
+.video-js .vjs-progress-control {
+  &:hover {
+    .vjs-play-progress {
+      &:before {
+        top: -2px;
+      }
+    }
+  }
+  display: flex !important;
+}
+.iconCommunity {
+  &:hover {
+    .iconImage {
+      color: #b613e7;
+    }
+  }
+}
+button.vjs-fullscreen-control.vjs-control.vjs-button {
+  display: none;
+}
+/* ResizableDraggableVideo.css */
+.resizable-draggable-video {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease; /* Smooth transition for dragging */
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.video-container:active {
+  cursor: grabbing;
+}
+
+.resizable-handle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #bbb;
+  bottom: 0;
+  right: 0;
+  cursor: se-resize;
+}
+
+.dragging {
+  .video-js {
+    pointer-events: none !important;
+  }
+}

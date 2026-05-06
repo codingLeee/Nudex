@@ -1,0 +1,14 @@
+.new-referral {
+  position: relative;
+  overflow: hidden;
+  .bg-referral {
+    position: absolute;
+    width: 100%;
+    top: -15px;
+    aspect-ratio: 2075 / 4242;
+  }
+  main {
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+}

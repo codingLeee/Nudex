@@ -1,0 +1,293 @@
+.event-board {
+  margin: 120px 0;
+  width: 100%;
+  max-width: 1200px;
+  border-radius: 16px;
+  padding: 70px 67px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  position: relative;
+  height: 1116px;
+  background: url('/img/new-referral/linear-border2.svg') center 100%/100% no-repeat;
+  // background: red;
+  // height: 1232px;
+  // background: url('/img/new-referral/linear-border.svg') center 100%/100% no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  .nu {
+    position: absolute;
+    top: -609px;
+    right: -55px;
+    width: 478px;
+    height: 609px;
+    flex-shrink: 0;
+    aspect-ratio: 478/609;
+    z-index: 2;
+  }
+  h1 {
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+  }
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin: 40px 0 24px;
+    position: relative;
+    z-index: 1;
+    margin: 110px 0 28px 0;
+  }
+  .line {
+    width: 390px;
+    fill: radial-gradient(
+      3.22% 49.41% at 49.91% 51.89%,
+      #02fcf0 0%,
+      #01a8a0 28%,
+      #00605b 54%,
+      #002c29 75%,
+      #000c0b 91%,
+      #000 100%
+    );
+
+    background-blend-mode: screen;
+    mix-blend-mode: screen;
+  }
+  /* 时间线样式 */
+  .timeline-container {
+    position: relative;
+    padding: 20px 0;
+    margin: 0 auto;
+    width: 767px;
+    z-index: 1;
+  }
+
+  .timeline-line {
+    width: 100%;
+    position: absolute;
+    top: 55px;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+
+    .timeline-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(157deg, #ff74f6 19.73%, #ff0edf 49.63%, #a51dff 80.14%);
+    }
+  }
+
+  .timeline-items {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    // background: red;
+    .timeline-item {
+      //   color: rgba(255, 255, 255, 0.6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      width: 76px;
+      height: 76px;
+      flex-shrink: 0;
+      border-radius: 100%;
+      background: linear-gradient(157deg, #ff74f6 19.73%, #ff0edf 49.63%, #a51dff 80.14%);
+      .timeline-date {
+        position: absolute;
+        top: 4px;
+        left: 4px;
+        right: 4px;
+        bottom: 4px;
+        border-radius: 100%;
+        aspect-ratio: 1/1;
+        background: #331319;
+        font-size: 13px;
+        font-weight: 700;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .timeline-label {
+        position: absolute;
+        top: 80px;
+        font-weight: 700;
+        padding: 18px 12px;
+        border-radius: 10px;
+        font-size: 14px;
+        margin-top: 10px;
+        white-space: nowrap;
+        background: url('/img/new-referral/invitation-pop.svg') center no-repeat;
+        // background: red;
+        width: 113px;
+        height: 46px;
+        text-align: center;
+      }
+
+      &.active {
+        filter: brightness(0.5);
+      }
+      &:nth-child(2) {
+        .timeline-label {
+          width: 99px;
+          height: 46px;
+          background: url('/img/new-referral/trading-pop-active.svg') center no-repeat;
+        }
+      }
+      &:nth-child(3) {
+        .timeline-label {
+          width: 183px;
+          height: 46px;
+          background: url('/img/new-referral/rewards-pop.svg') center no-repeat;
+        }
+      }
+    }
+  }
+
+  .steps-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+
+    .step-card {
+      flex: 1;
+      border-radius: 12px;
+      padding: 24px 26px 40px 27px;
+      height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      // background: url('/img/new-referral/step-bg.png') center no-repeat;
+      border: 1px solid #33353c;
+      background: rgba(1, 0, 8);
+      box-shadow: 0px 4px 20px 0px rgba(172, 100, 255, 0.2);
+
+      .step-number {
+        font-family: 'Gemunu Libre' !important;
+        font-size: 50px;
+        font-weight: 400;
+        margin-bottom: 8px;
+        background: linear-gradient(136deg, #18efff 22.67%, #4f8aff 43.07%, #8e18ff 83.27%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      &:nth-child(2) .step-number {
+        background: linear-gradient(157deg, #ff74f6 19.73%, #ff0edf 49.63%, #a51dff 80.14%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      &:nth-child(3) .step-number {
+        background: linear-gradient(133deg, #f406ff 2.9%, #f94a56 34.34%, #ff9640 79.58%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .step-description {
+        font-size: 16px;
+        line-height: 22px;
+        margin-bottom: 26px;
+        flex-grow: 1;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .step-icon {
+        width: 142px;
+        height: 142px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: auto;
+
+        img {
+          max-width: 100%;
+          max-height: 100%;
+        }
+      }
+    }
+  }
+  .title {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 5px 0 20px 0;
+  }
+  /* 进度跟踪样式 */
+  .progress-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+
+    .progress-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 0;
+      margin-bottom: 31px;
+      width: 982px;
+      height: 106px;
+      flex-shrink: 0;
+      color: #02fcf0;
+      background: url('/img/new-referral/tracking-bg.svg') center no-repeat;
+      .num {
+        font-size: 28px;
+        font-weight: 500;
+      }
+      .label {
+        font-size: 14px;
+        font-weight: 400;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .event-board {
+    padding: 20px 16px;
+
+    h1 {
+      font-size: 24px;
+    }
+
+    h2 {
+      font-size: 20px;
+    }
+
+    .timeline-items .timeline-item .timeline-label {
+      font-size: 12px;
+      padding: 4px 8px;
+    }
+
+    .steps-container {
+      flex-direction: column;
+
+      .step-card {
+        margin-bottom: 16px;
+      }
+    }
+  }
+}

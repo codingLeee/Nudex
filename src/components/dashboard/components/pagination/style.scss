@@ -1,0 +1,64 @@
+.d-pagination-ctr {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  .d-pagination {
+    position: relative;
+    display: inline-flex;
+    min-width: 140px;
+    height: 30px;
+    line-height: 40px;
+    padding: 0 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    background: var(--module-title-bg);
+    border-radius: 12px 12px 0 0;
+
+    .mrl {
+      margin: 0 8px;
+    }
+    .ml {
+      margin-left: 8px;
+    }
+    .color-left {
+      fill: rgba($color: #ffffff, $alpha: 0.45);
+      width: 16px;
+      cursor: pointer;
+      &:hover {
+        fill: #ffc412;
+      }
+    }
+    .color-right {
+      width: 16px;
+      fill: #ffc412;
+      cursor: pointer;
+    }
+  }
+
+  .pagination-cap {
+    position: relative;
+    background: var(--module-title-bg);
+    height: 16px;
+    width: 16px;
+
+    &.right-cap {
+      &::before {
+        border-radius: 0 0 0 24px;
+      }
+    }
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      content: '';
+      width: 16px;
+      height: 16px;
+      background: var(--trade-module-bg);
+      border-radius: 0 0 24px 0;
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Torneira de Token Testnet",
+  "description": "Reivindique tokens de testnet aqui para começar a negociar em nosso ambiente de teste DEX. Esses tokens são essenciais para explorar a plataforma, testar recursos e fornecer feedback sem usar ativos reais.",
+  "guide": "Guia da Torneira",
+  "claimTip": "Todos os tokens de teste podem ser reivindicados uma vez a cada 24 horas.",
+  "activityClaimTip": "Cada token de teste só pode ser reivindicado uma vez durante este período: ",
+  "token": "Token",
+  "canClaim": "Pode ser reivindicado",
+  "claimed": "Reivindicado",
+  "action": "Ação",
+  "state": "Estado",
+  "oneClickClaim": "Reivindicação com um clique",
+  "claimInProgress": "Reivindicação em andamento",
+  "continueClaim": "Continuar a reivindicar",
+  "tips": {
+    "loading": "Depositando na sua conta de negociação NuDEX, por favor, aguarde alguns minutos ou vá para a página de depósito para verificar o saldo da sua carteira.",
+    "success": "Os tokens de teste foram depositados com sucesso na sua conta de negociação NuDEX. Pode haver um pequeno atraso, por favor, aguarde cerca de um minuto antes de negociar ou verificar o saldo da sua carteira na página de depósito.",
+    "failed": "Alguns dos seus tokens de teste não foram reivindicados com sucesso. Por favor, reivindique novamente."
+  },
+  "status": {
+    "notClaimed": "Não Reivindicado",
+    "confirming": "Confirmando",
+    "success": "Sucesso",
+    "failed": "Falhou"
+  },
+  "claim": "Reivindicar",
+  "claimSuccess": "Reivindicação Bem-sucedida",
+  "addToWallet": "Adicionar à Carteira",
+  "step1": {
+    "title": "Reivindicar Taxa de Gás",
+    "description": "Usamos Test Metis como taxa de gás para fins de teste, reivindique Metis para cobrir taxas de gás ao depositar ativos de teste na sua carteira NuDEX para negociação.",
+    "tip": "Você deve possuir METIS para reivindicar outros tokens de teste.",
+    "guide": "Reivindique METIS de teste para cobrir taxas de gás ao fazer um depósito."
+  },
+  "step2": {
+    "title": "Reivindicar USDT",
+    "description": "Reivindique USDT de teste para cobrir taxas de negociação ou para comprar tokens de teste disponíveis na NuDEX.",
+    "guide": "Reivindique USDT de teste para cobrir taxas de negociação ou para comprar tokens de teste disponíveis no ambiente de teste NuDEX sem usar ativos reais."
+  },
+  "step3": {
+    "title": "Reivindicar Tokens de Teste",
+    "description": "Reivindique tokens de teste para experimentar os recursos de negociação na NuDEX, incluindo compra e venda.",
+    "guide": "Reivindique tokens de teste para experimentar os recursos de negociação na NuDEX, incluindo compra e venda."
+  },
+  "step4": {
+    "title": "Depósito",
+    "description": "Após reivindicar e adicionar tokens de teste à sua carteira, deposite a quantidade desejada no endereço da sua carteira NuDEX e aproveite a negociação segura e sem interrupções.\nEsta etapa imita a experiência de uma exchange centralizada, dando a você controle total de seus ativos em nosso ambiente de negociação testnet.",
+    "guide": "Após reivindicar e adicionar tokens de teste à sua carteira, deposite a quantidade desejada no endereço da sua carteira NuDEX. Habilite a quantidade que você gostaria de usar para negociação."
+  }
+}

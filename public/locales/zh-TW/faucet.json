@@ -1,0 +1,50 @@
+{
+  "title": "Testnet 代幣水龍頭",
+  "description": "在這裡領取測試代幣，開始在NuDEX測試環境交易。這些代幣是探索平台、測試功能和提供反饋所必需的，而無需使用真實資產。",
+  "guide": "水龍頭指南",
+  "claimTip": "所有測試代幣每24小時可以領取一次。",
+  "activityClaimTip": "每個測試代幣只能在以下時間段內領取一次：",
+  "token": "代幣",
+  "canClaim": "可領取",
+  "claimed": "已領取",
+  "action": "操作",
+  "state": "狀態",
+  "oneClickClaim": "一鍵領取",
+  "claimInProgress": "領取中",
+  "continueClaim": "繼續領取",
+  "tips": {
+    "loading": "正在將測試代幣存入您的NuDEX交易賬戶，請稍等幾分鐘或前往存款頁面檢查您的錢包餘額。",
+    "success": "測試代幣已成功存入您的 NuDEX 交易賬戶。可能會有些許延遲，建議您等待約一分鐘後，再前往存款頁面進行交易或檢查您的錢包餘額。",
+    "failed": "您的部分測試代幣未能成功領取。請重新領取。"
+  },
+  "status": {
+    "notClaimed": "未領取",
+    "confirming": "確認中",
+    "success": "成功",
+    "failed": "失敗"
+  },
+  "claim": "領取",
+  "claimSuccess": "領取成功",
+  "addToWallet": "添加到錢包",
+  "step1": {
+    "title": "領取 Gas 費用",
+    "description": "我們使用測試版METIS作為測試用途的gas費用，領取METIS以覆蓋存款測試資產到NuDEX錢包時的Gas費用。",
+    "tip": "您必須擁有METIS才能領取其他測試代幣。",
+    "guide": "領取測試METIS以覆蓋存款時的Gas費用。"
+  },
+  "step2": {
+    "title": "領取 USDT",
+    "description": "領取測試USDT以覆蓋交易費用或購買NuDEX上的可用測試代幣。",
+    "guide": "領取測試USDT以覆蓋交易費用或購買NuDEX測試環境上的可用測試代幣，而無需使用真實資產。"
+  },
+  "step3": {
+    "title": "領取測試代幣",
+    "description": "領取測試代幣，嘗試在NuDEX上交易，包括買賣。",
+    "guide": "領取測試代幣，嘗試在NuDEX上交易，包括買賣。"
+  },
+  "step4": {
+    "title": "儲值",
+    "description": "領取並添加測試代幣到錢包後，將所需金額存入NuDEX錢包地址，享受安全和無縫交易。\n這一步模擬了中心化交易所的交易體驗，讓您完全掌控在測試網交易環境中的資產。",
+    "guide": "領取並添加測試代幣到錢包後，將所需金額存入NuDEX錢包地址。啟用您想要用於交易的數量。"
+  }
+}

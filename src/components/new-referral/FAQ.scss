@@ -1,0 +1,72 @@
+.faq-container {
+  position: relative;
+  margin: 70px 0;
+  h1 {
+    text-align: center;
+  }
+  h2 {
+    font-size: 20px;
+    text-align: center;
+    font-weight: 400;
+    line-height: normal;
+    margin: 43px 0;
+  }
+  .faq-box {
+    width: 1180px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+
+    .MuiPaper-root {
+      background: transparent;
+      box-shadow: none;
+      border-bottom: 1px solid #d9d9d9;
+      border-radius: 0;
+
+      .MuiButtonBase-root {
+        margin-bottom: 12px;
+        height: auto;
+        flex-direction: row-reverse;
+        gap: 20px;
+        padding: 0;
+      }
+
+      &::before {
+        background-color: transparent;
+      }
+      .MuiAccordionDetails-root {
+        padding: 0 0 20px 0;
+      }
+      .MuiAccordionSummary-content {
+        font-size: 22px;
+        font-weight: 800;
+        margin: 0;
+      }
+      .MuiTypography-root {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 23px;
+      }
+      .open,
+      .close {
+        display: flex;
+        align-items: center;
+      }
+      .open {
+        display: flex;
+      }
+      .close {
+        display: none;
+      }
+      .Mui-expanded {
+        .open {
+          display: none;
+        }
+        .close {
+          display: flex;
+        }
+      }
+    }
+  }
+}

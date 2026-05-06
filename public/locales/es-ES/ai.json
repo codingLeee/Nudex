@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "Bienvenido a NuDEX AI",
+  "welcomeContent": "Usa múltiples fuentes y herramientas para responder preguntas con citas",
+  "taskTitle": "Automatización de tareas",
+  "taskContent": "Automatiza tareas como la programación y los recordatorios",
+  "multiTitle": "Compatibilidad con varios idiomas",
+  "multiContent": "Se comunica con fluidez en varios idiomas",
+  "imageGenerationTitle": "Generación de imágenes",
+  "imageGenerationContent": "Crea imágenes personalizadas según las indicaciones del usuario",
+  "codeTitle": "Fragmentos de código",
+  "codeContent": "Proporciona ejemplos de código rápidos y funcionales a petición",
+  "regenerate": "Regenerar",
+  "askme": "Hazme cualquier pregunta...",
+  "send": "Enviar",
+  "exceeded": "Cuota de uso diario excedida",
+  "limit": "Tu límite de uso gratuito por día",
+  "deepThinking": "Pensando profundamente...",
+  "deepSeconds": "Pensando profundamente durante {{time}} segundos",
+  "power": "Datos proporcionados por",
+  "question1": "¿Qué criptomonedas tienen las mayores ganancias de precio?",
+  "question2": "¿Qué criptomonedas son las más volátiles?",
+  "question3": "¿Qué criptomonedas son las más activas?"
+}

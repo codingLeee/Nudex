@@ -1,0 +1,121 @@
+.ranking-table {
+  width: 100%;
+  margin: 40px auto;
+  max-width: 1200px;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+    margin: 20px auto;
+    border-collapse: collapse;
+    // flex-grow: 1;
+
+    thead {
+      th {
+        padding: 16px 0;
+        color: rgba(255, 255, 255, 0.6);
+        text-align: start;
+        font-size: 14px;
+      }
+    }
+
+    tbody {
+      tr {
+        td {
+          padding: 24px 4px;
+        }
+        .rank {
+          padding-left: 16px;
+        }
+        .address-box {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+            color: #000;
+          }
+        }
+      }
+    }
+  }
+
+  .pagination-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    // border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .current-user-rank {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 1196px;
+    height: 100%;
+    padding: 1px;
+    color: #b613e7;
+    background: url('/img/trading-competition/rank-me.png') center / 100% 100%;
+  }
+}
+.ranking-table.ranking-table-mobile {
+  width: 100%;
+  padding: 0 20px;
+  table {
+    width: 100%;
+    table-layout: auto;
+    thead {
+      th {
+        font-size: 12px;
+        font-weight: 500;
+      }
+    }
+    tbody {
+      tr {
+        td {
+          font-size: 12px;
+          padding: 16px 4px;
+        }
+        .rank {
+          padding-left: 8px;
+          text-align: start;
+        }
+        .address-box {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+            color: #000;
+          }
+        }
+      }
+    }
+  }
+  .pagination-container {
+    font-size: 12px;
+    .d-pagination {
+      font-size: 12px;
+    }
+  }
+  .current-user-rank {
+    width: 100%;
+    padding: 0;
+    background: url('/img/mobile/trading-competition/rank-me.png') center / 100% 100%;
+    // background: linear-gradient(90deg, red 0%, rgba(255, 0, 255, 0.06) 100%);
+  }
+}

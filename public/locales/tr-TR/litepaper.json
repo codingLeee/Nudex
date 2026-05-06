@@ -1,0 +1,157 @@
+{
+  "title": "NuDEX LITEPAPER",
+  "version": "Sürüm 2.0",
+  "abstract": "Özet",
+  "abstractContent": "NuDEX, yüksek hızlı zincir dışı emir eşleştirmeyi zincir üstü yerleşimle birleştiren devrim niteliğinde bir merkeziyetsiz ticaret platformudur ve kesintisiz, güvenli ve verimli bir ticaret deneyimi sunar. Zero-Knowledge MIPS (ZKM) teknolojisinden yararlanarak, NuDEX hız veya işlevsellikten ödün vermeden benzersiz gizlilik ve güvenlik sağlar. Kendi kendine saklama platformu olarak, kullanıcılar her zaman varlıklarının tam kontrolünü elinde tutar.",
+  "ecosystemOverview": "Ekosistem Genel Bakış",
+  "ecosystemOverviewContent": "Kripto para ticaret ortamı, her biri benzersiz zorluklar sunan merkezi borsalar (CEX'ler) ve merkeziyetsiz borsalar (DEX'ler) arasında bir ikilemle karakterize edilir. CEX'ler kullanıcı dostu olmasına rağmen, genellikle varlık sahipliğinden ödün verirler. DEX'ler ise daha fazla kontrol sunar ancak farklı blok zincirlerinde likidite parçalanmasıyla karşı karşıya kalır, bu da öncelikle Ethereum ve Solana üzerinde yoğunlaşır. DEX'lerdeki şeffaflık sorunları fiyat manipülasyonuna yol açabilirken, belirli ticaret çiftleri için yetersiz likidite daha geniş spread'lere ve artan kaymaya neden olur. DEX'ler ayrıca yeni kullanıcılar için dik bir öğrenme eğrisi sunar ve bu da benimsemeyi engelleyebilir. Hem CEX'ler hem de DEX'ler yüksek volatilite dönemlerinde ölçeklenebilirlik ve performans sorunlarıyla karşı karşıya kalır. Ayrıca, özellikle Ethereum tabanlı DEX'lerde yüksek işlem maliyetleri, küçük işlemleri kârsız hale getirebilir ve perakende tüccarlar için erişilebilirliği sınırlayabilir. Bu zorluklar, merkezi ve merkeziyetsiz sistemlerin avantajlarını birleştirirken, bunların ilgili dezavantajlarını hafifleten yenilikçi çözümlere olan ihtiyacı vurgular.",
+  "challenges": "Kripto Tüccarları ve Kurumsal Yatırımcılar İçin Zorluklar",
+  "challengesContent": "Düzenleyici belirsizlik ve güvenlik endişeleri, kripto para borsası ekosisteminde önemli zorluklar oluşturur. Gelişen düzenleyici ortam, hem borsalar hem de tüccarlar için uyum zorlukları yaratır ve yargı bölgeleri kripto para düzenlemesine çeşitli yaklaşımlar uygular. Bu değişkenlik, farklı pazarlarda operasyonları ve kullanıcı deneyimlerini karmaşık hale getirir. Aynı zamanda, güvenlik önlemlerine yapılan önemli yatırımlara rağmen, hem merkezi hem de merkeziyetsiz borsalar saldırılara ve ihlallere karşı savunmasız kalır. Bu güvenlik riskleri, kullanıcı güvenini aşındırmakla kalmaz, aynı zamanda önemli finansal kayıplara yol açma potansiyeline de sahiptir ve sektörde sürekli siber güvenlik uygulamalarının iyileştirilmesi ihtiyacını vurgular.",
+  "projectVision": "Proje Vizyonu",
+  "projectVisionContent": "NuDEX, gelişmiş teknolojilerden yararlanarak benzersiz güvenlik, hız ve kendi kendine saklama sunarak dijital varlık ticaretinde lider olmayı hedefliyor. Kullanıcı özerkliği ve güvenini ön planda tutan özellikler sunarak merkezi borsaları (CEX'ler) tamamlamayı amaçlıyor.",
+  "features": "NuDEX Özellikleri",
+  "featList": {
+    "1-title": "Varlık Saklama:",
+    "1-content": "NuDEX, kullanıcıların dijital varlıklarının tam kontrolünü elinde tutmasını sağlayan kendi kendine saklama modelini uygular. Bu yaklaşım, merkezi arıza noktalarını ortadan kaldırarak ve geleneksel borsalarla ilişkili saklama risklerini azaltarak güvenliği artırır.",
+    "2-title": "Merkeziyetsiz Listeleme Hakları:",
+    "2-content": "NuDEX, topluluk odaklı token listelemelerini şeffaf bir süreçle mümkün kılar. Kullanıcılar, önceden belirlenmiş likidite eşiklerini karşılayarak yeni ticaret çiftleri önerebilir, bu da çeşitli ve dinamik bir ticaret ekosistemi oluştururken kalite standartlarını korur.",
+    "3-title": "Spot Ticaret:",
+    "3-content": "Platform, birden fazla blok zinciri ağı arasında doğrudan varlık değişimlerini kolaylaştırır. Gelişmiş kayma koruma mekanizmaları, ticaret yürütmesini optimize etmek ve işlemler sırasında beklenmedik fiyat hareketlerini en aza indirmek için entegre edilmiştir.",
+    "4-title": "Marjin/Vadeli İşlemler Ticareti:",
+    "4-content": "NuDEX, daha yüksek potansiyel getiri arayan kullanıcılar için kaldıraçlı ticaret seçenekleri sunar. Bu özellik, risk yönetim araçlarını içerir ve piyasa dinamikleri ve ilgili riskler hakkında kapsamlı bilgiye sahip tüccarlar için tasarlanmıştır.",
+    "5-title": "Grid Ticaret ve Kopya Ticaret:",
+    "5-content": "Grid ticareti, kullanıcı tanımlı fiyat aralıklarında işlemleri otomatikleştirerek piyasa dalgalanmalarına optimize eder. Kopya ticareti, kullanıcıların başarılı tüccarların stratejilerini kopyalamasına olanak tanır ve çeşitli deneyim seviyeleri için çeşitlendirilmiş ticaret yaklaşımları sunar.",
+    "6-title": "Tek Token Likiditesi:",
+    "6-content": "NuDEX, bireysel token katkılarına izin vererek likidite sağlama sürecini basitleştirir. Bu özellik, likidite havuzlarına katılımın önündeki engelleri azaltır ve potansiyel olarak genel piyasa derinliğini ve verimliliğini artırır.",
+    "7-title": "Özelleştirilmiş Merkeziyetsiz Kampanyalar:",
+    "7-content": "Platform, kullanıcı katılım girişimlerinin oluşturulmasını sağlar. Büyük token sahipleri veya proje ekipleri, platform etkinliğini ve token kullanımını teşvik etmek için ödül tabanlı kampanyalar tasarlayabilir ve uygulayabilir.",
+    "8-title": "Borç Verme:",
+    "8-content": "Borç verme işlevi, NuDEX'in marjin ticaret platformunu destekler. Kullanıcılar, kripto para varlıklarını teminat olarak kullanarak ticaret veya diğer amaçlar için ek sermayeye erişim sağlayabilir.",
+    "9-title": "Staking:",
+    "9-content": "Platform, Ethereum, Solana, Bitcoin ve BNB gibi büyük kripto paraları içeren çok varlıklı staking'i destekler. Bu özellik, kullanıcıların ağ doğrulamasına katılarak pasif gelir elde etmelerini sağlar.",
+    "10-title": "Verim Çiftçiliği:",
+    "10-content": "NuDEX, likidite madenciliği olarak da bilinen verim çiftçiliğini tanıtmayı planlıyor. Bu özellik, çeşitli DeFi protokollerine likidite sağlamak için kullanıcıları kripto para ödülleri sunarak teşvik eder ve genel ekosistem likiditesini artırır.",
+    "11-title": "Puan Sistemi:",
+    "11-content": "NuDEX, kullanıcı katılımı için puan tabanlı bir ödül sistemi uygular. Puanlar, likidite sağlama ve aktif platform katılımı gibi etkinlikler için verilir ve sürekli kullanıcı katılımını teşvik eder.",
+    "12-title": "Yönlendirme Programı:",
+    "12-content": "Platform, kullanıcı edinimini teşvik etmek için yapılandırılmış bir yönlendirme sistemi içerir. Bu program, mevcut kullanıcıları NuDEX ekosistemine yeni katılımcılar kazandırdıkları için ödüllendirir ve organik büyümeyi teşvik eder."
+  },
+  "technicalArchitecture": "Teknik Mimari",
+  "technicalArchitectureContent": "NuDEX'in teknik mimarisi, güvenlik, ölçeklenebilirlik ve kullanıcı kontrolünü ön planda tutan kapsamlı bir özellik seti sunarak küresel bir ticaret platformunun taleplerini karşılamak üzere tasarlanmıştır. Platformun kesintisiz çok zincirli ticaret yeteneği, köprü kurma karmaşıklıklarını ortadan kaldırarak, birden fazla blok zinciri ağı arasında tek adımlı ticaret yürütmeyi sağlar ve çeşitli ticaret ihtiyaçları için birlikte çalışabilirliği teşvik eder. NIP-20 ve sıfır bilgi teknolojisi üzerine inşa edilen NuDEX, saldırılara karşı benzersiz güvenlik sağlayarak sağlam bir koruma ve güvenli bir ticaret ortamı sunar.\n\nKendi kendine saklama platformu olarak, NuDEX kullanıcılarına varlıkları üzerinde tam kontrol sağlar ve merkezi varlıklarla ilişkili riskleri azaltır. Platform, limit emirleri, stop-loss ve kısmi doldurma gibi gelişmiş otomatik ticaret yeteneklerini destekleyerek, tüccarların piyasa dinamiklerine uyum sağlaması için esneklik sunar. NuDEX, gelişmiş ölçeklenebilirlik ve güvenlik için Goat Network'ün gelişmiş altyapısından yararlanırken, özelleştirilmiş L3 App-Rollup, birden fazla L1 ve L2'den likiditeyi bir araya getirerek ticaret performansını optimize eder.\n\nNuvo Tech Inc. tarafından 2024 yılında başlatılan NIP-20 tabanlı ticaret motoru, maksimum zincir üstü ticaret kayıtlarını koruyarak ve ana akım varlıkları ve yazıtları destekleyerek tam şeffaflık sağlar. NuDEX'in modüler tasarımı, ticaret motoru, kullanıcı yönetimi ve cüzdan hizmetleri gibi bileşenlerin bağımsız çalışmasına olanak tanır ve sorunsuz güncellemeler ve ölçeklenebilirlik sağlar. Platformun mikro hizmetler mimarisi, performansı ve güvenilirliği artırarak, bireysel hizmetlerin bağımsız geliştirilmesini, dağıtılmasını ve ölçeklenmesini sağlar. Bu yaklaşım, kesinti süresini azaltır, sistem verimliliğini artırır ve hızlı, güvenilir güncellemeler için sürekli entegrasyon ve dağıtımı destekler.\n\nSıfır Bilgi Rollup'ları ile Emir Defteri Eşleştirme sistemi, NuDEX'in teknik mimarisinin temel taşlarından biridir. Bu yenilikçi yaklaşım, geleneksel emir defteri eşleştirmenin verimliliğini sıfır bilgi kanıtlarının gizlilik ve ölçeklenebilirlik avantajlarıyla birleştirir. İşlemleri zincir dışında işleyerek ve yalnızca kriptografik kanıtları ana zincire göndererek, NuDEX yüksek işlem verimi sağlarken düşük gaz ücretlerini korur. Bu sistem, ticaret verimliliğini önemli ölçüde artırarak, neredeyse anında ticaret yürütme ve yerleşim sağlar. Sıfır bilgi teknolojisinin kullanımı, ticaret ayrıntılarının özel kalmasını sağlarken, yine de doğrulanabilir olmasını sağlar ve şeffaflık ile kullanıcı gizliliği arasında bir denge kurar. Bu gelişmiş eşleştirme sistemi, NuDEX'i birden fazla blok zinciri ağı arasında büyük ticaret hacimlerini işleyebilen yüksek performanslı, maliyet etkin bir ticaret platformu olarak konumlandırır.",
+  "userAcquisition": "Kullanıcı Kazanımı",
+  "userAcquisitionContent": "NuDEX, rekabetçi merkeziyetsiz borsa ortamında kullanıcıları kazanmak ve elde tutmak için kapsamlı bir strateji uygular. Platform, çeşitli blok zincirlerinde popüler MEME token'larının ve projelerinin anahtar sahiplerini çekmeye odaklanır ve likiditeyi artırmak için yeni ticaret çiftleri başlatır. Stratejik airdrop'lar, yeni kullanıcıları platforma kazandırmak ve topluluk büyümesini teşvik etmek için kullanılır.\n\nKullanıcıları dönüştürmek için NuDEX, net alım ödülleri, ticaret teşvikleri ve tek token staking fırsatları gibi özelleştirilmiş merkeziyetsiz kampanyalar başlatır. Bu girişimler, proje ekipleri veya NuDEX tarafından teşvik edilen token meraklılarını ve \"airdrop avcılarını\" hedef alarak platform ilgisini artırmayı amaçlar.\n\nBaşlangıçta, NuDEX iki ana hedef kitle segmentini hedefler:\n\n1. BTC İlişkili Projeler ve Kullanıcılar: Büyük varlıklara sahip ancak daha az aktif ticaret yapan bu grup, BTC tabanlı varlıklar için sınırlı kullanım senaryoları nedeniyle bir fırsat sunar.\n\n2. Diğer Zincirlerdeki MEME Token Kullanıcıları: Genellikle daha küçük sermayeye sahip olan bu kullanıcılar, son derece aktif tüccarlar ve tanıtım etkinliklerine hevesli katılımcılardır.\n\nNuDEX'in orta ve uzun vadeli stratejisi, sık yeni listelemeler, özel kampanyalar, ticaret ödülleri ve platform token teşvikleri yoluyla bir \"uçan tekerlek etkisi\" yaratmaya odaklanır. Bu yaklaşım, sürekli olarak daha fazla katılımcı ve proje çekerek bileşik büyüme sağlamayı amaçlar.\n\nNuDEX, birden fazla Katman 1 (L1) ekosistemini içerecek şekilde genişledikçe, çeşitli zincirlerden kullanıcıları ve likiditeyi tek bir platformda birleştirir. Bu \"hepsi bir arada\" yaklaşımı, kullanıcılar için birleşik zincir üstü likidite sunarak kesintisiz bir çapraz zincir deneyimi sağlar. Zamanla, kullanıcıların NuDEX'in kendi kendine saklama modeline uyum sağlaması ve merkezi riskleri azaltırken kullanıcı dostu bir arayüzden yararlanması beklenir.",
+  "securityMeasures": "Güvenlik Önlemleri",
+  "securityMeasuresContent": "NuDEX, çok katmanlı bir yaklaşım benimseyerek kullanıcı güvenliğini ön planda tutar. NIP-20 ve sıfır bilgi teknolojisi üzerine inşa edilen platform, potansiyel saldırılara karşı benzersiz koruma sağlar. NuDEX'in kendi kendine saklama doğası, kullanıcıların varlıklarının tam kontrolünü elinde tutmasını sağlar ve merkezi depolama ile ilişkili riskleri ortadan kaldırır. Akıllı sözleşme denetimleri, güvenlik açıklarını belirlemek ve gidermek için saygın üçüncü taraf firmalar tarafından düzenli olarak gerçekleştirilir. NuDEX, tüm işlemler ve kullanıcı verileri için gelişmiş şifreleme protokolleri uygular. Güçlü bir hata ödül programı, topluluğun platform güvenliğini korumaya aktif olarak katılmasını teşvik eder. Ayrıca, NuDEX, şüpheli faaliyetleri tespit etmek ve önlemek için gerçek zamanlı izleme sistemleri kullanarak tüm kullanıcılar için güvenli bir ticaret ortamı sağlar.",
+  "tokenomics": "Tokenomik",
+  "tokenomicsContent": "NuDEX, çok katmanlı bir yaklaşım benimseyerek kullanıcı güvenliğini ön planda tutar. NIP-20 ve sıfır bilgi teknolojisi üzerine inşa edilen platform, potansiyel saldırılara karşı benzersiz koruma sağlar. NuDEX'in kendi kendine saklama doğası, kullanıcıların varlıklarının tam kontrolünü elinde tutmasını sağlar ve merkezi depolama ile ilişkili riskleri ortadan kaldırır. Akıllı sözleşme denetimleri, güvenlik açıklarını belirlemek ve gidermek için saygın üçüncü taraf firmalar tarafından düzenli olarak gerçekleştirilir. NuDEX, tüm işlemler ve kullanıcı verileri için gelişmiş şifreleme protokolleri uygular. Güçlü bir hata ödül programı, topluluğun platform güvenliğini korumaya aktif olarak katılmasını teşvik eder. Ayrıca, NuDEX, şüpheli faaliyetleri tespit etmek ve önlemek için gerçek zamanlı izleme sistemleri kullanarak tüm kullanıcılar için güvenli bir ticaret ortamı sağlar.",
+  "investmentRoundsOverview": "Yatırım Turları Genel Bakış",
+  "rounds": [
+    {
+      "title": "Tohum Turu",
+      "content": "12% tahsis, $1.50M $12.50M değerleme ile toplandı. Token fiyatı: $0.01"
+    },
+    {
+      "title": "Pre-A Turu",
+      "content": "7% tahsis, $1.20M $17.14M değerleme ile toplandı. Token fiyatı: $0.02"
+    },
+    {
+      "title": "Özel A Turu",
+      "content": "8% tahsis, $2.40M $30.00M değerleme ile toplandı. Token fiyatı: $0.03"
+    },
+    {
+      "title": "IEO",
+      "content": "0.5% tahsis, $0.2M $40.00M değerleme ile toplandı. Token fiyatı: $0.04"
+    }
+  ],
+  "tokenDistribution": "Token Dağıtım Dağılımı",
+  "breakdown": [
+    { "title": "Ekosistem Gelişimi", "content": "30%" },
+    { "title": "Ekip ve Erken Katkıda Bulunanlar", "content": "15%" },
+    { "title": "Hazine", "content": "10.5%" },
+    { "title": "Yatırım Turları", "content": "27.5%" },
+    { "title": "Diğer Tahsisatlar", "content": "27%" }
+  ],
+  "unlockSchedule": "Vesting ve Kilit Açma Takvimi",
+  "table": {
+    "category": "Kategori",
+    "tge": "TGE",
+    "cliff": "Cliff",
+    "unlockDuration": "Kilit Açma Süresi",
+    "unlockCycle": "Kilit Açma Döngüsü",
+    "seed": "Tohum",
+    "preA": "Pre-A",
+    "privateA": "Özel A",
+    "ieo": "IEO",
+    "months": "Aylar",
+    "monthly": "Aylık",
+    "note": "Vesting takvimimiz, uzun vadeli çıkarları hizalamak ve fiyat istikrarını korumak için tasarlanmıştır. Erken yatırımcıların daha uzun kilitlenme süreleri vardır ve bu da projenin başarısına yönelik sürekli taahhüt sağlar."
+  },
+  "tokenUtility": "Token Kullanımı ve Faydaları",
+  "tokenUtilityContent": "Token'ımız, kullanıcı katılımını artıran ve topluluk üyelerimize somut faydalar sağlayan çeşitli kullanımlar sunar.",
+  "tokenUtilityList": [
+    {
+      "title": "DAO Yönetimi",
+      "content": "Projenin geleceği için önemli karar alma süreçlerine katılın."
+    },
+    {
+      "title": "Aylık Ödüller",
+      "content": "DAO paylaşım mekanizmamız aracılığıyla düzenli ödüller kazanın."
+    },
+    {
+      "title": "Ücret İndirimleri",
+      "content": "Token tutarken ve ticaret yaparken indirimli işlem ücretlerinden yararlanın."
+    }
+  ],
+  "liquidity": "Likidite ve Piyasa Yapıcılığı",
+  "liquidityContent": "İlk günden itibaren güçlü likidite sağlamayı taahhüt ediyoruz. Stratejimiz, önemli bir başlangıç likidite havuzu ve sorunsuz ticaret deneyimlerini sağlamak için devam eden programları içerir.",
+  "liquidityList": [
+    {
+      "data": "72.5M",
+      "title": "TGE Likiditesi",
+      "content": "Token'lar token oluşturma etkinlikleri sırasında mevcuttur."
+    },
+    {
+      "data": "7.25%",
+      "title": "Başlangıç Arzı",
+      "content": "Başlangıç likiditesi için toplam arzın yüzdesi."
+    },
+    {
+      "data": "5%",
+      "title": "Likidite Programları",
+      "content": "Devam eden likidite desteği için tahsisat."
+    }
+  ],
+  "strategicAllocations": "Stratejik Tahsisatlar",
+  "strategicList": [
+    {
+      "title": "Ekip ve Erken Katkıda Bulunanlar",
+      "content": "Çekirdek ekip üyelerinin ve erken destekçilerin uzun vadeli taahhüdünü sağlamak için %15 tahsis."
+    },
+    {
+      "title": "Gelecekteki Çalışan Teşvikleri",
+      "content": "Büyüdükçe en iyi yetenekleri çekmek ve elde tutmak için %3 ayrılmıştır."
+    },
+    {
+      "title": "Anahtar Ortaklar ve Danışmanlar",
+      "content": "Proje başarısı için kritik olan stratejik ortaklıklara ve uzman danışmanlara %3 tahsis edilmiştir."
+    },
+    {
+      "title": "Airdrop'lar",
+      "content": "Hedefli airdrop'lar yoluyla topluluk oluşturma girişimlerine ve kullanıcı kazanımına %6 ayrılmıştır."
+    }
+  ],
+  "section3": [
+    {
+      "title": "Yönetim",
+      "content": "NuDEX'in yönetim yapısı, topluluk odaklı karar alma ve şeffaflığı sağlayan Merkeziyetsiz Otonom Organizasyon (DAO) modeli üzerine kuruludur. DAO, titiz bir yönetim süreciyle seçilen bir konsey tarafından denetlenir ve bu konsey, organizasyonun yararına bağımsız olarak hareket etme yetkisine sahiptir. Bu konsey, topluluk onayına tabi olarak kararlar önerir ve uygular, verimli yönetim ile demokratik katılım arasında bir denge sağlar.\n\nDAO'nun ana işlevleri, güvenlik açıklarının belirlenmesi ve çözülmesini teşvik ederek platform güvenliğini artıran hata ödül programları gibi kritik alanları kapsar. Ayrıca, yönetim modeli, token sahiplerinin platformun yönü ve büyük kararlar üzerinde doğrudan söz sahibi olmasını sağlayan sağlam bir oylama sistemi içerir. Öneri mekanizması, topluluğun NuDEX ekosistemine yönelik iyileştirmeler ve değişiklikler önermesine ve tartışmasına olanak tanır.\n\nNuDEX token'ının değeri, kullanıcı etkinliği ve genel NuDEX platform geliri yoluyla oluşturulan platform ücretlerinden destek alarak platformun başarısıyla doğrudan ilişkilidir. Bu ekonomik model, token sahiplerinin çıkarlarını platformun büyümesi ve sürdürülebilirliği ile hizalar."
+    },
+    {
+      "title": "Sonuç",
+      "content": "NuDEX, merkeziyetsiz borsa inovasyonunun ön saflarında yer almakta ve kripto ticaret ortamını devrim niteliğinde değiştirmeye hazırdır. Çok zincirli akışkanlığı, benzersiz güvenliği ve kullanıcı özerkliğini sorunsuz bir şekilde entegre ederek, NuDEX mevcut DeFi ekosistemindeki kritik zorlukları ele alır. Gelişmiş ticaret yetenekleri ve topluluk odaklı yönetim sunma taahhüdümüz, merkeziyetsiz platformlar için yeni bir standart belirler. Yol haritamız boyunca ilerlerken, NuDEX sadece bir borsa inşa etmiyor; dijital varlık ticaretinin geleceğini şekillendiriyoruz. Tüccarları güçlendirme ve gerçekten merkeziyetsiz bir finansal ekosistem oluşturma vizyonuyla, NuDEX, geleneksel finans ile blok zincir teknolojisinin sınırsız potansiyeli arasındaki boşluğu kapatarak kalıcı bir etki yaratmaya hazırdır."
+    },
+    {
+      "title": "Eylem Çağrısı",
+      "content": "Kesintisiz çok zincirli ticaretin ve sıfır gaz ücretlerinin avantajlarından yararlanın. Geliştiriciler ve proje ekipleri için, token'larınızı daha geniş bir kitleye ulaştırmak için merkeziyetsiz listeleme haklarımızdan yararlanın. Tüccarlar, stratejilerinizi optimize etmek için gelişmiş otomatik ticaret yeteneklerimizden yararlanın. Sosyal medya platformlarımızda canlı topluluğumuzla etkileşime geçin ve NuDEX'in yönünü etkilemek için yönetim tartışmalarına katılın. İster deneyimli bir kripto meraklısı olun, ister DeFi'de yeni olun, NuDEX herkes için fırsatlar sunar. Web sitemizi ziyaret edin, telegram grubumuza katılın ve lansmanlar, özellikler ve topluluk etkinlikleri hakkında güncel kalmak için bizi Twitter'da takip edin. Birlikte, merkeziyetsiz ticaretin sınırlarını yeniden tanımlayalım."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "invite-friends": "邀请好友并完成入金，获取丰厚奖励！",
+  "invite-and-earn": "邀请&赚取 每友1美元",
+  "limited-time-only": "限时活动-不要错过！",
+  "hurry-the-clock-is-ticking": "倒计时开始！请在3月7日前邀请好友！",
+  "days": "天",
+  "hours": "小时",
+  "minutes": "分钟",
+  "seconds": "秒",
+  "login": "登录",
+  "about-the-event": "活动详情",
+  "feb": "2月",
+  "mar": "3月",
+  "invitation": "邀请期",
+  "rewards-settlement": "奖励结算期",
+  "how-to-participate": "参与方式",
+  "invite-friends-through": "通过专属邀请链接或代码邀请好友",
+  "your-friend-completes": "好友在3月7日至3月18日期间完成交易",
+  "each-user-who-completes": "每位完成交易的用户可获得1 USDT奖励，每日上限20 USDT",
+  "tracking-progress": "进度追踪",
+  "users-invited": "已邀请用户",
+  "valid-users-invited": "有效邀请用户",
+  "what-must-my-referrals-do-on-nudex-testnet": "我的推荐用户在 NuDEX 测试网上需要做什么？",
+  "they-must-connect-their-wallet": "他们必须连接钱包并关联他们的 Telegram 和 X 账号。",
+
+  "what-must-my-referrals-do-on-nudex-mainnet": "我的推荐用户在 NuDEX 主网上需要做什么？",
+  "they-must-complete-at-least-one-trade": "他们必须在主网封闭测试期间完成至少一笔交易。",
+
+  "when-will-i-receive-my-reward": "我何时能收到 1 USDT 的奖励？",
+  "rewards-will-be-distributed-after": "奖励将在 NuDEX 公共主网启动后发放。",
+
+  "is-there-a-withdrawal-limit": "我的奖励有提款限制吗？",
+  "yes-you-can-withdraw-a-maximum": "是的，您最多可以提取 300 USDT。",
+
+  "how-do-i-invite-friends": "如何邀请朋友？",
+  "share-your-unique-referral-link": "与他们分享您的专属推荐链接。",
+
+  "where-can-i-track-my-referrals": "在哪里可以跟踪我的推荐和奖励？",
+  "you-can-check-your-progress": "您可以在活动仪表板上查看您的进度。",
+
+  "can-my-referrals-sign-up-after": "活动结束后我的推荐人还能注册吗？",
+  "no-they-must-register": "不能，他们必须在活动截止日期前注册并完成任务。",
+
+  "what-happens-if-my-referrals-dont-complete": "如果我的推荐人没有完成所有任务会怎样？",
+  "you-wont-receive-the-referral-reward": "如果他们不满足所有要求，您将不会收到推荐奖励。",
+  "trading": "交易期",
+  "rankings": "排名",
+  "ranking": "排行",
+  "address": "地址",
+  "number-of-invites": "邀请数量",
+  "loading": "加载中...",
+  "no-data-available": "没有可用的数据",
+  "previous": "上一页",
+  "next": "下一页",
+  "page-of": "第 <1>{{page}}</1>页，共<2>{{totalPages}}</2>页",
+  "at-the-end-of-the": "在活动结束时，高点贡献用户将获得额外的奖励。"
+}

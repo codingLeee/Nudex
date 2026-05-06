@@ -1,0 +1,226 @@
+.process-container {
+  > header {
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    .step {
+      text-align: center;
+    }
+    .circle-NuStar {
+      width: 260px;
+      height: 260px;
+      border-radius: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      color: rgba(255, 255, 255, 0.2);
+      text-align: center;
+      font-size: 64px;
+      line-height: normal;
+      font-weight: 500;
+    }
+    .step-title {
+      margin-top: 10px;
+      font-size: 20px;
+    }
+    .blue {
+      background: url('/img/loyalty/blue-circle.svg');
+      .step-title {
+        color: #00bcfc;
+      }
+    }
+
+    .purple {
+      background: url('/img/loyalty/purple-circle.svg');
+      .step-title {
+        color: #f0f;
+      }
+    }
+
+    .green {
+      background: url('/img/loyalty/green-circle.svg');
+      .step-title {
+        color: #2efc00;
+      }
+    }
+    .arrow {
+      margin-top: 119px;
+    }
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      width: 100%;
+      margin-top: 20px;
+      padding: 0;
+      font-size: 0.9rem;
+    }
+
+    .step-list li {
+      display: inline-flex;
+      align-items: center;
+      width: 75%;
+      text-align: left;
+      margin: 7px 0;
+    }
+    .ul-1 li p {
+      color: #00bcfc;
+    }
+    .ul-2 li p {
+      color: #f0f;
+    }
+    .ul-3 li p {
+      color: #2efc00;
+    }
+  }
+  > footer {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    .rewards-box {
+      display: inline-flex;
+      gap: 24px;
+      .rewards-card {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 20px;
+        width: 262px;
+        height: 280px;
+        text-align: center;
+        background: url('/img/loyalty/card-bg.svg');
+        img {
+          width: 222px;
+          height: 160px;
+        }
+        .content {
+          margin-top: 48px;
+          font-size: 20px;
+          font-weight: 700;
+        }
+        .small-content {
+          margin-top: 40px;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+}
+.process-container.process-container-mobile {
+  .mobile-subtitle {
+    width: 100%;
+    text-align: center;
+  }
+  > header {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+    }
+    .circle-NuStar {
+      width: 150px;
+      height: 150px;
+      border-radius: 150px;
+      font-size: 40px;
+      flex-shrink: 0;
+    }
+    .step-title {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+    .blue {
+      background: url('/img/loyalty/blue-circle.svg') center 50%/100% no-repeat;
+      .step-title {
+        color: #b613e7;
+      }
+    }
+
+    .purple {
+      background: url('/img/loyalty/purple-circle.svg') center 50%/100% no-repeat;
+      .step-title {
+        color: #f0f;
+      }
+    }
+
+    .green {
+      background: url('/img/loyalty/green-circle.svg') center 50%/100% no-repeat;
+      .step-title {
+        color: #2efc00;
+      }
+    }
+    .arrow {
+      margin: 45px;
+      width: 52px;
+      height: 24px;
+      transform: rotate(90deg);
+      flex-shrink: 0;
+    }
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      margin-top: 20px;
+      padding: 0;
+      font-size: 12px;
+    }
+
+    .step-list li {
+      display: inline-flex;
+      align-items: center;
+      width: 75%;
+      text-align: left;
+      margin: 7px 0;
+    }
+  }
+  > footer {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    h1 {
+      font-size: 20px;
+    }
+    .line {
+      // width: 335px;
+      // height: 8px;
+      flex-shrink: 0;
+      margin-bottom: 8px;
+    }
+    .rewards-box {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      .rewards-card {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 300px;
+        height: 300px;
+        padding: 20px;
+        background: url('/img/loyalty/redeem-rewards/card-bg.svg') center 50%/100% no-repeat;
+        // width: 262px;
+        // height: 280px;
+        // background: url('/img/loyalty/card-bg.svg');
+        img {
+          width: 222px;
+          height: 160px;
+        }
+        .content {
+          margin-top: 55px;
+          font-size: 20px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}

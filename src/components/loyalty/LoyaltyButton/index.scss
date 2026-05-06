@@ -1,0 +1,22 @@
+.board-button {
+  position: relative;
+  margin-top: 24px;
+  width: 510px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // background: url('/img/loyalty/button.png') center 50%/100% no-repeat;
+  font-size: 24px;
+  font-weight: 700;
+  z-index: 1;
+  cursor: pointer;
+}
+.board-button.board-button-mobile {
+  // width: 220px;
+  // height: 48px;
+  width: 240px;
+  height: 64px;
+  font-size: 12px;
+  margin-top: 50px;
+}

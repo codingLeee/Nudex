@@ -1,0 +1,169 @@
+#galactic-competition-Rankings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: url('/img/trading-competition/rank-bg.png') center bottom / 100% no-repeat;
+  .h1 {
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .h2 {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+  .myself-tag {
+    position: relative;
+    display: inline-block;
+    padding: 4px 8px 6px 8px;
+    font-size: 12px !important;
+    color: white;
+    font-weight: 400;
+    background-color: #f95c6c;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 1.1;
+  }
+
+  .myself-tag::after {
+    content: '';
+    position: absolute;
+    bottom: -5px; /* 调整三角形位置 */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 5px 5px 0 5px; /* 控制三角形大小 */
+    border-color: #f95c6c transparent transparent transparent; /* 设置三角形颜色 */
+  }
+  .top-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding-bottom: 32px;
+    .top1 {
+      margin-top: 40px;
+      main {
+        .address {
+          position: relative;
+          margin-top: 280px !important;
+          background: url('/img/trading-competition/text-top1.png') center / 100% 100%;
+          .tag {
+            position: absolute;
+            top: -180%;
+          }
+        }
+      }
+    }
+    .top3 {
+      margin-top: 350px;
+      main {
+        .address {
+          position: relative;
+          background: url('/img/trading-competition/text-top3.png') center / 100% 100%;
+          .tag {
+            position: absolute;
+            top: -180%;
+          }
+        }
+      }
+    }
+    .top2 {
+      margin-top: 350px;
+      main {
+        .address {
+          position: relative;
+          background: url('/img/trading-competition/text-top2.png') center / 100% 100%;
+          .tag {
+            position: absolute;
+            top: -180%;
+          }
+        }
+      }
+    }
+    .address.myself {
+      color: #f44c62;
+    }
+    .top {
+      position: relative;
+      main {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        color: #0f0f0f;
+        .address {
+          width: 250px;
+          height: 44px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 180px;
+          font-size: 16px;
+          font-weight: 500;
+          // background: url('/img/trading-competition/text-top2.png') center / 100% 100%;
+        }
+        div {
+          margin-top: 24px;
+          font-size: 36px;
+          font-weight: 700;
+        }
+        span {
+          margin-top: 8px;
+          font-size: 16px;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
+#galactic-competition-Rankings.rankings-mobile {
+  // background: url('/img/trading-competition/rank-bg.png') center bottom / 100% no-repeat;
+  .h1 {
+    font-size: 24px;
+  }
+
+  .h2 {
+    margin-top: 8px;
+    font-size: 12px;
+  }
+
+  img.line {
+    margin-top: 8px;
+  }
+  .top-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    padding-bottom: 0;
+    .top1 {
+      order: 1;
+      margin-top: -70px;
+      transform: scale(0.85);
+    }
+    .top3 {
+      order: 3;
+      margin-top: -40px;
+      transform: scale(0.85);
+    }
+    .top2 {
+      order: 2;
+      margin-top: -40px;
+      transform: scale(0.85);
+    }
+  }
+}

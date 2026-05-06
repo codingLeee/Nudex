@@ -1,0 +1,156 @@
+{
+  "title": "NuDEX LITEPAPER",
+  "version": "Versão 2.0",
+  "abstract": "Resumo",
+  "abstractContent": "NuDEX é uma plataforma revolucionária de negociação descentralizada que combina a correspondência de ordens off-chain de alta velocidade com a liquidação on-chain, oferecendo uma experiência de negociação perfeita, segura e eficiente. Ao aproveitar a tecnologia Zero-Knowledge MIPS (ZKM), a NuDEX oferece privacidade e segurança incomparáveis sem comprometer a velocidade ou a funcionalidade. Como uma plataforma de autocustódia, os usuários mantêm o controle total de seus ativos o tempo todo.",
+  "ecosystemOverview": "Visão Geral do Ecossistema",
+  "ecosystemOverviewContent": "O cenário de negociação de criptomoedas é caracterizado por uma dicotomia entre exchanges centralizadas (CEXs) e exchanges descentralizadas (DEXs), cada uma apresentando desafios únicos. As CEXs, embora amigáveis ao usuário, muitas vezes comprometem a propriedade dos ativos. As DEXs, por outro lado, oferecem maior controle, mas enfrentam fragmentação de liquidez em diferentes blockchains, concentrando-se principalmente em Ethereum e Solana. Questões de transparência nas DEXs podem levar à manipulação de preços, enquanto a liquidez inadequada para pares de negociação específicos resulta em spreads mais amplos e aumento do slippage. As DEXs também apresentam uma curva de aprendizado íngreme para novos usuários, potencialmente desencorajando a adoção. Tanto as CEXs quanto as DEXs enfrentam problemas de escalabilidade e desempenho durante períodos de alta volatilidade. Além disso, os altos custos de transação, particularmente nas DEXs baseadas em Ethereum, podem tornar pequenas negociações não lucrativas e limitar a acessibilidade para traders de varejo. Esses desafios destacam a necessidade de soluções inovadoras que combinem os benefícios dos sistemas centralizados e descentralizados, mitigando suas respectivas desvantagens.",
+  "challenges": "Desafios para Traders de Cripto e Investidores Institucionais",
+  "challengesContent": "A incerteza regulatória e as preocupações com a segurança representam desafios significativos no ecossistema de exchanges de criptomoedas. O cenário regulatório em evolução cria obstáculos de conformidade tanto para exchanges quanto para traders, com jurisdições implementando abordagens diversas para a regulamentação de criptomoedas. Essa variabilidade complica as operações e as experiências dos usuários em diferentes mercados. Simultaneamente, apesar dos investimentos substanciais em medidas de segurança, tanto as exchanges centralizadas quanto as descentralizadas permanecem vulneráveis a hacks e violações. Esses riscos de segurança não apenas corroem a confiança dos usuários, mas também têm o potencial de resultar em perdas financeiras substanciais, destacando a necessidade crítica de melhorias contínuas nas práticas de cibersegurança dentro da indústria.",
+  "projectVision": "Visão do Projeto",
+  "projectVisionContent": "A NuDEX visa se tornar uma líder na adoção de negociação de ativos digitais, aproveitando tecnologias avançadas para oferecer segurança, velocidade e autocustódia incomparáveis. Ela busca complementar as exchanges centralizadas (CEXs) oferecendo recursos que priorizam a autonomia e a confiança do usuário.",
+  "features": "Recursos da NuDEX",
+  "featList": {
+    "1-title": "Custódia de Ativos:",
+    "1-content": "A NuDEX implementa um modelo de autocustódia, garantindo que os usuários mantenham o controle total de seus ativos digitais. Essa abordagem aumenta a segurança ao eliminar pontos centralizados de falha e reduzir os riscos de custódia associados às exchanges tradicionais.",
+    "2-title": "Direitos de Listagem Descentralizados:",
+    "2-content": "A NuDEX permite listagens de tokens impulsionadas pela comunidade através de um processo transparente. Os usuários podem propor novos pares de negociação ao atender a limites de liquidez predefinidos, promovendo um ecossistema de negociação diversificado e dinâmico, mantendo padrões de qualidade.",
+    "3-title": "Negociação à Vista:",
+    "3-content": "A plataforma facilita trocas diretas de ativos em várias redes blockchain. Ela incorpora mecanismos avançados de proteção contra slippage para otimizar a execução de negociações e minimizar movimentos inesperados de preços durante as transações.",
+    "4-title": "Negociação de Margem/Futuros:",
+    "4-content": "A NuDEX oferece opções de negociação alavancada para usuários que buscam retornos potenciais mais altos. Esse recurso inclui ferramentas de gerenciamento de risco e é projetado para traders com uma compreensão abrangente da dinâmica do mercado e dos riscos associados.",
+    "5-title": "Negociação em Grade e Negociação por Cópia:",
+    "5-content": "A negociação em grade automatiza transações dentro de faixas de preços definidas pelo usuário, otimizando para flutuações de mercado. A negociação por cópia permite que os usuários repliquem estratégias de traders bem-sucedidos, proporcionando abordagens de negociação diversificadas para vários níveis de experiência.",
+    "6-title": "Liquidez de Token Único:",
+    "6-content": "A NuDEX simplifica a provisão de liquidez permitindo contribuições de tokens individuais. Esse recurso reduz as barreiras à participação em pools de liquidez e potencialmente aumenta a profundidade e a eficiência geral do mercado.",
+    "7-title": "Campanhas Descentralizadas Personalizadas:",
+    "7-content": "A plataforma permite a criação de iniciativas de engajamento de usuários personalizadas. Grandes detentores de tokens ou equipes de projetos podem projetar e implementar campanhas baseadas em recompensas para estimular a atividade na plataforma e a utilidade dos tokens.",
+    "8-title": "Empréstimos:",
+    "8-content": "A funcionalidade de empréstimos sustenta a plataforma de negociação de margem da NuDEX. Os usuários podem alavancar suas participações em criptomoedas como garantia, facilitando o acesso a capital adicional para negociação ou outros propósitos.",
+    "9-title": "Staking:",
+    "9-content": "A plataforma suporta staking de múltiplos ativos, incluindo criptomoedas importantes como Ethereum, Solana, Bitcoin e BNB. Esse recurso permite que os usuários ganhem renda passiva participando da validação da rede.",
+    "10-title": "Farming de Rendimento:",
+    "10-content": "A NuDEX planeja introduzir o farming de rendimento, também conhecido como mineração de liquidez. Esse recurso incentivará os usuários a fornecer liquidez para vários protocolos DeFi oferecendo recompensas em criptomoedas, aumentando a liquidez geral do ecossistema.",
+    "11-title": "Sistema de Pontos:",
+    "11-content": "A NuDEX implementa um sistema de recompensas baseado em pontos para o engajamento dos usuários. Pontos são concedidos por atividades como provisão de liquidez e participação ativa na plataforma, incentivando o envolvimento sustentado dos usuários.",
+    "12-title": "Programa de Indicação:",
+    "12-content": "A plataforma incorpora um sistema de indicação estruturado para incentivar a aquisição de usuários. Esse programa recompensa os usuários existentes por apresentarem novos participantes ao ecossistema NuDEX, promovendo o crescimento orgânico."
+  },
+  "technicalArchitecture": "Arquitetura Técnica",
+  "technicalArchitectureContent": "A arquitetura técnica da NuDEX é projetada para atender às demandas de uma plataforma de negociação global, oferecendo um conjunto abrangente de recursos que priorizam segurança, escalabilidade e controle do usuário. A capacidade de negociação multi-chain perfeita da plataforma elimina as complexidades de bridging, permitindo a execução de negociações em um único passo em várias redes blockchain e promovendo a interoperabilidade para diversas necessidades de negociação. Construída sobre a tecnologia NIP-20 e zero-knowledge, a NuDEX oferece segurança incomparável, garantindo proteção robusta contra ataques e um ambiente de negociação seguro.\n\nComo uma plataforma não custodial, a NuDEX dá aos usuários controle total sobre seus ativos, reduzindo os riscos associados a entidades centralizadas. A plataforma suporta capacidades avançadas de negociação automática, incluindo ordens limitadas, stop-loss e preenchimentos parciais, oferecendo flexibilidade para os traders se adaptarem à dinâmica do mercado. A NuDEX aproveita a infraestrutura avançada da Goat Network para escalabilidade e segurança aprimoradas, enquanto seu L3 App-Rollup personalizado agrega liquidez de múltiplos L1s e L2s para otimizar o desempenho da negociação.\n\nO motor de negociação baseado em NIP-20, lançado pela Nuvo Tech Inc. em 2024, garante total transparência ao manter registros de negociação on-chain máximos e suportar ativos e inscrições mainstream. O design modular da NuDEX permite a operação independente de componentes como o motor de negociação, gerenciamento de usuários e serviços de carteira, facilitando atualizações e escalabilidade sem interrupções. A arquitetura de microserviços da plataforma melhora o desempenho e a confiabilidade, permitindo o desenvolvimento, implantação e escalabilidade independentes de serviços individuais. Essa abordagem reduz o tempo de inatividade, melhora a eficiência do sistema e suporta integração e implantação contínuas para atualizações rápidas e confiáveis.\n\nO sistema de correspondência de ordens com Zero-Knowledge Rollups é um pilar da arquitetura técnica da NuDEX. Essa abordagem inovadora combina a eficiência da correspondência de ordens tradicional com os benefícios de privacidade e escalabilidade das provas de zero-knowledge. Ao processar negociações off-chain e enviar apenas provas criptográficas para a cadeia principal, a NuDEX alcança alta taxa de transferência de transações enquanto mantém baixas taxas de gás. Esse sistema permite a execução e liquidação de negociações quase instantâneas, melhorando significativamente a eficiência da negociação. O uso da tecnologia zero-knowledge também garante que os detalhes das negociações permaneçam privados, mas ainda verificáveis, equilibrando transparência e privacidade do usuário. Esse sistema avançado de correspondência posiciona a NuDEX como uma plataforma de negociação de alto desempenho e custo-efetiva, capaz de lidar com grandes volumes de negociações em várias redes blockchain.",
+  "userAcquisition": "Aquisição de Usuários",
+  "userAcquisitionContent": "A NuDEX emprega uma estratégia abrangente para adquirir e reter usuários no competitivo cenário de exchanges descentralizadas. A plataforma foca em atrair detentores chave de tokens MEME populares e projetos em várias blockchains, iniciando novos pares de negociação para aumentar a liquidez. Airdrops estratégicos são utilizados para integrar novos usuários e fomentar o crescimento da comunidade.\n\nPara converter usuários, a NuDEX lança campanhas descentralizadas personalizadas, incluindo recompensas de compra líquida, incentivos de negociação e oportunidades de staking de token único. Essas iniciativas, promovidas por equipes de projetos ou pela própria NuDEX, visam engajar entusiastas de tokens e \"caçadores de airdrop\", gerando interesse na plataforma.\n\nInicialmente, a NuDEX foca em dois segmentos principais de público:\n\n1. Projetos e Usuários Relacionados ao BTC: Esse grupo, caracterizado por grandes participações, mas menos ativo em negociações, apresenta uma oportunidade devido aos cenários de uso limitados para ativos baseados em BTC.\n\n2. Usuários de Tokens MEME em Outras Cadeias: Embora tipicamente possuam menor capital, esses usuários são traders altamente ativos e participantes ávidos em eventos promocionais.\n\nA estratégia de médio a longo prazo da NuDEX gira em torno da criação de um \"efeito flywheel\" através de listagens frequentes, campanhas personalizadas, recompensas de negociação e incentivos de tokens da plataforma. Essa abordagem visa gerar crescimento composto ao atrair continuamente mais participantes e projetos.\n\nÀ medida que a NuDEX se expande para incorporar múltiplos ecossistemas de Layer 1 (L1), ela consolida usuários e liquidez de várias cadeias em uma única plataforma. Essa abordagem \"tudo-em-um\" oferece liquidez on-chain unificada, proporcionando aos usuários uma experiência cross-chain perfeita. Com o tempo, espera-se que os usuários se adaptem ao modelo de autocustódia da NuDEX, beneficiando-se de uma interface amigável enquanto mitigam os riscos centralizados.",
+  "securityMeasures": "Medidas de Segurança",
+  "securityMeasuresContent": "A NuDEX prioriza a segurança do usuário através de uma abordagem em camadas. Construída sobre a tecnologia NIP-20 e zero-knowledge, a plataforma oferece proteção incomparável contra possíveis ataques. A natureza não custodial da NuDEX garante que os usuários mantenham o controle total de seus ativos, eliminando os riscos associados ao armazenamento centralizado. Auditorias de contratos inteligentes são regularmente conduzidas por empresas terceirizadas renomadas para identificar e resolver vulnerabilidades. A NuDEX implementa protocolos avançados de criptografia para todas as transações e dados dos usuários. Um programa robusto de recompensas por bugs incentiva a comunidade a participar ativamente na manutenção da segurança da plataforma. Além disso, a NuDEX emprega sistemas de monitoramento em tempo real para detectar e prevenir atividades suspeitas, garantindo um ambiente de negociação seguro para todos os usuários.",
+  "tokenomics": "Tokenomics",
+  "tokenomicsContent": "A NuDEX prioriza a segurança do usuário através de uma abordagem em camadas. Construída sobre a tecnologia NIP-20 e zero-knowledge, a plataforma oferece proteção incomparável contra possíveis ataques. A natureza não custodial da NuDEX garante que os usuários mantenham o controle total de seus ativos, eliminando os riscos associados ao armazenamento centralizado. Auditorias de contratos inteligentes são regularmente conduzidas por empresas terceirizadas renomadas para identificar e resolver vulnerabilidades. A NuDEX implementa protocolos avançados de criptografia para todas as transações e dados dos usuários. Um programa robusto de recompensas por bugs incentiva a comunidade a participar ativamente na manutenção da segurança da plataforma. Além disso, a NuDEX emprega sistemas de monitoramento em tempo real para detectar e prevenir atividades suspeitas, garantindo um ambiente de negociação seguro para todos os usuários.",
+  "investmentRoundsOverview": "Visão Geral das Rodadas de Investimento",
+  "rounds": [
+    {
+      "title": "Rodada Seed",
+      "content": "Alocação de 12%, $1.50M arrecadados com avaliação de $12.50M. Preço do token: $0.01"
+    },
+    {
+      "title": "Rodada Pre-A",
+      "content": "Alocação de 7%, $1.20M arrecadados com avaliação de $17.14M. Preço do token: $0.02"
+    },
+    {
+      "title": "Rodada Privada A",
+      "content": "Alocação de 8%, $2.40M arrecadados com avaliação de $30.00M. Preço do token: $0.03"
+    },
+    {
+      "title": "IEO",
+      "content": "Alocação de 0.5%, $0.2M arrecadados com avaliação de $40.00M. Preço do token: $0.04"
+    }
+  ],
+  "tokenDistribution": "Distribuição de Tokens",
+  "breakdown": [
+    { "title": "Desenvolvimento do Ecossistema", "content": "30%" },
+    { "title": "Equipe e Contribuidores Iniciais", "content": "15%" },
+    { "title": "Tesouraria", "content": "10.5%" },
+    { "title": "Rodadas de Investimento", "content": "27.5%" },
+    { "title": "Outras Alocações", "content": "27%" }
+  ],
+  "unlockSchedule": "Cronograma de Desbloqueio e Vesting",
+  "table": {
+    "category": "Categoria",
+    "tge": "TGE",
+    "cliff": "Cliff",
+    "unlockDuration": "Duração do Desbloqueio",
+    "unlockCycle": "Ciclo de Desbloqueio",
+    "seed": "Seed",
+    "preA": "Pre-A",
+    "privateA": "Privada A",
+    "ieo": "IEO",
+    "months": "Meses",
+    "monthly": "Mensal",
+    "note": "Nosso cronograma de vesting é projetado para alinhar interesses de longo prazo e manter a estabilidade de preços. Os investidores iniciais têm períodos de lock-up mais longos, garantindo compromisso sustentado com o sucesso do projeto."
+  },
+  "tokenUtility": "Utilidade e Benefícios do Token",
+  "tokenUtilityContent": "Nosso token oferece múltiplas utilidades, aumentando o engajamento dos usuários e proporcionando benefícios tangíveis aos membros da nossa comunidade.",
+  "tokenUtilityList": [
+    {
+      "title": "Governança DAO",
+      "content": "Participe dos processos de tomada de decisão chave para o futuro do projeto."
+    },
+    {
+      "title": "Recompensas Mensais",
+      "content": "Ganhe recompensas regulares através do nosso mecanismo de compartilhamento DAO."
+    },
+    {
+      "title": "Descontos em Taxas",
+      "content": "Desfrute de taxas de transação reduzidas ao manter e negociar tokens."
+    }
+  ],
+  "liquidity": "Liquidez e Market Making",
+  "liquidityContent": "Estamos comprometidos em manter uma liquidez robusta desde o primeiro dia. Nossa estratégia inclui um pool de liquidez inicial significativo e programas contínuos para garantir experiências de negociação suaves.",
+  "liquidityList": [
+    {
+      "data": "72.5M",
+      "title": "Liquidez TGE",
+      "content": "Tokens estão disponíveis durante eventos de geração de tokens."
+    },
+    {
+      "data": "7.25%",
+      "title": "Oferta Inicial",
+      "content": "Percentual da oferta total para liquidez inicial."
+    },
+    {
+      "data": "5%",
+      "title": "Programas de Liquidez",
+      "content": "Alocação para suporte contínuo de liquidez."
+    }
+  ],
+  "strategicAllocations": "Alocações Estratégicas",
+  "strategicList": [
+    {
+      "title": "Equipe e Contribuidores Iniciais",
+      "content": "Alocação de 15% garante compromisso de longo prazo dos membros da equipe principal e apoiadores iniciais."
+    },
+    {
+      "title": "Incentivos para Futuros Funcionários",
+      "content": "3% reservados para atrair e reter talentos de topo à medida que crescemos."
+    },
+    {
+      "title": "Parceiros e Consultores Chave",
+      "content": "3% allocated to strategic partnerships and expert advisorscrucial for project success."
+    },
+    {
+      "title": "Airdrops",
+      "content": "6% dedicated to community-building initiatives and useracquisition through targeted airdrops."
+    }
+  ],
+  "section3": [
+    {
+      "title": "Governance",
+      "content": "NuDEX's governance structure is built on a Decentralized Autonomous Organization (DAO) model, ensuring community-driven decision-making and transparency. The DAO is overseen by a council elected through a rigorous governance process, empowering them to act independently for the benefit of the organization. This council proposes and implements decisions, subject to community approval, fostering a balance between efficient management and democratic participation.\n\nThe DAO's key functions encompass critical areas such as bug bounty programs, which enhance platform security by incentivizing the identification and resolution of vulnerabilities. Additionally, the governance model includes a robust voting system, allowing token holders to have a direct say in the platform's direction and major decisions. The proposal mechanism enables the community to suggest and deliberate on improvements and changes to the NuDEX ecosystem.\n\nThe NuDEX token's value is intrinsically linked to the platform's success, deriving support from two primary sources: platform fees generated through user activity and overall NuDEX platform revenue. This economic model aligns the interests of token holders with the platform's growth and sustainability"
+    },
+    {
+      "title": "Conclusion",
+      "content": "NuDEX stands at the forefront of decentralized exchange innovation, poised to revolutionize the crypto trading landscape. By seamlessly integrating multi-chain fluidity, unparalleled security, and user autonomy, NuDEX addresses critical challenges in the current DeFi ecosystem. Our commitment to offer advanced trading capabilities, and community-driven governance sets a new standard for decentralized platforms. As we progress through our roadmap, NuDEX is not just building an exchange; we're crafting the future of digital asset trading. With a clear vision of empowering traders and fostering a truly decentralized financial ecosystem, NuDEX is set to make a lasting impact, bridging the gap between traditional finance and the boundless potential of blockchain technology."
+    },{
+      "title": "Call to Action",
+      "content": "The seamless multi-chain trading, and enjoy the benefits of zero gas fees. For developers and project teams, leverage our decentralized listing rights to bring your tokens to a wider audience. Traders, take advantage of our advanced auto-trading capabilities to optimize your strategies. Engage with our vibrant community on social media platforms and participate in governance discussions to influence the direction of NuDEX. Whether you're a seasoned crypto enthusiast or new to DeFi, NuDEX offers opportunities for everyone. Visit our website, join our telegram group, and follow us on Twitter to stay updated on launches, features, and community events. Together, let's redefine the boundaries of decentralized trading."
+    }
+  ]
+}

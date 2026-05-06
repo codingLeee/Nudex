@@ -1,0 +1,161 @@
+#trading-competition-MyRewards.trading-odyssey {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  padding: 40px 0;
+  > main {
+    margin-top: 60px;
+    display: flex;
+    gap: 24px;
+  }
+  h1 {
+    color: #fff;
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+  h2 {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+  .subtitle {
+    max-width: 1140px;
+    text-align: center;
+  }
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+    z-index: 1;
+  }
+  .title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    z-index: 1;
+  }
+  > main {
+    width: 1150px;
+    // min-height: 370px;
+
+    .rewards-box {
+      display: flex;
+      align-items: center;
+      border-radius: 8px;
+      .rewards-content {
+        flex: 1;
+        h2 {
+          font-size: 16px;
+          margin: 0 0 0.5rem;
+        }
+
+        p {
+          color: rgba(255, 255, 255, 0.6);
+          font-size: 14px;
+          margin: 0;
+        }
+      }
+
+      .volume {
+        display: flex;
+        gap: 2px;
+        align-items: center;
+        .tooltip {
+          width: 24px;
+          height: 24px;
+        }
+        .trading-volume {
+          font-size: 24px;
+          font-weight: 700;
+          color: #b613e7;
+        }
+      }
+    }
+    .no-rewards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      padding: 80px 0;
+      color: rgba(255, 255, 255, 0.4);
+      img {
+        width: 40px;
+      }
+    }
+  }
+}
+#trading-competition-MyRewards.trading-odyssey.trading-odyssey-mobile {
+  padding: 0 20px;
+  h1 {
+    margin-top: 60px;
+    font-size: 24px;
+  }
+  .subtitle {
+    font-size: 12px;
+    max-width: 80%;
+    text-align: center;
+  }
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+    z-index: 1;
+  }
+  .title {
+    margin-bottom: 1rem;
+  }
+  > main {
+    width: 100%;
+    margin-top: 20px;
+    // min-height: 370px;
+    .rewards-box {
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      border-radius: 8px;
+      .rewards-content {
+        flex: 1;
+        h2 {
+          font-size: 16px;
+          margin: 0 0 0.5rem;
+        }
+
+        p {
+          color: rgba(255, 255, 255, 0.6);
+          font-size: 14px;
+          margin: 0;
+        }
+      }
+
+      .volume {
+        display: flex;
+        gap: 2px;
+        align-items: center;
+        .tooltip {
+          width: 24px;
+          height: 24px;
+        }
+        .trading-volume {
+          font-size: 24px;
+          font-weight: 700;
+          color: #b613e7;
+          margin-top: 12px;
+        }
+      }
+    }
+    .no-rewards {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      padding: 80px 0;
+      color: rgba(255, 255, 255, 0.4);
+      img {
+        width: 40px;
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Testnet Token Faucet",
+  "description": "Claim testnet tokens here to start trading in our DEX test environment. These tokens are essential for exploring the platform, testing features, and providing feedback without using real assets.",
+  "guide": "Faucet Guide",
+  "claimTip": "All test tokens can be claimed once every 24 hours.",
+  "activityClaimTip": "Each test token can only be claimed once during this period: ",
+  "token": "Token",
+  "canClaim": "Can be claimed",
+  "claimed": "Claimed",
+  "action": "Action",
+  "state": "State",
+  "oneClickClaim": "One-Click Claim",
+  "claimInProgress": "Claim in progress",
+  "continueClaim": "Continue to claim",
+  "tips": {
+    "loading": "Depositing to your NuDEX trading account, please wait for a few minutes or go to the deposit page to check your wallet balance.",
+    "success": "The test tokens have been successfully deposited into your NuDEX trading account. There may be a slight delay, please wait for about a minute before trading or checking your wallet balance on the deposit page.",
+    "failed": "Some of your test tokens have not been successfully claimed. Please claim again."
+  },
+  "status": {
+    "notClaimed": "Not Claimed",
+    "confirming": "Confirming",
+    "success": "Success",
+    "failed": "Failed"
+  },
+  "claim": "Claim",
+  "claimSuccess": "Claim Success",
+  "addToWallet": "Add to Wallet",
+  "step1": {
+    "title": "Claim Gas Fee",
+    "description": "We use Test Metis as gas fee for testing purpose, claim Metis to cover gas fees when depositing test assets into your NuDEX wallet for trading.",
+    "tip": "You must own METIS to claim other test tokens.",
+    "guide": "Claim test METIS to cover gas fees when making a deposit."
+  },
+  "step2": {
+    "title": "Claim USDT",
+    "description": "Claim test USDT to cover trading fees or to purchase available test tokens on NuDEX.",
+    "guide": "Claim test USDT to cover trading fees or to purchase available test tokens on NuDEX test environment without using real assets."
+  },
+  "step3": {
+    "title": "Claim Test Tokens",
+    "description": "Claim test tokens try out the trading features on NuDEX, including buying and selling.",
+    "guide": "Claim test tokens try out the trading features on NuDEX, including buying and selling."
+  },
+  "step4": {
+    "title": "Deposit",
+    "description": "After claiming and adding test tokens to your wallet, deposit the desired amount into your NuDEX wallet address and enjoy the secure and seamless trading.\nThis step mimics the experience of a centralized exchange, giving you full control of your assets in our testnet trading environment.",
+    "guide": "After claiming and adding test tokens to your wallet, deposit the desired amount into your NuDEX wallet address. Enable the amount you'd like to use for trading. "
+  }
+}

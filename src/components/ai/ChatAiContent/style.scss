@@ -1,0 +1,56 @@
+/* 
+ 自定义markdown样式
+*/
+.markdown-container {
+  line-height: 1.6;
+  color: #fff;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.markdown-container h1 {
+  font-size: 20px;
+  padding-bottom: 0.3em;
+  margin-top: 1em;
+  margin-bottom: 0.8em;
+}
+
+.markdown-container h2 {
+  font-size: 16px;
+  padding-bottom: 0.3em;
+  margin-top: 1em;
+  margin-bottom: 0.8em;
+}
+
+.markdown-container p {
+  margin: 1em 0;
+}
+
+.markdown-container ul,
+.markdown-container ol {
+  margin: 1em 0;
+}
+
+.markdown-container li {
+  margin-bottom: 0.5em;
+}
+
+/* 代码块 */
+.markdown-container pre {
+  background-color: rgba(175, 184, 193, 0.2);
+}
+
+/* 链接 */
+.markdown-container a {
+  color: #b613e7;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.markdown-container a:hover {
+  text-decoration: underline;
+}
+
+.markdown-container hr {
+  display: none;
+}

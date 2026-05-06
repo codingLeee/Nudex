@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "NuDEX AI'ya hoş geldiniz",
+  "welcomeContent": "Atıflarla soruları yanıtlamak için birden fazla kaynak ve araç kullanın",
+  "taskTitle": "Görev otomasyonu",
+  "taskContent": "Zamanlama ve hatırlatıcılar gibi görevleri otomatikleştirir.",
+  "multiTitle": "Çoklu Dil Desteği",
+  "multiContent": "Çeşitli dillerde akıcı bir şekilde iletişim kurar.",
+  "imageGenerationTitle": "Görüntü Oluşturma",
+  "imageGenerationContent": "Kullanıcı istemlerine göre özel görüntüler oluşturur.",
+  "codeTitle": "Kod parçacıkları",
+  "codeContent": "İsteğe bağlı olarak hızlı, işlevsel kod örnekleri sağlayın.",
+  "regenerate": "Yeniden Oluştur",
+  "askme": "Bana herhangi bir soru sorun...",
+  "send": "Gönder",
+  "aşıldı": "Günlük kullanım kotası aşıldı",
+  "limit": "Günlük ücretsiz kullanım sürelerinizin sınırı",
+  "deepThinking": "Derin Düşünme...",
+  "deepSeconds": "{{time}} saniye boyunca Derin Düşünce",
+  "power": "Veriler tarafından desteklenmektedir",
+  "question1": "Hangi coinler en yüksek fiyat artışına sahip?",
+  "question2": "Hangi coinler en değişken (volatil) olanlar?",
+  "question3": "Hangi coinler en aktif olanlar?"
+}

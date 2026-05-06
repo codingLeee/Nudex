@@ -1,0 +1,39 @@
+.x-bar-chart-ctr {
+  padding-bottom: 8px;
+  background: var(--trade-module-bg);
+
+  .bar-chart-title {
+    padding: 24px 16px;
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--trade-font-light);
+  }
+
+  .bar-tips-ctr {
+    background: var(--trade-body-bg);
+    padding: 12px 16px;
+    min-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+
+    .bar-tips-item {
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #fed702;
+
+      &.line-color {
+        color: #ff007a;
+      }
+
+      &.line-date {
+        color: var(--trade-font-grey);
+      }
+
+      .bar-tips-value {
+        font-weight: 500;
+      }
+    }
+  }
+}

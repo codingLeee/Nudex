@@ -1,0 +1,57 @@
+{
+  "invite-friends": "Arkadaşlarını davet et ve yatırımları tamamlayarak cömert ödüller kazan!",
+  "invite-and-earn": "Davet Et ve Kazan (Arkadaş Başına $1)",
+  "limited-time-only": "Sınırlı Süre - Kaçırma!",
+  "hurry-the-clock-is-ticking": "Acele et, zaman daralıyor! 7 Mart'tan önce arkadaşlarını davet et!",
+  "days": "Gün",
+  "hours": "Saat",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "login": "Giriş Yap",
+  "about-the-event": "ETKİNLİK HAKKINDA",
+  "feb": "Şub",
+  "mar": "Mar ",
+  "invitation": "Davet Dönemi",
+  "rewards-settlement": "Ödül Tahsilat Dönemi",
+  "how-to-participate": "Nasıl Katılırım?",
+  "invite-friends-through": "Özel referans bağlantın veya kodun ile arkadaşlarını davet et",
+  "your-friend-completes": "Arkadaşın 7-18 Mart arasında işlem tamamlamalı",
+  "each-user-who-completes": "Her işlem tamamlayan kullanıcı 1 USDT kazanır (günlük limit 20 USDT)",
+  "tracking-progress": "İlerleme Takibi",
+  "users-invited": "Davet Edilenler",
+  "valid-users-invited": "Geçerli Davetler",
+  "what-must-my-referrals-do-on-nudex-testnet": "Yönlendirdiğim kişilerin NuDEX Test Ağında ne yapması gerekiyor?",
+  "they-must-connect-their-wallet": "Cüzdanlarını bağlamaları ve Telegram ve X hesaplarını ilişkilendirmeleri gerekiyor.",
+
+  "what-must-my-referrals-do-on-nudex-mainnet": "Yönlendirdiğim kişilerin NuDEX Ana Ağında ne yapması gerekiyor?",
+  "they-must-complete-at-least-one-trade": "Ana Ağ Kapalı Beta süreci sırasında en az bir işlem gerçekleştirmeleri gerekiyor.",
+
+  "when-will-i-receive-my-reward": "1 USDT ödülümü ne zaman alacağım?",
+  "rewards-will-be-distributed-after": "Ödüller, NuDEX Genel Ana Ağ lansmanından sonra dağıtılacaktır.",
+
+  "is-there-a-withdrawal-limit": "Ödüllerim için bir çekim limiti var mı?",
+  "yes-you-can-withdraw-a-maximum": "Evet, maksimum 300 USDT çekebilirsiniz.",
+
+  "how-do-i-invite-friends": "Arkadaşlarımı nasıl davet edebilirim?",
+  "share-your-unique-referral-link": "Benzersiz yönlendirme bağlantınızı onlarla paylaşın.",
+
+  "where-can-i-track-my-referrals": "Yönlendirmelerimi ve ödüllerimi nerede takip edebilirim?",
+  "you-can-check-your-progress": "Kampanya kontrol panelinden ilerlemenizi kontrol edebilirsiniz.",
+
+  "can-my-referrals-sign-up-after": "Yönlendirdiğim kişiler kampanya sona erdikten sonra kaydolabilir mi?",
+  "no-they-must-register": "Hayır, kampanya son tarihinden önce kaydolmaları ve görevleri tamamlamaları gerekiyor.",
+
+  "what-happens-if-my-referrals-dont-complete": "Yönlendirdiğim kişiler tüm görevleri tamamlamazsa ne olur?",
+  "you-wont-receive-the-referral-reward": "Tüm gereksinimleri karşılamazlarsa, yönlendirme ödülünü alamazsınız.",
+  "trading": "Ticaret",
+  "rankings": "Sıralama",
+  "ranking": "Sıralama",
+  "address": "ADRES",
+  "number-of-invites": "Davet sayısı",
+  "loading": "Yükleme ...",
+  "no-data-available": "Veri yok",
+  "previous": "Öncesi",
+  "next": "Sonraki",
+  "page-of": "Sayfa <1>{{page}}</1> / <2>{{totalPages}}</2>",
+  "at-the-end-of-the": "Etkinliğin sonunda, yüksek katkı kullanıcıları ek ödüller alacaklar."
+}

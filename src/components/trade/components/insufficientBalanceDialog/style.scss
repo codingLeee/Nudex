@@ -1,0 +1,32 @@
+.dialog-insufficient-confirm {
+  .x-dialog-content {
+    width: 480px;
+  }
+  .content {
+    margin: 20px 0 30px 0;
+    font-size: 14px;
+    > div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      background: #262626;
+      border-radius: 8px;
+      padding: 0 20px;
+      font-size: 16px;
+      font-weight: 500;
+      &:hover {
+        background-color: #404040;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .dialog-insufficient-confirm {
+    .x-dialog-content {
+      width: auto;
+    }
+  }
+}

@@ -1,0 +1,289 @@
+#trading-competition-Prizes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .h1 {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .h2 {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  img.line {
+    margin: 16px auto 0;
+    height: 18px;
+  }
+
+  .big-box {
+    overflow: hidden;
+    margin-top: 40px;
+    width: 1200px;
+    height: 1546px;
+    padding: 0 40px;
+    background-size: 1440px 1573px;
+    background-position: top center;
+    background-image: url('/img/trading-competition/big-box.svg');
+    .top-box {
+      margin-top: 80px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      .left-box,
+      .right-box {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        width: 548px;
+        height: 222px;
+        padding-bottom: 32px;
+        .t1 {
+          font-size: 36px;
+          font-weight: 700;
+        }
+        .t2 {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          font-size: 14px;
+          font-weight: 500;
+        }
+      }
+      .left-box {
+        background-image: url('/img/trading-competition/prize-pool-top-left.svg');
+      }
+      .right-box {
+        background-image: url('/img/trading-competition/prize-pool-top-right.svg');
+      }
+    }
+    .progressbar {
+      position: relative;
+      margin-top: 117px;
+      height: 12px;
+      width: 100%;
+      border-radius: 100px;
+      background: #404040;
+      .bar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        border-radius: 100px;
+        background: linear-gradient(90deg, #b613e7 0%, #f0f 100%);
+      }
+
+      .prizes {
+        width: 100%;
+        position: absolute;
+        top: -58px;
+        left: 0;
+        display: flex;
+        justify-content: space-between;
+        .prize {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 21.25px;
+          font-size: 20px;
+          font-weight: 500;
+          .l1 {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            img {
+              width: 14px;
+              height: 14px;
+            }
+          }
+          .l2 {
+            cursor: pointer;
+            img {
+              width: 37px;
+              height: 37.5px;
+            }
+          }
+          &:first-child {
+            align-items: flex-start;
+          }
+          &:last-child {
+            align-items: flex-end;
+          }
+        }
+      }
+      .on-going {
+        cursor: pointer;
+        position: absolute;
+        top: -24px;
+        left: 0;
+      }
+    }
+
+    .pool {
+      .pool-top {
+        margin-top: 40px;
+        width: 100%;
+        height: 44px;
+        border-radius: 8px;
+        border: 1px solid #ffd04b;
+        background: linear-gradient(90deg, #002734 0%, #400040 100%);
+
+        color: #ffd04b;
+        font-size: 16px;
+        font-weight: 500;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .pool-box {
+        margin-top: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        .pool-item {
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          align-items: center;
+          width: 346px;
+          height: 280px;
+          p {
+            color: #ffd04b;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+          }
+          .place {
+            display: flex;
+            margin-bottom: 32px;
+            align-items: center;
+            gap: 4px;
+            span {
+              font-size: 14px;
+              font-weight: 500;
+            }
+            img {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+#trading-competition-Prizes.mobile {
+  .h1 {
+    font-size: 24px;
+  }
+  .h2 {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+  img.line {
+    margin-top: 8px;
+    height: 14px;
+  }
+
+  .big-box {
+    margin-top: 24px;
+    background: none;
+    width: 343px;
+    height: 1253px;
+    padding: 16px;
+
+    background-size: 343px 1253px;
+    background-image: url('/img/trading-competition/big-box-mobile.svg');
+    .top-box {
+      flex-direction: column;
+      margin-top: 10px;
+      .left-box {
+        width: 100%;
+        padding-bottom: 16px;
+        height: 125px;
+        background-image: url('/img/galactic-competition/top-card.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+      .right-box {
+        width: 100%;
+        height: 125px;
+        background-image: url('/img/galactic-competition/bottom-card.svg');
+        background-size: contain;
+        padding-bottom: 16px;
+        background-repeat: no-repeat;
+      }
+      .t1 {
+        font-size: 20px;
+      }
+      .t2 {
+        font-size: 12px;
+      }
+    }
+    .progressbar {
+      margin-top: 57px;
+
+      .prizes {
+        top: -40px;
+        .prize {
+          font-size: 12px;
+          gap: 12px;
+        }
+      }
+      .on-going {
+        width: 50px;
+        height: 50px;
+        left: -2px !important;
+        top: -20px;
+      }
+    }
+    .pool {
+      .pool-top {
+        margin-top: 24px;
+        height: auto;
+        padding: 8px 16px;
+        font-size: 12px;
+      }
+      .pool-box {
+        margin-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        .pool-item {
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          align-items: center;
+          width: 148px;
+          height: 181px;
+          p {
+            color: #ffd04b;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 4px;
+          }
+          .place {
+            display: flex;
+            margin-bottom: 12px;
+            align-items: center;
+            gap: 4px;
+            span {
+              font-size: 12px;
+              font-weight: 500;
+            }
+            img {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+  }
+}

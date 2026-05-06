@@ -1,0 +1,11 @@
+const UPPERCASE_LIST = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+const LOWERCASE_LIST = 'abcdefghijklmnopqrstuvwxyz'
+const ALL_LETTERS_LIST = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+const NUMBER_LIST = '0123456789'
+
+export const commonEnum = {
+  UPPERCASE_LIST,
+  LOWERCASE_LIST,
+  ALL_LETTERS_LIST,
+  NUMBER_LIST,
+}

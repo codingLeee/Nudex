@@ -1,0 +1,54 @@
+.d-x-nav-bar {
+  padding: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.depositSelect {
+  .c-select,
+  .click-button {
+    height: 48px !important;
+
+    border: none;
+    border-radius: 8px;
+    margin-right: 0;
+  }
+
+  .c-select .click-button .txt-content .txt-value {
+    text-align: left;
+  }
+
+  .c-select .select-options {
+    top: 53px;
+    border-radius: 8px;
+  }
+}
+
+.loadingImg {
+  animation: xLoading 600ms linear infinite;
+}
+
+@keyframes xLoading {
+  from {
+    transform: rotate3d(0, 0, 1, 0);
+  }
+  to {
+    transform: rotate3d(0, 0, 1, 360deg);
+  }
+}
+
+@media (max-width: 960px) {
+  .depositSelect {
+    .c-select {
+      border: 1px solid #404040;
+    }
+
+    .c-select .click-button .txt-content .txt-value {
+      text-align: left;
+    }
+
+    .c-select .select-options {
+      top: 53px;
+      border-radius: 8px;
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "slogan": "解鎖GOAT One Piece的無限可能",
+  "slogan2": "加入並分享無限的Goat積分！",
+  "section1": {
+    "title": "GOAT One Piece - BTC L2未來的門戶",
+    "text1": "探索去中心化的宇宙，通過參與多樣的冒險任務賺取無限獎勵。",
+    "text2": "超越時間和空間，這個項目邀請您探索充滿機遇的宇宙。這不僅僅是關於創新——而是關於構建一個具有長期價值和積極參與的生態系統。",
+    "text3": "今天就加入任務，與史上最偉大的項目連接！",
+    "button": "開始探索",
+    "list": [
+      {
+        "title": "發展生態系統",
+        "text": "參與去中心化應用（DApps）和任務，為生態系統發展做出貢獻。"
+      },
+      {
+        "title": "賺取獎勵",
+        "text": "收集BTC、GOAT積分和GEC以獲得參與獎勵。"
+      },
+      {
+        "title": "解鎖福利",
+        "text": "鑄造GOAT膠囊NFT或鎖定資產以獲取獨家特權。"
+      }
+    ]
+  },
+  "section2": {
+    "title": "通過NuDEX探索GOAT的無限",
+    "list": [
+      {
+        "title": "交易賺取",
+        "text": "使用創新工具體驗無縫交易，並在每一步中解鎖獎勵。"
+      },
+      {
+        "title": "搶占您的NuStars份額！",
+        "text": "立即參與，分享1,000,000 NuStars，加速您的獨家福利之旅！"
+      }
+    ]
+  },
+  "section3": {
+    "title": "規則條款",
+    "table": {
+      "header": ["忠誠度等級", "放大", "NuStar"],
+      "levels": [
+        "星塵",
+        "流星",
+        "星雲",
+        "超新星",
+        "銀河探險者",
+        "宇宙航行者",
+        "太陽先鋒",
+        "恆星探路者",
+        "星際導航員",
+        "宇宙傳奇"
+      ]
+    },
+    "list": [
+      {
+        "title": "NuStar賺取規則",
+        "description": "賺取的NuStars數量基於您的忠誠度等級。忠誠度等級越高，您可以賺取的NuStars就越多。"
+      },
+      {
+        "title": "NuStar賺取限制",
+        "description": "在活動期間，您可以賺取的NuStars沒有上限。交易越多，賺取越多。"
+      },
+      {
+        "title": "共享交易對",
+        "description": "您可以通過在GOAT One Piece和NuStar的共享交易對上進行交易來賺取NuStars。"
+      },
+      {
+        "title": "最終解釋權",
+        "description": "NuDEX保留對活動的最終解釋權。"
+      }
+    ]
+  }
+}

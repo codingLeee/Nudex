@@ -1,0 +1,122 @@
+.x-dropdown {
+  display: inline-block;
+  position: relative;
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+
+  &.is-open {
+    .x-dropdown-icon {
+      transform: rotate(180deg);
+    }
+
+    .x-dropdown-list-ctr {
+      display: block;
+    }
+  }
+
+  &.is-disable {
+    cursor: not-allowed;
+    .current-txt {
+      color: var(--trade-font-grey);
+    }
+  }
+}
+
+.x-dropdown-show-line {
+  display: flex;
+  align-items: center;
+}
+
+.current-txt {
+  color: var(--trade-font-light);
+}
+
+.x-dropdown-icon {
+  margin-left: 4px;
+  fill: var(--trade-font-grey);
+  width: 10px;
+  height: 10px;
+  transition: transform 200ms linear;
+}
+
+.x-dropdown-list-ctr {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  right: -12px;
+  padding-top: 10px;
+
+  &.align-right {
+    right: 0;
+  }
+
+  &.align-left {
+    left: 0;
+  }
+
+  &.align-top {
+    bottom: 30px;
+    padding-top: 0;
+    padding-bottom: 10px;
+    .x-dropdown-list-inner-ctr {
+      transform-origin: bottom center;
+    }
+    .x-dropdown-list-inner-ctr::before {
+      top: 95%;
+    }
+  }
+}
+
+.x-dropdown-list-inner-ctr {
+  position: relative;
+  padding: 8px 0;
+  border-radius: 4px;
+  background: var(--trade-btn-bg);
+  box-shadow: 2px 4px 10px var(--trade-body-bg);
+  transform: scaleY(0);
+  animation: showDropdown 180ms 20ms forwards;
+  transform-origin: top center;
+
+  &.tri::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -4px;
+    right: 12px;
+    width: 12px;
+    height: 12px;
+    background: var(--trade-btn-bg);
+    transform: rotate(45deg);
+    border-radius: 2px;
+  }
+}
+
+.x-dropdown-item {
+  padding: 6px 12px;
+  white-space: nowrap;
+  color: var(--trade-font-grey);
+
+  &.current {
+    color: var(--trade-color-operate);
+  }
+
+  &:hover {
+    background: var(--trade-module-bg);
+  }
+
+  &:not(.current):hover {
+    color: var(--trade-font-light);
+  }
+}
+
+@keyframes showDropdown {
+  from {
+    transform: scaleY(0);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}

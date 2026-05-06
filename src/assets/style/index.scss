@@ -1,0 +1,147 @@
+@use './global/theme';
+@use './global/bootstrap';
+@use './global/com';
+@use './global/btn';
+@use './global/tradeAndDashboard';
+@use './global/animation';
+
+//谷歌人机校验
+.grecaptcha-badge {
+  display: none !important;
+}
+
+.particle-wallet-entry-container {
+  display: none;
+}
+
+// coinbase wallet
+.-cbwsdk-connect-item:nth-of-type(2) {
+  display: none !important;
+}
+
+// tailwindcss
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: var(--trade-body-bg);
+    --foreground: 0 0% 100%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 51 99% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+  }
+}
+
+.deposit-nav {
+  border-bottom: none;
+  padding: 0;
+}
+.d-x-nav-bar .x-nav-item.x-nav-item-active {
+  border-bottom: 2px solid #fff;
+}
+
+.MuiTooltip-popper .MuiTooltip-tooltip {
+  background: #1f1f1f;
+  max-width: 250px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  box-shadow:
+    0px 17px 21.3px 0px rgba(0, 0, 0, 0.35),
+    0px 7px 8.9px 0px rgba(0, 0, 0, 0.4);
+}
+
+.dialog-transfer {
+  z-index: 999;
+  .information-box {
+    .title {
+      color: rgba(255, 255, 255, 0.6);
+      font-weight: 400;
+      font-size: 14px;
+      margin: 12px 0;
+    }
+    .content {
+      width: 100%;
+      display: flex;
+      height: 48px;
+      font-size: 14px;
+      padding: 12px 0;
+      align-items: center;
+      .address-input {
+        width: 100%;
+        height: 48px;
+        padding: 12px;
+        margin: 12px 0;
+        border-radius: 8px;
+        border: 1px solid #1f1f1f;
+        background: #0d0d0d;
+        &:focus {
+          outline: none;
+        }
+        svg {
+          display: none;
+        }
+      }
+      input[type='number']::-webkit-inner-spin-button,
+      input[type='number']::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+    }
+  }
+}
+//  tg 登陆按钮
+#telegram-button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  filter: opacity(0);
+}
+
+// wallect connect
+wcm-modal {
+  position: relative;
+  z-index: 1400;
+}

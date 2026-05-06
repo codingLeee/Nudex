@@ -1,0 +1,66 @@
+#galactic-competition-Rules {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  padding: 60px 0;
+  > main {
+    margin-top: 60px;
+    display: flex;
+    gap: 24px;
+  }
+  h1 {
+    margin-top: 80px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+  h2 {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 32px;
+  }
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+  .title {
+    text-align: center;
+    font-size: 2rem;
+  }
+  .rules-content {
+    width: 1200px;
+    margin-top: 60px;
+    .rule {
+      ul {
+        li {
+          line-height: 26px;
+        }
+      }
+    }
+  }
+}
+#galactic-competition-Rules.rules-section-mobile {
+  padding: 30px 20px;
+  h1.title {
+    font-size: 24px;
+    margin-top: 0px;
+  }
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .rules-content {
+    width: 100%;
+    margin-top: 24px;
+    .rule {
+      ul {
+        font-size: 12px;
+        li {
+          line-height: normal;
+        }
+      }
+    }
+  }
+}

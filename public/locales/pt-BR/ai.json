@@ -1,0 +1,23 @@
+{
+  "welcomeTitle": "Bem-vindo ao NuDEX AI",
+  "welcomeContent": "Utilize várias fontes e ferramentas para responder a perguntas com citações",
+  "taskTitle": "Automação de tarefas",
+  "taskContent": "Automatiza tarefas como agendamento e lembretes.",
+  "multiTitle": "Suporte a vários idiomas",
+  "multiContent": "Comunica fluentemente em várias línguas.",
+  "imageGenerationTitle": "Geração de imagem",
+  "imageGenerationContent": "Cria imagens personalizadas com base nos pedidos do utilizador.",
+  "codeTitle": "Excertos de código",
+  "codeContent": "Forneça exemplos de código rápidos e funcionais a pedido.",
+  "regenerar": "Regenerar",
+  "askme": "Faz-me qualquer pergunta...",
+  "enviar": "Enviar",
+  "exceeded": "Cota de uso diário excedida",
+  "limit": "O seu limite de tempo de utilização gratuita por dia",
+  "deepThinking": "Pensamento Profundo...",
+  "deepSeconds": "Pensamento profundo durante {{time}} segundos",
+  "power": "Dados fornecidos pela",
+  "question1": "Quais moedas têm os maiores ganhos de preço?",
+  "question2": "Quais moedas são as mais voláteis?",
+  "question3": "Quais moedas são as mais ativas?"
+}

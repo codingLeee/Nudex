@@ -1,0 +1,267 @@
+#trading-competition-EarlyParticipants {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .h1 {
+    margin-top: 100px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  .h2 {
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+
+  .rect-box {
+    position: relative;
+    margin-top: 80px;
+    width: 1200px;
+    height: 548px;
+    background-image: url('/img/trading-competition/rect.svg');
+    > header {
+      position: absolute;
+      top: -39.5px;
+      left: 240px;
+      background-image: url('/img/trading-competition/diamond.svg');
+      width: 720px;
+      height: 80px;
+      color: #ffce4b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .tip {
+        margin-left: 8px;
+        margin-right: 16px;
+      }
+
+      .time-box {
+        display: flex;
+        align-items: center;
+        div {
+          display: flex;
+          width: 60px;
+          height: 48px;
+          padding: 8px;
+          justify-content: center;
+          align-items: center;
+          border-radius: 4px;
+          background: #ffce4b;
+          color: #141414;
+          font-size: 24px;
+          font-weight: 700;
+        }
+        span {
+          margin: 16px;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+    }
+    > main {
+      padding: 102px 0 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      > .left,
+      > .right {
+        width: 532px;
+        height: 366px;
+
+        > main {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          width: 100%;
+          height: 100%;
+          border-radius: 4px;
+          color: #0f0f0f;
+          font-size: 14px;
+          font-weight: 500;
+          img {
+            margin-top: 60px;
+            width: 80px;
+            height: 80px;
+          }
+          .t1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 20px;
+          }
+          .t2 {
+            text-align: center;
+            width: 344px;
+            margin-top: 22px;
+            font-size: 16px;
+            font-weight: 500;
+          }
+        }
+      }
+      > .left {
+        background-image: url('/img/trading-competition/left-flag.svg');
+      }
+      > .right {
+        background-image: url('/img/trading-competition/right-flag.svg');
+      }
+    }
+  }
+
+  .rect-box.end {
+    background-image: url('/img/trading-competition/rect-end.svg');
+
+    > header {
+      background-image: url('/img/trading-competition/diamond-end.svg');
+      color: #909090;
+      font-size: 20px;
+    }
+  }
+}
+#trading-competition-EarlyParticipants.EarlyParticipants-mobile {
+  width: 100%;
+  padding: 20px;
+  .h1 {
+    margin-top: 100px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .h2 {
+    margin-top: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  img.line {
+    margin-top: 16px;
+    height: 18px;
+  }
+
+  .rect-box {
+    position: relative;
+    margin-top: 80px;
+    width: 100%;
+    height: 548px;
+    background: url('/img/trading-competition/rect.svg') center 50% / 100% no-repeat;
+    > header {
+      font-size: 12px;
+      position: absolute;
+      top: -39.5px;
+      left: 50px;
+      background-image: url('/img/trading-competition/diamond.svg');
+      width: 220px;
+      height: 80px;
+      color: #ffce4b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .tip {
+        margin-left: 8px;
+        margin-right: 16px;
+      }
+
+      .time-box {
+        display: flex;
+        align-items: center;
+        div {
+          display: flex;
+          width: 60px;
+          height: 48px;
+          padding: 8px;
+          justify-content: center;
+          align-items: center;
+          border-radius: 4px;
+          background: #ffce4b;
+          color: #141414;
+          font-size: 12px;
+          font-weight: 700;
+        }
+        span {
+          margin: 16px;
+          font-size: 12px;
+          font-weight: 700;
+        }
+      }
+    }
+    > main {
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+      > .left,
+      > .right {
+        width: 330.993px;
+        height: 287px;
+
+        > main {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          border-radius: 4px;
+          // padding: 0 12px;
+          color: #0f0f0f;
+          font-size: 14px;
+          font-weight: 500;
+          img {
+            margin-top: 60px;
+            width: 60px;
+            height: 60px;
+          }
+          .t1 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-top: 8px;
+          }
+          .t2 {
+            text-align: center;
+            width: 60%;
+            margin-top: 16px;
+            font-size: 13px;
+            font-weight: 500;
+          }
+        }
+      }
+      > .left {
+        background-image: url('/img/mobile/trading-competition/left-flag.svg');
+        background-size: 330.993px 287px;
+      }
+      > .right {
+        background-image: url('/img/mobile/trading-competition/right-flag.svg');
+        background-size: 330.993px 287px;
+      }
+    }
+  }
+
+  .rect-box.end {
+    // background-image: url('/img/trading-competition/rect-end.svg');
+    // background: url('/img/trading-competition/gray-line.svg') center 50% / 100% no-repeat;
+    width: 343px;
+    height: 660px;
+    background-image: url('/img/trading-competition/gray-line.svg');
+
+    > header {
+      width: 301px;
+      height: 68px;
+      top: -34px;
+      left: 20px;
+      background-image: url('/img/trading-competition/mobile-end.svg');
+      color: #909090;
+      font-size: 12px;
+    }
+  }
+}

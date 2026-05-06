@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>403</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .foridden-content {
+        width: 100%;
+        height: 100vh;
+        text-align: center;
+        overflow: hidden;
+        text-align: center;
+        background: #000 url(https://static-pro.apex.exchange/picture/apex-pic.svg) no-repeat top center;
+      }
+      .foridden-content > h2 {
+        color: #ffffff;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 30px;
+        margin-top: 24px;
+      }
+      .foridden-content > p {
+        font-size: 14px;
+        line-height: 22px;
+        color: #aeaeb0;
+        margin-top: 2px;
+      }
+      .forid-wrap {
+        margin-top: 200px;
+      }
+      .foridden-content .forid-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 24px;
+      }
+      .foridden-content .btn-ok {
+        width: 97px;
+        height: 40px;
+        background: #fed702;
+        border-radius: 7px;
+        font-weight: 500;
+        font-size: 16px;
+        color: #121212;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="foridden-content">
+      <div class="forid-wrap">
+        <img src="https://static-pro.apex.exchange/picture/pic-403.svg" alt="" />
+      </div>
+      <h2 id="foribdenTitle"></h2>
+      <p id="foribdenContent"></p>
+      <div class="forid-button">
+        <div class="btn-ok">Ok</div>
+      </div>
+    </div>
+    <script>
+      const lang = window.localStorage.getItem('lang') || window.navigator.languages[0] || 'en-US';
+      const languages = {
+        'en-US': {
+          title: 'Access denied',
+          description: 'Sorry, you do not have the permissions to access this page.',
+        },
+        // 'ko-KR': { title: '', description: '' },
+        // 'ja-JP': { title: '', description: '' },
+        // 'de-DE': { title: '', description: '' },
+        // 'es-ES': { title: '', description: '' },
+        // 'fr-FR': { title: '', description: '' },
+        // 'pt-PT': { title: '', description: '' },
+        // 'fil-PH': { title: '', description: '' },
+        // 'hi-IN': { title: '', description: '' },
+        // 'th-TH': { title: '', description: '' },
+        // 'vi-VN': { title: '', description: '' },
+        // 'id-ID': { title: '', description: '' },
+        // 'kk-KZ': { title: '', description: '' },
+        // 'ru-RU': { title: '', description: '' },
+        // 'uk-UA': { title: '', description: '' },
+        'zh-TW': { title: '訪問限制', description: '抱歉，您沒有權限訪問此頁面。' },
+      };
+      const entity = languages[lang] || languages['en-US'];
+      const oTitle = document.getElementById('foribdenTitle');
+      const oContent = document.getElementById('foribdenContent');
+      oTitle.innerHTML = entity.title;
+      oContent.innerHTML = entity.description;
+    </script>
+  </body>
+</html>
